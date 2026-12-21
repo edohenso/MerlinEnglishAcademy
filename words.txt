@@ -1,0 +1,2014 @@
+﻿understand|ˌʌndərˈstænd|entender, comprender|verbos|I understand the lesson.|Entiendo la lección.
+help|help|ayuda, ayudar|verbos|Can you help me?|¿Puedes ayudarme?
+feel|fiːl|sentir|verbos|I feel happy today.|Me siento feliz hoy.
+try|traɪ|intentar|verbos|I will try my best.|Intentaré lo mejor que pueda.
+leave|liːv|salir, dejar|verbos|I will leave at noon.|Saldré al mediodía.
+call|kɔːl|llamar|verbos|I will call you later.|Te llamaré después.
+become|bɪˈkʌm|convertirse en|verbos|I want to become a teacher.|Quiero convertirme en profesor.
+keep|kiːp|mantener, guardar|verbos|Keep your room clean.|Mantén tu habitación limpia.
+let|let|dejar, permitir|verbos|Let me help you.|Déjame ayudarte.
+begin|bɪˈɡɪn|empezar, comenzar|verbos|Let us begin the class.|Comencemos la clase.
+show|ʃoʊ|mostrar, espectáculo|verbos|Show me your work.|Muéstrame tu trabajo.
+hear|hɪər|oír, escuchar|verbos|I can hear the music.|Puedo oír la música.
+play|pleɪ|jugar, tocar|verbos|The children play in the park.|Los niños juegan en el parque.
+run|rʌn|correr|verbos|I run every morning.|Corro cada mañana.
+move|muːv|mover, mudarse|verbos|I want to move to a new city.|Quiero mudarme a una nueva ciudad.
+live|lɪv|vivir|verbos|I live in Barcelona.|Vivo en Barcelona.
+believe|bɪˈliːv|creer|verbos|I believe in you.|Creo en ti.
+bring|brɪŋ|traer|verbos|Bring me the book, please.|Traeme el libro, por favor.
+happen|ˈhæpən|suceder, pasar|verbos|What happened yesterday?|¿Qué pasó ayer?
+write|raɪt|escribir|verbos|I write in my diary every day.|Escribo en mi diario cada día.
+provide|prəˈvaɪd|proveer, proporcionar|verbos|The school provides free books.|La escuela provee libros gratis.
+sit|sɪt|sentarse|verbos|Please sit down.|Por favor, siéntate.
+stand|stænd|estar de pie, pararse|verbos|Please stand up.|Por favor, ponte de pie.
+lose|luːz|perder|verbos|I always lose my keys.|Siempre pierdo mis llaves.
+pay|peɪ|pagar|verbos|I need to pay the bill.|Necesito pagar la cuenta.
+meet|miːt|encontrarse, conocer|verbos|Nice to meet you.|Encantado de conocerte.
+include|ɪnˈkluːd|incluir|verbos|The price includes breakfast.|El precio incluye el desayuno.
+continue|kənˈtɪnjuː|continuar|verbos|Please continue reading.|Por favor, sigue leyendo.
+set|set|establecer, conjunto|verbos|Set the table for dinner.|Pon la mesa para cenar.
+learn|lɜːrn|aprender|verbos|I want to learn Spanish.|Quiero aprender español.
+lead|liːd|liderar, guiar|verbos|She leads the team.|Ella lidera el equipo.
+watch|wɒtʃ|ver, mirar|verbos|I like to watch movies.|Me gusta ver películas.
+follow|ˈfɒloʊ|seguir|verbos|Follow me, please.|Sígueme, por favor.
+stop|stɒp|parar, detener|verbos|Stop the car, please.|Para el coche, por favor.
+create|kriˈeɪt|crear|verbos|She created a beautiful painting.|Ella creó una pintura hermosa.
+speak|spiːk|hablar|verbos|Do you speak English?|¿Hablas inglés?
+read|riːd|leer|verbos|I read a book every week.|Leo un libro cada semana.
+allow|əˈlaʊ|permitir|verbos|They do not allow smoking here.|No permiten fumar aquí.
+add|æd|añadir, agregar|verbos|Add some sugar to the coffee.|Añade un poco de azúcar al café.
+spend|spend|gastar, pasar tiempo|verbos|I spend two hours studying.|Paso dos horas estudiando.
+grow|ɡroʊ|crecer|verbos|Children grow very fast.|Los niños crecen muy rápido.
+open|ˈoʊpən|abrir|verbos|Open the door, please.|Abre la puerta, por favor.
+walk|wɔːk|caminar|verbos|I walk to school every day.|Caminó a la escuela todos los días.
+win|wɪn|ganar|verbos|Our team won the game.|Nuestro equipo ganó el juego.
+offer|ˈɒfər|ofrecer|verbos|They offered me a job.|Me ofrecieron un trabajo.
+remember|rɪˈmembər|recordar|verbos|I remember your name.|Recuerdo tu nombre.
+love|lʌv|amor, querer|verbos|I love my family.|Quiero a mi familia.
+consider|kənˈsɪdər|considerar|verbos|Consider this option.|Considera esta opción.
+appear|əˈpɪər|aparecer|verbos|The sun appears at dawn.|El sol aparece al amanecer.
+buy|baɪ|comprar|verbos|I want to buy a new phone.|Quiero comprar un teléfono nuevo.
+wait|weɪt|esperar|verbos|Please wait for me.|Por favor, espérame.
+serve|sɜːrv|servir|verbos|The waiter served the food.|El mesero sirvió la comida.
+die|daɪ|morir|verbos|Plants die without water.|Las plantas mueren sin agua.
+send|send|enviar|verbos|I will send you a message.|Te enviaré un mensaje.
+expect|ɪkˈspekt|esperar|verbos|I expect good results.|Espero buenos resultados.
+build|bɪld|construir|verbos|They build houses.|Ellos construyen casas.
+stay|steɪ|quedarse|verbos|I will stay at home today.|Me quedaré en casa hoy.
+fall|fɔːl|caer, otoño|verbos|Be careful not to fall.|Ten cuidado de no caer.
+cut|kʌt|cortar|verbos|Cut the paper with scissors.|Corta el papel con tijeras.
+reach|riːtʃ|llegar, alcanzar|verbos|We reached the top of the hill.|Llegamos a la cima de la colina.
+kill|kɪl|matar|verbos|The hunter killed the bear.|El cazador mató al oso.
+remain|rɪˈmeɪn|permanecer, quedar|verbos|Please remain seated.|Por favor, permanece sentado.
+suggest|səˈdʒest|sugerir|verbos|I suggest we take a break.|Sugiero que hagamos una pausa.
+raise|reɪz|levantar, aumentar|verbos|Raise your hand.|Levanta la mano.
+pass|pæs|pasar, aprobar|verbos|I passed the exam.|Aprobé el examen.
+sell|sel|vender|verbos|They sell fresh fruit.|Venden fruta fresca.
+require|rɪˈkwaɪər|requerir, necesitar|verbos|This job requires experience.|Este trabajo requiere experiencia.
+decide|dɪˈsaɪd|decidir|verbos|I decided to travel.|Decidí viajar.
+pull|pʊl|tirar, jalar|verbos|Pull the door to open it.|Tira de la puerta para abrirla.
+develop|dɪˈveləp|desarrollar|verbos|We need to develop new ideas.|Necesitamos desarrollar nuevas ideas.
+agree|əˈɡriː|estar de acuerdo|verbos|I agree with you.|Estoy de acuerdo contigo.
+support|səˈpɔːrt|apoyo, apoyar|verbos|I support your decision.|Apoyo tu decisión.
+hold|hoʊld|sostener, mantener|verbos|Hold my hand.|Sostén mi mano.
+produce|prəˈdjuːs|producir|verbos|They produce cars in this factory.|Producen coches en esta fábrica.
+eat|iːt|comer|verbos|I eat breakfast at seven.|Desayuno a las siete.
+present|ˈprezənt|presente, regalo|sustantivos|I have a present for you.|Tengo un regalo para ti.
+apply|əˈplaɪ|aplicar|verbos|I want to apply for this job.|Quiero solicitar este trabajo.
+manage|ˈmænɪdʒ|gestionar, manejar|verbos|She manages a big team.|Ella gestiona un gran equipo.
+join|dʒɔɪn|unirse|verbos|Join us for dinner.|Únete a nosotros a cenar.
+drive|draɪv|conducir|verbos|I drive to work every day.|Conduzco al trabajo todos los días.
+turn|tɜːrn|girar, turno|verbos|Turn left at the corner.|Gira a la izquierda en la esquina.
+close|kloʊz|cerrar|verbos|Close the window, please.|Cierra la ventana, por favor.
+clear|klɪər|claro, limpiar|adjetivos|The sky is very clear today.|El cielo está muy claro hoy.
+return|rɪˈtɜːrn|regresar, devolver|verbos|I will return tomorrow.|Regresaré mañana.
+draw|drɔː|dibujar|verbos|She likes to draw pictures.|Le gusta dibujar imágenes.
+carry|ˈkæri|llevar, cargar|verbos|Please carry this box.|Por favor, lleva esta caja.
+share|ʃeər|compartir|verbos|I like to share food.|Me gusta compartir comida.
+cover|ˈkʌvər|cubrir, tapar|verbos|Cover the pot with a lid.|Tapa la olla con una tapa.
+receive|rɪˈsiːv|recibir|verbos|I received your letter.|Recibí tu carta.
+sing|sɪŋ|cantar|verbos|She sings very well.|Ella canta muy bien.
+hit|hɪt|golpear|verbos|The ball hit the window.|La pelota golpeó la ventana.
+push|pʊʃ|empujar|verbos|Push the door to open it.|Empuja la puerta para abrirla.
+pick|pɪk|escoger, recoger|verbos|Pick a card.|Escoge una carta.
+fight|faɪt|pelear, luchar|verbos|They fought for their rights.|Lucharon por sus derechos.
+break|breɪk|romper, descanso|verbos|Be careful not to break it.|Ten cuidado de no romperlo.
+throw|θroʊ|lanzar, tirar|verbos|Throw the ball to me.|Lanza la pelota a mí.
+fill|fɪl|llenar|verbos|Fill the glass with water.|Llena el vaso con agua.
+choose|tʃuːz|escoger, elegir|verbos|Choose the best option.|Escoge la mejor opción.
+taste|teɪst|probar, gusto|verbos|This tastes delicious.|Esto sabe delicioso.
+listen|ˈlɪsən|escuchar|verbos|Listen to the music.|Escucha la música.
+laugh|læf|reír|verbos|The joke made me laugh.|El chiste me hizo reír.
+cry|kraɪ|llorar|verbos|The baby is crying.|El bebé está llorando.
+smile|smaɪl|sonreír|verbos|She smiled at me.|Ella me sonrió.
+dance|dæns|bailar, baile|verbos|I like to dance.|Me gusta bailar.
+swim|swɪm|nadar|verbos|I swim in the pool.|Nado en la piscina.
+jump|dʒʌmp|saltar|verbos|The cat jumped over the fence.|El gato saltó la cerca.
+climb|klaɪm|escalar, subir|verbos|We climbed the mountain.|Escalaron la montaña.
+fly|flaɪ|volar|verbos|Birds can fly.|Los pájaros pueden volar.
+ride|raɪd|montar, pasear|verbos|I ride my bicycle to school.|Monto mi bicicleta a la escuela.
+travel|ˈtrævəl|viajar|verbos|I love to travel.|Me encanta viajar.
+arrive|əˈraɪv|llegar|verbos|I arrived at the airport.|Llegué al aeropuerto.
+enter|ˈentər|entrar|verbos|Please enter the room.|Por favor, entra en la habitación.
+cross|krɒs|cruzar|verbos|Cross the street carefully.|Cruza la calle con cuidado.
+search|sɜːrtʃ|buscar|verbos|I searched for my keys.|Busqué mis llaves.
+discover|dɪˈskʌvər|descubrir|verbos|Columbus discovered America.|Colón descubrió América.
+improve|ɪmˈpruːv|mejorar|verbos|I want to improve my English.|Quiero mejorar mi inglés.
+fix|fɪks|arreglar|verbos|Can you fix my computer?|¿Puedes arreglar mi computadora?
+clean|kliːn|limpiar, limpio|verbos|I clean my room every day.|Limpio mi habitación cada día.
+wash|wɒʃ|lavar|verbos|Wash your hands before eating.|Lávate las manos antes de comer.
+dry|draɪ|secar, seco|verbos|Dry your hair with a towel.|Seca tu pelo con una toalla.
+put|pʊt|poner|verbos|Put the book on the table.|Pon el libro en la mesa.
+lift|lɪft|levantar|verbos|Lift the box carefully.|Levanta la caja con cuidado.
+drop|drɒp|dejar caer, gota|verbos|Do not drop the glass.|No dejes caer el vaso.
+shake|ʃeɪk|agitar, estrechar|verbos|Shake the bottle before use.|Agita la botella antes de usar.
+ring|rɪŋ|sonar, anillo|verbos|The phone is ringing.|El teléfono está sonando.
+confess|kənˈfes|confesar|verbos|He confessed his mistake.|Confesó su error.
+recognize|ˈrekəɡnaɪz|reconocer|verbos|I did not recognize you.|No te reconocí.
+confirm|kənˈfɜːrm|confirmar|verbos|Please confirm your reservation.|Por favor, confirma tu reserva.
+observe|əbˈzɜːrv|observar|verbos|Observe the animals carefully.|Observa a los animales con cuidado.
+stare|steər|mirar fijamente|verbos|Do not stare at people.|No mires fijamente a la gente.
+wave|weɪv|saludar, ola|verbos|She waved goodbye.|Ella saludó con la mano.
+yell|jel|gritar|verbos|Do not yell in the classroom.|No grites en el salón de clase.
+shout|ʃaʊt|gritar, vociferar|verbos|He shouted for help.|Él gritó pidiendo ayuda.
+scream|skriːm|gritar, chillar|verbos|The children screamed with joy.|Los niños gritaron de alegría.
+breathe|briːð|respirar|verbos|Breathe deeply.|Respira profundamente.
+blow|bloʊ|soplar|verbos|The wind blows hard.|El viento sopla fuerte.
+enjoy|ɪnˈdʒɔɪ|disfrutar|verbos|Enjoy your meal.|Disfruta tu comida.
+admire|ədˈmaɪər|admirar|verbos|I admire your work.|Admiro tu trabajo.
+praise|preɪz|alabar, elogiar|verbos|The teacher praised the student.|El profesor elogió al estudiante.
+celebrate|ˈselɪbreɪt|celebrar|verbos|We celebrate birthdays.|Celebramos cumpleaños.
+adjust|əˈdʒʌst|ajustar|verbos|Adjust the volume.|Ajusta el volumen.
+direct|dəˈrekt|dirigir, directo|verbos|She directs the choir.|Ella dirige el coro.
+guide|ɡaɪd|guiar, guía|verbos|The teacher guides the students.|El profesor guía a los estudiantes.
+sail|seɪl|navegar|verbos|They sail across the ocean.|Ellos navegan por el océano.
+dive|daɪv|bucear, saltar|verbos|She dives into the pool.|Ella salta a la piscina.
+float|floʊt|flotar|verbos|Wood floats on water.|La madera flota sobre el agua.
+rise|raɪz|subir, elevarse|verbos|The sun rises in the east.|El sol sale por el este.
+halt|hɔːlt|detenerse|verbos|The car came to a halt.|El coche se detuvo.
+pause|pɔːz|hacer una pausa|verbos|Pause the video.|Pausa el video.
+rest|rest|descansar, descanso|verbos|I need to rest.|Necesito descansar.
+relax|rɪˈlæks|relajarse|verbos|Relax and enjoy the moment.|Relájate y disfruta el momento.
+sleep|sliːp|dormir, sueño|verbos|I sleep eight hours a night.|Duermo ocho horas por noche.
+dream|driːm|soñar, sueño|verbos|I dream of traveling the world.|Sueño con viajar por el mundo.
+wake|weɪk|despertar|verbos|I wake up at six.|Me despierto a las seis.
+bend|bend|doblar, inclinarse|verbos|Bend your knees.|Dobla las rodillas.
+destroy|dɪˈstrɔɪ|destruir|verbos|The storm destroyed the house.|La tormenta destruyó la casa.
+erase|ɪˈreɪz|borrar|verbos|Erase the board.|Borra la pizarra.
+remove|rɪˈmuːv|quitar, eliminar|verbos|Remove your shoes.|Quítate los zapatos.
+eliminate|ɪˈlɪmɪneɪt|eliminar|verbos|Eliminate all errors.|Elimina todos los errores.
+donate|doʊˈneɪt|donar|verbos|I donate to charity.|Dono a la caridad.
+contribute|kənˈtrɪbjuːt|contribuir|verbos|We contribute to the project.|Contribuimos al proyecto.
+supply|səˈplaɪ|suministrar, proveer|verbos|They supply water to the city.|Ellos suministran agua a la ciudad.
+link|lɪŋk|enlazar, vínculo|verbos|Click on the link.|Haz clic en el enlace.
+connect|kəˈnekt|conectar|verbos|Connect to the internet.|Conéctate a internet.
+attach|əˈtætʃ|adjuntar, pegar|verbos|Attach the file to the email.|Adjunta el archivo al correo.
+tie|taɪ|atar, corbata|verbos|Tie your shoelaces.|Átate los cordones.
+lock|lɒk|cerrar con llave, cerradura|verbos|Lock the door.|Cierra la puerta con llave.
+seal|siːl|sellar, foco|verbos|Seal the envelope.|Sella el sobre.
+shut|ʃʌt|cerrar|verbos|Shut the door.|Cierra la puerta.
+block|blɒk|bloquear|verbos|The road is blocked.|El camino está bloqueado.
+delay|dɪˈleɪ|retrasar, retraso|verbos|The flight was delayed.|El vuelo se retrasó.
+finish|ˈfɪnɪʃ|terminar, finalizar|verbos|I finished my homework.|Terminé mi tarea.
+accomplish|əˈkɒmplɪʃ|lograr|verbos|She accomplished her goal.|Ella logró su objetivo.
+achieve|əˈtʃiːv|lograr, alcanzar|verbos|He achieved great success.|Él logró un gran éxito.
+attain|əˈteɪn|alcanzar, lograr|verbos|She attained her degree.|Ella obtuvo su título.
+depart|dɪˈpɑːrt|partir, salir|verbos|The train departs at noon.|El tren sale al mediodía.
+hide|haɪd|esconder|verbos|The child hid behind the door.|El niño se escondió detrás de la puerta.
+invent|ɪnˈvent|inventar|verbos|Who invented the telephone?|¿Quién inventó el teléfono?
+construct|kənˈstrʌkt|construir|verbos|They construct buildings.|Ellos construyen edificios.
+design|dɪˈzaɪn|diseñar, diseño|verbos|She designs clothes.|Ella diseña ropa.
+regulate|ˈreɡjuleɪt|regular|verbos|The law regulates traffic.|La ley regula el tráfico.
+navigate|ˈnævɪɡeɪt|navegar|verbos|Use a map to navigate.|Usa un mapa para navegar.
+split|splɪt|partir, dividir|verbos|Split the pizza in four.|Parte la pizza en cuatro.
+tear|teər|rasgar, lágrima|verbos|Do not tear the paper.|No rasgues el papel.
+slice|slaɪs|rebanar, loncha|verbos|Slice the bread.|Rebana el pan.
+chop|tʃɒp|picar, cortar|verbos|Chop the vegetables.|Pica las verduras.
+peel|piːl|pelar|verbos|Peel the orange.|Pela la naranja.
+expose|ɪkˈspoʊz|exponer|verbos|Do not expose your skin to the sun.|No expongas tu piel al sol.
+reveal|rɪˈviːl|revelar|verbos|She revealed the secret.|Ella reveló el secreto.
+identify|aɪˈdentɪfaɪ|identificar|verbos|Can you identify this bird?|¿Puedes identificar este pájaro?
+verify|ˈverɪfaɪ|verificar|verbos|Please verify the information.|Por favor, verifica la información.
+promise|ˈprɒmɪs|prometer, promesa|verbos|I promise to be there.|Prometo estar allí.
+warn|wɔːrn|advertir|verbos|I warned you about the danger.|Te advertí sobre el peligro.
+threaten|ˈθretn|amenazar|verbos|He threatened to leave.|Amenazó con irse.
+encourage|ɪnˈkɜːrɪdʒ|animar, alentar|verbos|She encouraged the students.|Ella animó a los estudiantes.
+persuade|pərˈsweɪd|persuadir|verbos|She persuaded him to stay.|Lo persuadió a quedarse.
+convince|kənˈvɪns|convencer|verbos|I convinced my parents.|Convencí a mis padres.
+motivate|ˈmoʊtɪveɪt|motivar|verbos|Good teachers motivate students.|Los buenos profesores motivan a los estudiantes.
+inspire|ɪnˈspaɪər|inspirar|verbos|Her story inspired me.|Su historia me inspiró.
+excite|ɪkˈsaɪt|emocionar|verbos|The news excited everyone.|La noticia emocionó a todos.
+surprise|sərˈpraɪz|sorprender, sorpresa|verbos|She surprised me with a gift.|Ella me sorprendió con un regalo.
+frighten|ˈfraɪtən|asustar|verbos|The loud noise frightened the dog.|El ruido fuerte asustó al perro.
+satisfy|ˈsætɪsfaɪ|satisfacer|verbos|The result satisfied everyone.|El resultado satisfizo a todos.
+disappoint|ˌdɪsəˈpɔɪnt|decepcionar|verbos|The result disappointed us.|El resultado nos decepcionó.
+confuse|kənˈfjuːz|confundir|verbos|The instructions confused me.|Las instrucciones me confundieron.
+amaze|əˈmeɪz|asombrar|verbos|The magic trick amazed us.|El truco de magia nos asombró.
+impress|ɪmˈpres|impresionar|verbos|Her skills impressed the judges.|Sus habilidades impresionaron a los jueces.
+attract|əˈtrækt|atraer|verbos|The flowers attract bees.|Las flores atraen abejas.
+relieve|rɪˈliːv|aliviar|verbos|The medicine relieved the pain.|La medicina alivió el dolor.
+ache|eɪk|doler, dolor|verbos|My head aches.|Me duele la cabeza.
+bleed|bliːd|sangrar|verbos|The wound bled a lot.|La herida sangró mucho.
+burn|bɜːrn|quemar|verbos|The fire burned the forest.|El incendio quemó el bosque.
+freeze|friːz|congelar|verbos|Water freezes at zero degrees.|El agua se congela a cero grados.
+soak|soʊk|remojar|verbos|Soak the clothes in water.|Remoja la ropa en agua.
+sprinkle|ˈsprɪŋkəl|espolvorear|verbos|Sprinkle salt on the salad.|Espolvorea sal en la ensalada.
+spray|spreɪ|rociar, aerosol|verbos|Spray water on the plants.|Rocía agua en las plantas.
+splash|splæʃ|salpicar|verbos|The children splashed in the pool.|Los niños salpicaron en la piscina.
+drown|draʊn|ahogar|verbos|He nearly drowned.|Casi se ahoga.
+surf|sɜːrf|surfear|verbos|He surfs every weekend.|Él hace surf cada fin de semana.
+row|roʊ|remar|verbos|Row the boat to the shore.|Rema el bote a la orilla.
+anchor|ˈæŋkər|anclar, ancla|verbos|Anchor the boat here.|Ancla el bote aquí.
+explore|ɪkˈsplɔːr|explorar|verbos|They explored the cave.|Exploraron la cueva.
+wander|ˈwɒndər|vagar, deambular|verbos|We wandered through the park.|Caminamos sin rumbo por el parque.
+stroll|stroʊl|pasear|verbos|They strolled along the beach.|Pasearon por la playa.
+jog|dʒɒg|trotar|verbos|I jog in the park every morning.|Trotó en el parque cada mañana.
+sprint|sprɪnt|sprint, correr rápido|verbos|He sprinted to the finish line.|Corrió en sprint a la meta.
+crawl|krɔːl|gatear|verbos|The baby crawled on the floor.|El bebé gateó por el suelo.
+sneak|sniːk|meterse a escondidas|verbos|He sneaked into the house.|Se metió a escondidas en la casa.
+creep|kriːp|arrastrarse|verbos|The cat crept toward the mouse.|El gato se arrastró hacia el ratón.
+lurk|lɜːrk|esperar acechosamente|verbos|The predator lurked in the shadows.|El depredador esperaba en las sombras.
+soar|sɔːr|elevarse, volar alto|verbos|The eagle soared above the mountains.|El águila se elevó sobre las montañas.
+glide|ɡlaɪd|deslizarse|verbos|The swan glided across the lake.|El cisne se deslizó por el lago.
+hover|ˈhʌvər|flotar, permanecer|verbos|The helicopter hovered above.|El helicóptero se mantuvo sobre nosotros.
+dart|dɑːrt|lanzarse, correr rápido|verbos|The cat darted after the mouse.|El gato se lanzó tras el ratón.
+bolt|boʊlt|correr rápidamente, perno|verbos|The horse bolted away.|El caballo corrió rápidamente.
+dash|dæʃ|apresurarse, rayita|verbos|She dashed to the door.|Se apresuró hacia la puerta.
+flee|fliː|huir|verbos|The deer fled from the predator.|El ciervo huyó del depredador.
+escape|ɪˈskeɪp|escapar|verbos|The prisoner escaped from jail.|El prisionero escapó de la cárcel.
+rescue|ˈreskjuː|rescatar|verbos|They rescued the drowning child.|Rescataron al niño ahogado.
+free|friː|liberar, libre|verbos|They freed the bird.|Liberaron al pájaro.
+capture|ˈkæptʃər|capturar|verbos|The police captured the thief.|La policía capturó al ladrón.
+arrest|əˈrest|arrestar|verbos|They arrested the suspect.|Arrestaron al sospechoso.
+trap|træp|atrapar, trampa|verbos|The mouse was trapped.|El ratón fue atrapado.
+hunt|hʌnt|cazar|verbos|Lions hunt in groups.|Los leones cazan en grupo.
+chase|tʃeɪs|perseguir|verbos|The dog chased the cat.|El perro persiguió al gato.
+pursue|pərˈsuː|perseguir, seguir|verbos|The police pursued the suspect.|La policía persiguió al sospechoso.
+track|træk|rastrear, pista|verbos|They tracked the animal.|Rastrearon al animal.
+trace|treɪs|rastrear, rastro|verbos|They traced the problem.|Rastrearon el problema.
+monitor|ˈmɒnɪtər|monitorear|verbos|Doctors monitor the patient.|Los doctores monitorean al paciente.
+inspect|ɪnˈspekt|inspeccionar|verbos|The officer inspected the car.|El oficial inspeccionó el coche.
+examine|ɪɡˈzæmɪn|examinar|verbos|The doctor examined the patient.|El doctor examinó al paciente.
+treat|triːt|tratar, trato|verbos|She treated the wound.|Ella trató la herida.
+heal|hiːl|sanar, curar|verbos|The wound healed quickly.|La herida sanó rápidamente.
+recover|rɪˈkʌvər|recuperar|verbos|She recovered from the illness.|Se recuperó de la enfermedad.
+prescribe|prɪˈskraɪb|recetar|verbos|The doctor prescribed medicine.|El doctor recetó medicina.
+bandage|ˈbændɪdʒ|vendar, vendaje|verbos|She bandaged the wound.|Ella vendó la herida.
+volunteer|ˌvɒlənˈtɪər|voluntario, ofrecerse|verbos|She volunteered at the shelter.|Se ofreció como voluntaria en el refugio.
+sponsor|ˈspɒnsər|patrocinar, patrocinador|verbos|The company sponsored the event.|La empresa patrocinó el evento.
+fund|fʌnd|financiar, fondo|verbos|They funded the project.|Financiaron el proyecto.
+invest|ɪnˈvest|invertir|verbos|She invested in stocks.|Invirtió en acciones.
+save|seɪv|ahorrar, salvar|verbos|I save money every month.|Ahorro dinero cada mes.
+waste|weɪst|desperdiciar, desperdicio|verbos|Do not waste food.|No desperdicies comida.
+afford|əˈfɔːrd|costear, permitirse|verbos|I cannot afford a new car.|No puedo costear un coche nuevo.
+earn|ɜːrn|ganar dinero|verbos|She earns a good salary.|Ella gana un buen salario.
+owe|oʊ|deber|verbos|I owe you ten dollars.|Te debo diez dólares.
+repay|rɪˈpeɪ|reembolsar|verbos|He repaid the loan.|Reembolsó el préstamo.
+borrow|ˈbɒroʊ|pedir prestado|verbos|I borrowed a book from the library.|Pedí prestado un libro de la biblioteca.
+rob|rɒb|robar|verbos|They robbed the bank.|Robaron el banco.
+steal|stiːl|robar|verbos|He stole my wallet.|Robó mi billetera.
+cheat|tʃiːt|hacer trampa, engañar|verbos|Do not cheat on the exam.|No hagas trampa en el examen.
+lie|laɪ|mentir, mentira|verbos|He lied about his age.|Mentó sobre su edad.
+trick|trɪk|engañar, truco|verbos|He tricked me with a joke.|Me engañó con un chiste.
+deceive|dɪˈsiːv|engañar|verbos|She deceived everyone.|Engañó a todos.
+betray|bɪˈtreɪ|traicionar|verbos|He betrayed his friends.|Traicionó a sus amigos.
+forgive|fərˈɡɪv|perdonar|verbos|She forgave him.|Ella lo perdonó.
+punish|ˈpʌnɪʃ|castigar|verbos|The teacher punished the student.|El profesor castigó al estudiante.
+insult|ɪnˈsʌlt|insultar, insulto|verbos|Do not insult people.|No insultes a la gente.
+joke|dʒoʊk|bromear, chiste|verbos|He joked about the weather.|Bromeó sobre el clima.
+tease|tiːz|molestar, burlarse|verbos|The kids teased the new student.|Los niños molestaron al nuevo estudiante.
+mock|mɒk|burlarse|verbos|Do not mock others.|No te burles de otros.
+bully|ˈbʊli|acosar, matón|verbos|The bigger boy bullied the smaller one.|El niño más grande acosó al más pequeño.
+defend|dɪˈfend|defender|verbos|She defended her friend.|Defendió a su amigo.
+protect|prəˈtekt|proteger|verbos|Parents protect their children.|Los padres protegen a sus hijos.
+guard|ɡɑːrd|guardar, guardia|verbos|The soldiers guarded the building.|Los soldados guardaron el edificio.
+shield|ʃiːld|proteger, escudo|verbos|She shielded her eyes from the sun.|Se protegió los ojos del sol.
+resist|rɪˈzɪst|resistir|verbos|She resisted the temptation.|Resistió la tentación.
+oppose|əˈpoʊz|oponerse|verbos|They opposed the new law.|Se opusieron a la nueva ley.
+protest|prəˈtest|protestar|verbos|They protested against the decision.|Protestaron contra la decisión.
+obey|əˈbeɪ|obedecer|verbos|Children should obey their parents.|Los niños deben obedecer a sus padres.
+surrender|səˈrendər|rendirse|verbos|The army surrendered.|El ejército se rindió.
+conquer|ˈkɒŋkər|conquistar|verbos|They conquered the mountain.|Conquistaron la montaña.
+defeat|dɪˈfiːt|derrotar|verbos|They defeated the enemy.|Derrotaron al enemigo.
+overcome|ˌoʊvərˈkʌm|superar|verbos|She overcame her fears.|Superó sus miedos.
+confront|kənˈfrʌnt|confrontar|verbos|She confronted the problem.|Enfrentó el problema.
+compete|kəmˈpiːt|competir|verbos|They competed for the prize.|Compitieron por el premio.
+risk|rɪsk|arriesgar, riesgo|verbos|Do not risk your safety.|No arriesgues tu seguridad.
+dare|deər|atreverse|verbos|Do you dare to jump?|¿Te atreves a saltar?
+hesitate|ˈhezɪteɪt|dudar, vacilar|verbos|Do not hesitate to ask.|No dudes en preguntar.
+fear|fɪər|temer, miedo|verbos|She fears the dark.|Le teme a la oscuridad.
+panic|ˈpænɪk|entrar en pánico|verbos|Do not panic.|No entres en pánico.
+tremble|ˈtrembəl|temblar|verbos|Her hands trembled with fear.|Sus manos temblaron de miedo.
+sweat|swet|sudar, sudor|verbos|He sweated during the exercise.|Sudó durante el ejercicio.
+stagger|ˈstæɡər|tambalearse|verbos|He staggered after the blow.|Se tambaleó después del golpe.
+collapse|kəˈlæps|colapsar, desplomarse|verbos|The building collapsed.|El edificio colapsó.
+falter|ˈfɔːltər|titubear|verbos|He faltered in his decision.|Titubeó en su decisión.
+stumble|ˈstʌmbəl|tropezar|verbos|She stumbled on the stairs.|Tropezó en las escaleras.
+slip|slɪp|resbalarse, resbalón|verbos|She slipped on the wet floor.|Se resbaló en el piso mojado.
+survive|sərˈvaɪv|sobrevivir|verbos|They survived the earthquake.|Sobrevivieron al terremoto.
+endure|ɪnˈdjʊər|soportar, aguantar|verbos|She endured the pain.|Soportó el dolor.
+tolerate|ˈtɒləreɪt|tolerar|verbos|I cannot tolerate this noise.|No puedo tolerar este ruido.
+suffer|ˈsʌfər|sufrir|verbos|He suffered from a headache.|Sufrió de dolor de cabeza.
+struggle|ˈstrʌɡəl|luchar, esforzarse|verbos|She struggled with the problem.|Luchó con el problema.
+strive|straɪv|esforzarse, luchar|verbos|We strive for excellence.|Luchamos por la excelencia.
+persist|pərˈsɪst|persistir|verbos|She persisted despite the difficulties.|Persistió a pesar de las dificultades.
+adapt|əˈdæpt|adaptarse|verbos|Animals adapt to their environment.|Los animales se adaptan a su entorno.
+fade|feɪd|desvanecerse|verbos|The colors faded over time.|Los colores se desvanecieron con el tiempo.
+wither|ˈwɪðər|marchitarse|verbos|The flowers withered in the heat.|Las flores se marchitaron con el calor.
+decay|dɪˈkeɪ|decaer, pudrirse|verbos|The leaves decayed on the ground.|Las hojas se pudrieron en el suelo.
+rot|rɒt|pudrirse|verbos|The wood began to rot.|La madera comenzó a pudrirse.
+crumble|ˈkrʌmbəl|desmoronarse|verbos|The wall crumbled over time.|La pared se desmoronó con el tiempo.
+erode|ɪˈroʊd|erosionar|verbos|The wind eroded the rocks.|El viento erosionó las rocas.
+corrode|kəˈroʊd|corroer|verbos|Salt water corrodes metal.|El agua salada corroe el metal.
+twist|twɪst|torcer, retorcer|verbos|She twisted the rope.|Retorció la cuerda.
+curl|kɜːrl|enroscar, rizar|verbos|The vine curled around the pole.|La enredadera se enroscó alrededor del poste.
+straighten|ˈstreɪtən|enderezar|verbos|Straighten the picture on the wall.|Endereza el cuadro en la pared.
+flatten|ˈflætən|aplanar|verbos|Flatten the dough with a rolling pin.|Aplana la masa con un rodillo.
+sharpen|ˈʃɑːrpən|afilar|verbos|Sharpen the pencil.|Afila el lápiz.
+loosen|ˈluːsən|aflojar|verbos|Loosen the screw.|Afloja el tornillo.
+tighten|ˈtaɪtən|apretar|verbos|Tighten the bolt.|Apreta el tornillo.
+
+practice|ˈpræktɪs|práctica|trabajo|Practice makes perfect.|La práctica hace al maestro.
+society|səˈsaɪəti|sociedad|sustantivos|Society is changing fast.|La sociedad cambia rápidamente.
+address|əˈdres|dirección|sustantivos|What is your address?|¿Cuál es tu dirección?
+record|ˈrekɔːrd|registro, grabar|sustantivos|Keep a record of your work.|Guarda un registro de tu trabajo.
+evidence|ˈevɪdəns|evidencia|sustantivos|The evidence was clear.|La evidencia fue clara.
+choice|tʃɔɪs|elección, opción|sustantivos|You have a choice.|Tienes una opción.
+success|səkˈses|éxito|sustantivos|Hard work leads to success.|El trabajo duro conduce al éxito.
+garden|ˈɡɑːrdən|jardín|casa|She planted flowers in the garden.|Plantó flores en el jardín.
+floor|flɔːr|piso, suelo|casa|The floor is very clean.|El piso está muy limpio.
+spirit|ˈspɪrɪt|espíritu|sustantivos|She has a strong spirit.|Tiene un espíritu fuerte.
+crowd|kraʊd|multitud|sustantivos|A large crowd gathered.|Se reunió una gran multitud.
+trouble|ˈtrʌbəl|problema, dificultad|sustantivos|I am in trouble.|Estoy en problemas.
+measure|ˈmeʒər|medida, medir|sustantivos|Take measures to stay safe.|Toma medidas para estar seguro.
+newspaper|ˈnuːzpeɪpər|periódico|sustantivos|I read the newspaper every morning.|Leo el periódico cada mañana.
+scene|siːn|escena|sustantivos|It was a beautiful scene.|Fue una escena hermosa.
+growth|ɡroʊθ|crecimiento|sustantivos|The growth of the city is fast.|El crecimiento de la ciudad es rápido.
+character|ˈkærəktər|personaje, carácter|sustantivos|She has a strong character.|Tiene un carácter fuerte.
+cup|kʌp|taza|comida|I drink coffee from a cup.|Bebo café de una taza.
+oil|ɔɪl|aceite|comida|I cook with olive oil.|Cocino con aceite de oliva.
+army|ˈɑːrmi|ejército|sustantivos|He joined the army.|Se unió al ejército.
+kitchen|ˈkɪtʃɪn|cocina|casa|She is cooking in the kitchen.|Está cocinando en la cocina.
+property|ˈprɒpərti|propiedad|sustantivos|This is my property.|Esta es mi propiedad.
+error|ˈerər|error|sustantivos|I made a mistake.|Cometí un error.
+blood|blʌd|sangre|sustantivos|Blood is red.|La sangre es roja.
+network|ˈnetwɜːrk|red|sustantivos|The network is down.|La red está caída.
+birth|bɜːrθ|nacimiento|sustantivos|What is your date of birth?|¿Cuál es tu fecha de nacimiento?
+effort|ˈefərt|esfuerzo|sustantivos|She made a great effort.|Hizo un gran esfuerzo.
+opinion|əˈpɪnjən|opinión|sustantivos|What is your opinion?|¿Cuál es tu opinión?
+leg|leɡ|pierna|sustantivos|My leg hurts.|Me duele la pierna.
+fruit|fruːt|fruta|comida|I eat a lot of fruit.|Como mucha fruta.
+bed|bed|cama|casa|I go to bed at ten.|Me acuesto a las diez.
+planet|ˈplænɪt|planeta|sustantivos|The earth is a planet.|La tierra es un planeta.
+card|kɑːrd|carta, tarjeta|sustantivos|She sent me a card.|Me envió una tarjeta.
+host|hoʊst|anfitrión|sustantivos|He was a good host.|Fue un buen anfitrión.
+motor|ˈmoʊtər|motor|sustantivos|The car has a powerful motor.|El coche tiene un motor potente.
+snow|snoʊ|nieve, nevar|tiempo|It is snowing outside.|Está nevando afuera.
+nurse|nɜːrs|enfermera|trabajo|The nurse took care of the patient.|La enfermera cuidó al paciente.
+border|ˈbɔːrdər|frontera|sustantivos|They crossed the border.|Cruzaron la frontera.
+tower|ˈtaʊər|torre|sustantivos|The tower is very tall.|La torre es muy alta.
+screen|skriːn|pantalla|sustantivos|Look at the screen.|Mira la pantalla.
+shoulder|ˈʃoʊldər|hombro|sustantivos|He put his hand on her shoulder.|Puso su mano en su hombro.
+chicken|ˈtʃɪkɪn|pollo, gallina|comida|We had chicken for dinner.|Cenamos pollo.
+angle|ˈæŋɡəl|ángulo|sustantivos|Measure the angle.|Mide el ángulo.
+jaw|dʒɔː|mandíbula|sustantivos|His jaw dropped.|Se le cayó la mandíbula.
+heel|hiːl|tacón, talón|sustantivos|She wore high heels.|Llevaba tacones altos.
+throat|θroʊt|garganta|sustantivos|I have a sore throat.|Me duele la garganta.
+wrist|rɪst|muñeca|sustantivos|She wore a bracelet on her wrist.|Llevaba una pulsera en la muñeca.
+tooth|tuːθ|diente|sustantivos|The dentist checked my tooth.|El dentista revisó mi diente.
+knee|niː|rodilla|sustantivos|He hurt his knee.|Se lastimó la rodilla.
+stomach|ˈstʌmək|estómago|sustantivos|My stomach hurts.|Me duele el estómago.
+bone|boʊn|hueso|sustantivos|The dog chewed a bone.|El perro masticó un hueso.
+brain|breɪn|cerebro|sustantivos|The brain controls the body.|El cerebro controla el cuerpo.
+tongue|tʌŋ|lengua|sustantivos|The tongue tastes food.|La lengua saborea la comida.
+lip|lɪp|labio|sustantivos|She put on red lipstick.|Se puso labial rojo.
+hair|heər|pelo|sustantivos|She has long hair.|Tiene pelo largo.
+skin|skɪn|piel|sustantivos|Moisturize your skin daily.|Hidrata tu piel diariamente.
+neck|nek|cuello|sustantivos|She wore a necklace around her neck.|Llevaba un collar alrededor del cuello.
+chest|tʃest|pecho|sustantivos|He felt pain in his chest.|Sintió dolor en el pecho.
+finger|ˈfɪŋɡər|dedo|sustantivos|She pointed with her finger.|Señaló con el dedo.
+college|ˈkɒlɪdʒ|universidad|trabajo|She goes to college.|Va a la universidad.
+point|pɔɪnt|punto|sustantivos|That is a good point.|Ese es un buen punto.
+eye|aɪ|ojo|sustantivos|Close your eyes.|Cierra los ojos.
+side|saɪd|lado|sustantivos|Stay on the right side.|Quédate en el lado derecho.
+hand|hænd|mano|sustantivos|Raise your hand.|Levanta la mano.
+head|hed|cabeza|sustantivos|Nod your head.|Asiente con la cabeza.
+country|ˈkʌntri|país|sustantivos|Which country are you from?|¿De qué país eres?
+number|ˈnʌmbər|número|sustantivos|Pick a number.|Elige un número.
+night|naɪt|noche|tiempo|The night is dark.|La noche es oscura.
+question|ˈkwestʃən|pregunta|sustantivos|Any more questions?|¿Más preguntas?
+home|hoʊm|casa, hogar|casa|I am going home.|Voy a casa.
+water|ˈwɔːtər|agua|comida|Drink more water.|Bebe más agua.
+room|ruːm|habitación|casa|The room is big.|La habitación es grande.
+area|ˈeəriə|zona, área|sustantivos|This is a safe area.|Esta es una zona segura.
+story|ˈstɔːri|historia|sustantivos|Tell me a story.|Cuéntame una historia.
+study|ˈstʌdi|estudio|trabajo|The study of medicine takes years.|El estudio de medicina toma años.
+job|dʒɒb|empleo|trabajo|She found a new job.|Encontró un nuevo empleo.
+word|wɜːrd|palabra|sustantivos|Look up the word.|Busca la palabra.
+issue|ˈɪʃuː|problema|sustantivos|This is a big issue.|Este es un gran problema.
+service|ˈsɜːrvɪs|servicio|sustantivos|The service was fast.|El servicio fue rápido.
+friend|frend|amigo|familia|A true friend.|Un verdadero amigo.
+power|ˈpaʊər|poder|sustantivos|Knowledge is power.|El saber es poder.
+hour|aʊər|hora|tiempo|One more hour.|Una hora más.
+game|ɡeɪm|juego|sustantivos|Let us play a game.|Juguemos algo.
+line|laɪn|línea|sustantivos|Draw a line.|Dibuja una línea.
+member|ˈmembər|miembro|sustantivos|A club member.|Un miembro del club.
+car|kɑːr|coche|viajes|I need my car.|Necesito mi coche.
+city|ˈsɪti|ciudad|sustantivos|I love this city.|Amo esta ciudad.
+name|neɪm|nombre|sustantivos|My name is Carlos.|Mi nombre es Carlos.
+team|tiːm|equipo|sustantivos|The team won.|El equipo ganó.
+idea|aɪˈdɪə|idea|sustantivos|That is a smart idea.|Esa es una idea inteligente.
+body|ˈbɒdi|cuerpo|sustantivos|Exercise your body.|Ejercita tu cuerpo.
+parent|ˈpeərənt|padre, madre|familia|Call your parent.|Llama a tu padre.
+face|feɪs|cara|sustantivos|Wash your face.|Lávate la cara.
+office|ˈɔːfɪs|oficina|trabajo|She works in an office.|Trabaja en una oficina.
+door|dɔːr|puerta|casa|Open the door.|Abre la puerta.
+health|helθ|salud|sustantivos|Health is wealth.|La salud es riqueza.
+person|ˈpɜːrsən|persona|sustantivos|A nice person.|Una persona amable.
+war|wɔːr|guerra|sustantivos|End the war.|Termina la guerra.
+party|ˈpɑːrti|fiesta|sustantivos|Come to the party.|Ven a la fiesta.
+result|rɪˈzʌlt|resultado|sustantivos|Check the results.|Revisa los resultados.
+morning|ˈmɔːrnɪŋ|mañana|tiempo|Early morning.|Temprano en la mañana.
+reason|ˈriːzən|razón|sustantivos|Give me a reason.|Dame una razón.
+girl|ɡɜːrl|chica|familia|The girl smiled.|La chica sonrió.
+moment|ˈmoʊmənt|momento|tiempo|Wait a moment.|Un momento.
+food|fuːd|comida|comida|I love food.|Amo la comida.
+state|steɪt|estado|sustantivos|The state of Texas.|El estado de Texas.
+family|ˈfæməli|familia|familia|My family is big.|Mi familia es grande.
+group|ɡruːp|grupo|sustantivos|Work in a group.|Trabaja en grupo.
+problem|ˈprɒbləm|problema|sustantivos|Solve the problem.|Resuelve el problema.
+school|skuːl|escuela|trabajo|Go to school.|Ve a la escuela.
+student|ˈstjuːdənt|estudiante|trabajo|A good student.|Un buen estudiante.
+class|klæs|clase|trabajo|In class today.|En la clase de hoy.
+market|ˈmɑːrkɪt|mercado|sustantivos|Go to the market.|Ve al mercado.
+street|striːt|calle|sustantivos|Walk down the street.|Camina por la calle.
+plan|plæn|plan|sustantivos|Make a plan.|Haz un plan.
+dog|dɒɡ|perro|sustantivos|The dog barked.|El perro ladró.
+form|fɔːrm|formulario|sustantivos|Fill in the form.|Llena el formulario.
+picture|ˈpɪktʃər|foto|sustantivos|Take a picture.|Toma una foto.
+age|eɪdʒ|edad|sustantivos|At my age.|A mi edad.
+paper|ˈpeɪpər|papel|sustantivos|Write on paper.|Escribe en papel.
+music|ˈmjuːzɪk|música|sustantivos|I love music.|Amo la música.
+center|ˈsentər|centro|sustantivos|In the center.|En el centro.
+role|roʊl|rol|sustantivos|Play a role.|Juega un rol.
+model|ˈmɒdəl|modelo|sustantivos|A fashion model.|Un modelo de moda.
+summer|ˈsʌmər|verano|tiempo|Last summer.|El verano pasado.
+color|ˈkʌlər|color|sustantivos|What color?|¿Qué color?
+event|ɪˈvent|evento|sustantivos|A special event.|Un evento especial.
+population|ˌpɒpjuˈleɪʃən|población|sustantivos|World population.|Población mundial.
+technology|tekˈnɒlədʒi|tecnología|sustantivos|Modern technology.|Tecnología moderna.
+environment|ɪnˈvaɪrənmənt|medio ambiente|sustantivos|Protect the environment.|Protege el medio ambiente.
+energy|ˈenərdʒi|energía|sustantivos|Renewable energy.|Energía renovable.
+ attention|əˈtenʃən|atención|sustantivos|Pay attention.|Presta atención.
+future|ˈfjuːtʃər|futuro|sustantivos|In the future.|En el futuro.
+past|pæst|pasado|tiempo|In the past.|En el pasado.
+space|speɪs|espacio|sustantivos|Outer space.|Espacio exterior.
+nature|ˈneɪtʃər|naturaleza|sustantivos|Love nature.|Ama la naturaleza.
+weather|ˈweðər|clima|tiempo|The weather is nice.|El clima está agradable.
+season|ˈsiːzən|estación|tiempo|Four seasons.|Cuatro estaciones.
+spring|sprɪŋ|primavera|tiempo|In spring.|En primavera.
+winter|ˈwɪntər|invierno|tiempo|Cold winter.|Invierno frío.
+autumn|ˈɔːtəm|otoño|tiempo|In autumn.|En otoño.
+temperature|ˈtemprətʃər|temperatura|tiempo|High temperature.|Temperatura alta.
+wind|wɪnd|viento|tiempo|Strong wind.|Viento fuerte.
+cloud|klaʊd|nube|tiempo|White clouds.|Nubes blancas.
+rain|reɪn|lluvia|tiempo|Heavy rain.|Lluvia fuerte.
+storm|stɔːrm|tormenta|tiempo|A big storm.|Una gran tormenta.
+ocean|ˈoʊʃən|océano|sustantivos|The Pacific Ocean.|El océano Pacífico.
+mountain|ˈmaʊntən|montaña|sustantivos|Climb the mountain.|Escala la montaña.
+forest|ˈfɔːrɪst|bosque|sustantivos|Deep forest.|Bosque profundo.
+desert|ˈdezərt|desierto|sustantivos|Hot desert.|Desierto caliente.
+island|ˈaɪlənd|isla|sustantivos|Tropical island.|Isla tropical.
+beach|biːtʃ|playa|sustantivos|Sandy beach.|Playa de arena.
+lake|leɪk|lago|sustantivos|Blue lake.|Lago azul.
+valley|ˈvæli|valle|sustantivos|Green valley.|Valle verde.
+hill|hɪl|colina|sustantivos|Rolling hills.|Colinas onduladas.
+cave|keɪv|cueva|sustantivos|Dark cave.|Cueva oscura.
+bridge|brɪdʒ|puente|sustantivos|Cross the bridge.|Cruza el puente.
+castle|ˈkæsəl|castillo|sustantivos|Old castle.|Castillo antiguo.
+church|tʃɜːrtʃ|iglesia|sustantivos|Go to church.|Ir a la iglesia.
+museum|mjuːˈziːəm|museo|sustantivos|Visit the museum.|Visita el museo.
+hospital|ˈhɒspɪtəl|hospital|sustantivos|Go to the hospital.|Ve al hospital.
+library|ˈlaɪbrəri|biblioteca|sustantivos|At the library.|En la biblioteca.
+station|ˈsteɪʃən|estación|sustantivos|Train station.|Estación de tren.
+airport|ˈeərpɔːrt|aeropuerto|sustantivos|Go to the airport.|Ve al aeropuerto.
+restaurant|ˈrestərɒnt|restaurante|comida|Eat at a restaurant.|Come en un restaurante.
+hotel|hoʊˈtel|hotel|sustantivos|Stay at a hotel.|Quédate en un hotel.
+theater|ˈθiːətər|teatro|sustantivos|Go to the theater.|Ve al teatro.
+cinema|ˈsɪnəmə|cine|sustantivos|At the cinema.|En el cine.
+park|pɑːrk|parque|sustantivos|Children's park.|Parque infantil.
+zoo|zuː|zoológico|sustantivos|Go to the zoo.|Ve al zoológico.
+supermarket|ˈsuːpərmɑːrkɪt|supermercado|sustantivos|Go to the supermarket.|Ve al supermercado.
+bank|bæŋk|banco|sustantivos|Go to the bank.|Ve al banco.
+police|pəˈliːs|policía|sustantivos|Call the police.|Llama a la policía.
+fire|faɪər|fuego, incendio|sustantivos|Fire station.|Estación de bomberos.
+arm|ɑːrm|brazo|sustantivos|Break your arm.|Rompe tu brazo.
+foot|fʊt|pie|sustantivos|On foot.|A pie.
+elbow|ˈelboʊ|codo|sustantivos|Lean on your elbow.|Apóyate en tu codo.
+ankle|ˈæŋkəl|tobillo|sustantivos|Sprained ankle.|Tobillo torcido.
+thumb|θʌm|pulgar|sustantivos|Thumbs up.|Aprobado.
+toe|toʊ|dedo del pie|sustantivos|Stub your toe.|Golpea tu dedo del pie.
+waist|weɪst|cintura|sustantivos|Slim waist.|Cintura delgada.
+hip|hɪp|cadera|sustantivos|Dance with your hips.|Baila con las caderas.
+muscle|ˈmʌsəl|músculo|sustantivos|Build muscle.|Desarrolla músculos.
+eyelash|ˈaɪlæʃ|pestaña|sustantivos|Long eyelashes.|Pestañas largas.
+nail|neɪl|uña, clavo|sustantivos|Paint your nails.|Pinta tus uñas.
+rib|rɪb|costilla|sustantivos|Broken rib.|Costilla rota.
+lung|lʌŋ|pulmón|sustantivos|Healthy lungs.|Pulmones saludables.
+kidney|ˈkɪdni|riñón|sustantivos|Kidney stones.|Piedras en el riñón.
+pulse|pʌls|pulso|sustantivos|Check the pulse.|Revisa el pulso.
+forehead|ˈfɔːrɪd|frente|sustantivos|Wipe your forehead.|Limpia tu frente.
+cottage|ˈkɒtɪdʒ|cabaña|casa|Beach cottage.|Cabaña de playa.
+grandfather|ˈɡrændfɑːðər|abuelo|familia|My grandfather.|Mi abuelo.
+engine|ˈendʒɪn|motor, motor|sustantivos|Car engine.|Motor del coche.
+ticket|ˈtɪkɪt|boleto|sustantivos|Bus ticket.|Boleto de autobús.
+map|mæp|mapa|sustantivos|World map.|Mapa del mundo.
+key|kiː|llave, tecla|sustantivos|Door key.|Llave de la puerta.
+box|bɒks|caja|sustantivos|Big box.|Caja grande.
+bag|bæɡ|bolsa|sustantivos|Shopping bag.|Bolsa de compras.
+clock|klɒk|reloj|sustantivos|Wall clock.|Reloj de pared.
+camera|ˈkæmərə|cámara|sustantivos|Digital camera.|Cámara digital.
+phone|foʊn|teléfono|sustantivos|Mobile phone.|Teléfono móvil.
+computer|kəmˈpjuːtər|computadora|sustantivos|Desktop computer.|Computadora de escritorio.
+internet|ˈɪntərnet|internet|sustantivos|Surf the internet.|Navega por internet.
+email|ˈiːmeɪl|correo electrónico|sustantivos|Send an email.|Envía un correo electrónico.
+message|ˈmesɪdʒ|mensaje|sustantivos|Text message.|Mensaje de texto.
+password|ˈpæswɜːrd|contraseña|sustantivos|Enter your password.|Ingresa tu contraseña.
+website|ˈwebsaɪt|sitio web|sustantivos|Visit the website.|Visita el sitio web.
+video|ˈvɪdioʊ|video|sustantivos|Watch a video.|Mira un video.
+photo|ˈfoʊtoʊ|foto|sustantivos|Take a photo.|Toma una foto.
+app|æp|aplicación|sustantivos|Download the app.|Descarga la aplicación.
+machine|məˈʃiːn|máquina|sustantivos|A sewing machine.|Una máquina de coser.
+tool|tuːl|herramienta|sustantivos|Use the right tool.|Usa la herramienta correcta.
+factory|ˈfæktəri|fábrica|trabajo|Work in a factory.|Trabajar en una fábrica.
+store|stɔːr|tienda|sustantivos|Go to the store.|Ve a la tienda.
+shop|ʃɒp|tienda, taller|sustantivos|The book shop.|La tienda de libros.
+cost|kɒst|costo|sustantivos|The cost is high.|El costo es alto.
+price|praɪs|precio|sustantivos|What is the price?|¿Cuál es el precio?
+bill|bɪl|cuenta, factura|sustantivos|Pay the bill.|Paga la cuenta.
+tax|tæks|impuesto|sustantivos|Pay taxes.|Pagar impuestos.
+profit|ˈprɒfɪt|ganancia|sustantivos|Make a profit.|Generar ganancias.
+loss|lɒs|pérdida|sustantivos|Suffer a loss.|Sufrir una pérdida.
+debt|det|deuda|sustantivos|Pay off debt.|Pagar deudas.
+rent|rent|alquiler|sustantivos|Pay the rent.|Paga el alquiler.
+salary|ˈsæləri|salario|trabajo|Monthly salary.|Salario mensual.
+wage|weɪdʒ|salario, jornal|trabajo|Hourly wage.|Salario por hora.
+trade|treɪd|comercio|sustantivos|International trade.|Comercio internacional.
+industry|ˈɪndəstri|industria|sustantivos|Auto industry.|Industria automotriz.
+agriculture|ˈæɡrɪkʌltʃər|agricultura|sustantivos|Modern agriculture.|Agricultura moderna.
+economy|ɪˈkɒnəmi|economía|sustantivos|Global economy.|Economía global.
+politics|ˈpɒlɪtɪks|política|sustantivos|Play politics.|Hacer política.
+religion|rɪˈlɪdʒən|religión|sustantivos|Freedom of religion.|Libertad religiosa.
+culture|ˈkʌltʃər|cultura|sustantivos|World culture.|Cultura mundial.
+language|ˈlæŋɡwɪdʒ|idioma|trabajo|Learn a language.|Aprender un idioma.
+science|ˈsaɪəns|ciencia|trabajo|Study science.|Estudiar ciencia.
+math|mæθ|matemáticas|trabajo|Math class.|Clase de matemáticas.
+physics|ˈfɪzɪks|física|trabajo|Physics lesson.|Lección de física.
+biology|baɪˈɒlədʒi|biología|trabajo|Biology teacher.|Profesor de biología.
+chemistry|ˈkemɪstri|química|trabajo|Chemistry lab.|Laboratorio de química.
+geography|dʒiˈɒɡrəfi|geografía|trabajo|Geography class.|Clase de geografía.
+literature|ˈlɪtərətʃər|literatura|trabajo|English literature.|Literatura inglesa.
+philosophy|fɪˈlɒsəfi|filosofía|trabajo|Study philosophy.|Estudiar filosofía.
+psychology|saɪˈkɒlədʒi|psicología|trabajo|Study psychology.|Estudiar psicología.
+medicine|ˈmedɪsən|medicina|trabajo|Study medicine.|Estudiar medicina.
+law|lɔː|derecho, ley|trabajo|Study law.|Estudiar derecho.
+engineering|ˌendʒɪˈnɪərɪŋ|ingeniería|trabajo|Study engineering.|Estudiar ingeniería.
+architecture|ˈɑːrkɪtektʃər|arquitectura|trabajo|Study architecture.|Estudiar arquitectura.
+art|ɑːrt|arte|sustantivos|Modern art.|Arte moderno.
+painting|ˈpeɪntɪŋ|pintura|sustantivos|Oil painting.|Pintura al óleo.
+sculpture|ˈskʌlptʃər|escultura|sustantivos|Bronze sculpture.|Escultura de bronce.
+photography|fəˈtɒɡrəfi|fotografía|sustantivos|Digital photography.|Fotografía digital.
+concert|ˈkɒnsərt|concierto|sustantivos|Music concert.|Concierto de música.
+opera|ˈɒpərə|ópera|sustantivos|At the opera.|En la ópera.
+ballet|bæˈleɪ|ballet|sustantivos|Classical ballet.|Ballet clásico.
+comedy|ˈkɒmədi|comedia|sustantivos|Stand-up comedy.|Comedia en vivo.
+horror|ˈhɒrər|terror|sustantivos|Horror movie.|Película de terror.
+adventure|ədˈventʃər|aventura|sustantivos|Great adventure.|Gran aventura.
+mystery|ˈmɪstəri|misterio|sustantivos|Solve the mystery.|Resolver el misterio.
+romance|roʊˈmæns|romance|sustantivos|A beautiful romance.|Un hermoso romance.
+fantasy|ˈfæntəsi|fantasía|sustantivos|World of fantasy.|Mundo de fantasía.
+fiction|ˈfɪkʃən|ficción|sustantivos|Science fiction.|Ciencia ficción.
+documentary|ˌdɒkjuˈmentəri|documental|sustantivos|Watch a documentary.|Ver un documental.
+recipe|ˈresɪpi|receta|comida|Follow the recipe.|Sigue la receta.
+ingredient|ɪnˈɡriːdiənt|ingrediente|comida|Fresh ingredients.|Ingredientes frescos.
+breakfast|ˈbrekfəst|desayuno|comida|Eat breakfast.|Desayunar.
+lunch|lʌntʃ|almuerzo|comida|Have lunch.|Almorzar.
+dinner|ˈdɪnər|cena|comida|Cook dinner.|Cocinar la cena.
+snack|snæk|merienda|comida|Healthy snack.|Merienda saludable.
+meal|miːl|comida, comida|comida|Hot meal.|Comida caliente.
+diet|ˈdaɪət|dieta|comida|Balanced diet.|Dieta equilibrada.
+calorie|ˈkæləri|caloría|comida|Count calories.|Contar calorías.
+sugar|ˈʃʊɡər|azúcar|comida|No sugar.|Sin azúcar.
+salt|sɒlt|sal|comida|Add salt.|Agregar sal.
+pepper|ˈpepər|pimienta|comida|Black pepper.|Pimienta negra.
+flour|flaʊər|harina|comida|Bread flour.|Harina de trigo.
+butter|ˈbʌtər|mantequilla|comida|Melted butter.|Mantequilla derretida.
+milk|mɪlk|leche|comida|Cold milk.|Leche fría.
+juice|dʒuːs|jugo|comida|Orange juice.|Jugo de naranja.
+tea|tiː|té|comida|Green tea.|Té verde.
+coffee|ˈkɒfi|café|comida|Black coffee.|Café negro.
+bread|bred|pan|comida|Fresh bread.|Pan fresco.
+rice|raɪs|arroz|comida|White rice.|Arroz blanco.
+meat|miːt|carne|comida|Red meat.|Carne roja.
+fish|fɪʃ|pescado, pez|comida|Grilled fish.|Pescado a la parrilla.
+egg|eɡ|huevo|comida|Fried egg.|Huevo frito.
+cheese|tʃiːz|queso|comida|Swiss cheese.|Queso suizo.
+cake|keɪk|pastel, tarta|comida|Birthday cake.|Pastel de cumpleaños.
+pie|paɪ|tarta, pastel|comida|Apple pie.|Tarta de manzana.
+soup|suːp|sopa|comida|Hot soup.|Sopa caliente.
+salad|ˈsæləd|ensalada|comida|Green salad.|Ensalada verde.
+sandwich|ˈsænwɪtʃ|sándwich|comida|Chicken sandwich.|Sándwich de pollo.
+pasta|ˈpɑːstə|pasta|comida|Pasta with sauce.|Pasta con salsa.
+noodle|ˈnuːdəl|fideo|comida|Instant noodles.|Fideos instantáneos.
+cookie|ˈkʊki|galleta|comida|Chocolate cookie.|Galleta de chocolate.
+candy|ˈkændi|dulce, caramelo|comida|Eat candy.|Comer dulces.
+chocolate|ˈtʃɒklət|chocolate|comida|Dark chocolate.|Chocolate oscuro.
+ice cream|aɪs kriːm|helado|comida|Vanilla ice cream.|Helado de vainilla.
+happy|ˈhæpi|feliz|adjetivos|I am happy.|Estoy feliz.
+sad|sæd|triste|adjetivos|She is sad.|Ella está triste.
+angry|ˈæŋɡri|enojado|adjetivos|He is angry.|Él está enojado.
+scared|skerd|asustado|adjetivos|The child is scared.|El niño está asustado.
+excited|ɪkˈsaɪtɪd|emocionado|adjetivos|We are excited.|Estamos emocionados.
+tired|taɪərd|cansado|adjetivos|I am very tired.|Estoy muy cansado.
+hungry|ˈhʌŋɡri|con hambre|adjetivos|The child is hungry.|El niño tiene hambre.
+thirsty|ˈθɜːrsti|con sed|adjetivos|I am thirsty.|Tengo sed.
+sick|sɪk|enfermo|adjetivos|He is sick.|Él está enfermo.
+healthy|ˈhelθi|saludable|adjetivos|Eat healthy food.|Come comida saludable.
+strong|strɒŋ|fuerte|adjetivos|He is very strong.|Él es muy fuerte.
+weak|wiːk|débil|adjetivos|She felt weak.|Se sintió débil.
+fast|fæst|rápido|adjetivos|A fast car.|Un coche rápido.
+slow|sloʊ|lento|adjetivos|A slow process.|Un proceso lento.
+rich|rɪtʃ|rico|adjetivos|A rich man.|Un hombre rico.
+poor|pʊər|pobre|adjetivos|A poor family.|Una familia pobre.
+cheap|tʃiːp|barato|adjetivos|A cheap product.|Un producto barato.
+expensive|ɪkˈspensɪv|caro|adjetivos|An expensive house.|Una casa cara.
+dark|dɑːrk|oscuro|adjetivos|A dark room.|Una habitación oscura.
+bright|braɪt|brillante|adjetivos|A bright light.|Una luz brillante.
+quiet|ˈkwaɪət|tranquilo, silencioso|adjetivos|A quiet place.|Un lugar tranquilo.
+loud|laʊd|ruidoso|adjetivos|A loud noise.|Un ruido fuerte.
+soft|sɒft|suave|adjetivos|Soft pillow.|Almohada suave.
+hard|hɑːrd|duro, difícil|adjetivos|A hard test.|Un examen difícil.
+easy|ˈiːzi|fácil|adjetivos|An easy question.|Una pregunta fácil.
+difficult|ˈdɪfɪkəlt|difícil|adjetivos|A difficult task.|Una tarea difícil.
+dangerous|ˈdeɪndʒərəs|peligroso|adjetivos|A dangerous road.|Un camino peligroso.
+safe|seɪf|seguro|adjetivos|A safe place.|Un lugar seguro.
+beautiful|ˈbjuːtɪfəl|hermoso|adjetivos|A beautiful view.|Una vista hermosa.
+ugly|ˈʌɡli|feo|adjetivos|An ugly building.|Un edificio feo.
+dirty|ˈdɜːrti|sucio|adjetivos|Dirty clothes.|Ropa sucia.
+wet|wet|mojado|adjetivos|Wet clothes.|Ropa mojada.
+hot|hɒt|caliente|adjetivos|Hot weather.|Clima caliente.
+cold|koʊld|frío|adjetivos|Cold water.|Agua fría.
+warm|wɔːrm|cálido|adjetivos|Warm day.|Día cálido.
+cool|kuːl|fresco|adjetivos|Cool breeze.|Brisa fresca.
+sweet|swiːt|dulce|adjetivos|Sweet candy.|Dulce candy.
+sour|ˈsaʊər|agrio|adjetivos|Sour lemon.|Limón agrio.
+bitter|ˈbɪtər|amargo|adjetivos|Bitter coffee.|Café amargo.
+fresh|freʃ|fresco|adjetivos|Fresh fruit.|Fruta fresca.
+raw|rɔː|crudo|adjetivos|Raw meat.|Carne cruda.
+ripe|raɪp|maduro|adjetivos|Ripe fruit.|Fruta madura.
+empty|ˈempti|vacío|adjetivos|An empty room.|Una habitación vacía.
+full|fʊl|lleno|adjetivos|A full glass.|Un vaso lleno.
+heavy|ˈhevi|pesado|adjetivos|A heavy box.|Una caja pesada.
+light|laɪt|ligero, claro|adjetivos|A light bag.|Una bolsa ligera.
+wide|waɪd|ancho|adjetivos|A wide road.|Un camino ancho.
+narrow|ˈnæroʊ|estrecho|adjetivos|A narrow street.|Una calle estrecha.
+flat|flæt|plano|adjetivos|Flat surface.|Superficie plana.
+round|raʊnd|redondo|adjetivos|A round ball.|Una pelota redonda.
+straight|streɪt|recto|adjetivos|A straight line.|Una línea recta.
+sharp|ʃɑːrp|afilado|adjetivos|A sharp knife.|Un cuchillo afilado.
+smooth|smuːð|suave|adjetivos|Smooth skin.|Piel suave.
+rough|rʌf|áspero|adjetivos|Rough surface.|Superficie áspera.
+thin|θɪn|delgado, fino|adjetivos|A thin book.|Un libro fino.
+thick|θɪk|grueso|adjetivos|A thick wall.|Una pared gruesa.
+deep|diːp|profundo|adjetivos|Deep water.|Agua profunda.
+shallow|ˈʃæloʊ|poco profundo|adjetivos|Shallow pool.|Piscina poco profunda.
+simple|ˈsɪmpəl|simple|adjetivos|A simple problem.|Un problema simple.
+complex|ˈkɒmpleks|complejo|adjetivos|A complex issue.|Un asunto complejo.
+ancient|ˈeɪnʃənt|antiguo|adjetivos|Ancient ruins.|Ruinas antiguas.
+modern|ˈmɒdərn|moderno|adjetivos|Modern design.|Diseño moderno.
+national|ˈnæʃənəl|nacional|adjetivos|National park.|Parque nacional.
+international|ˌɪntərˈnæʃənəl|internacional|adjetivos|International airport.|Aeropuerto internacional.
+political|pəˈlɪtɪkəl|político|adjetivos|Political leader.|Líder político.
+medical|ˈmedɪkəl|médico|adjetivos|Medical student.|Estudiante de medicina.
+technical|ˈteknɪkəl|técnico|adjetivos|Technical support.|Soporte técnico.
+personal|ˈpɜːrsənəl|personal|adjetivos|Personal information.|Información personal.
+general|ˈdʒenərəl|general|adjetivos|General knowledge.|Conocimiento general.
+special|ˈspeʃəl|especial|adjetivos|Special occasion.|Ocasión especial.
+basic|ˈbeɪsɪk|básico|adjetivos|Basic needs.|Necesidades básicas.
+effective|ɪˈfektɪv|efectivo|adjetivos|Effective method.|Método efectivo.
+creative|kriˈeɪtɪv|creativo|adjetivos|Creative idea.|Idea creativa.
+reliable|rɪˈlaɪəbəl|confiable|adjetivos|Reliable source.|Fuente confiable.
+stable|ˈsteɪbəl|estable|adjetivos|Stable economy.|Economía estable.
+comfortable|ˈkʌmftəbəl|cómodo|adjetivos|Comfortable chair.|Silla cómoda.
+pleasant|ˈplezənt|agradable|adjetivos|Pleasant weather.|Clima agradable.
+interesting|ˈɪntrəstɪŋ|interesante|adjetivos|Interesting book.|Libro interesante.
+boring|ˈbɔːrɪŋ|aburrido|adjetivos|Boring movie.|Película aburrida.
+correct|kəˈrekt|correcto|adjetivos|Correct answer.|Respuesta correcta.
+wrong|rɒŋ|incorrecto|adjetivos|Wrong answer.|Respuesta incorrecta.
+ready|ˈredi|listo|adjetivos|Are you ready?|¿Estás listo?
+afraid|əˈfreɪd|asustado, con miedo|adjetivos|I am afraid.|Tengo miedo.
+alone|əˈloʊn|solo|adjetivos|She is alone.|Ella está sola.
+busy|ˈbɪzi|ocupado|adjetivos|I am busy.|Estoy ocupado.
+lucky|ˈlʌki|afortunado|adjetivos|Lucky day.|Día de suerte.
+polite|pəˈlaɪt|amable, educado|adjetivos|A polite person.|Una persona educada.
+rude|ruːd|grosero|adjetivos|A rude comment.|Un comentario grosero.
+honest|ˈɒnɪst|honesto|adjetivos|An honest answer.|Una respuesta honesta.
+brave|breɪv|valiente|adjetivos|A brave soldier.|Un soldado valiente.
+gentle|ˈdʒentəl|amable, suave|adjetivos|A gentle touch.|Un toque suave.
+strict|strɪkt|estricto|adjetivos|A strict teacher.|Un profesor estricto.
+smart|smɑːrt|inteligente|adjetivos|A smart student.|Un estudiante inteligente.
+clever|ˈklevər|listo, inteligente|adjetivos|A clever idea.|Una idea ingeniosa.
+foolish|ˈfuːlɪʃ|tonto|adjetivos|A foolish mistake.|Un error tonto.
+terrible|ˈterəbəl|terrible|adjetivos|Terrible weather.|Clima terrible.
+wonderful|ˈwʌndərfəl|maravilloso|adjetivos|A wonderful day.|Un día maravilloso.
+awful|ˈɔːfəl|horrible|adjetivos|Awful taste.|Sabor horrible.
+excellent|ˈeksələnt|excelente|adjetivos|Excellent work.|Trabajo excelente.
+perfect|ˈpɜːrfɪkt|perfecto|adjetivos|A perfect score.|Una puntuación perfecta.
+impossible|ɪmˈpɒsəbəl|imposible|adjetivos|Impossible task.|Tarea imposible.
+possible|ˈpɒsəbəl|posible|adjetivos|Anything is possible.|Todo es posible.
+obvious|ˈɒbviəs|obvio|adjetivos|Obvious answer.|Respuesta obvia.
+certain|ˈsɜːrtən|seguro, cierto|adjetivos|I am certain.|Estoy seguro.
+familiar|fəˈmɪliər|familiar|adjetivos|A familiar face.|Una cara conocida.
+strange|streɪndʒ|extraño|adjetivos|A strange noise.|Un ruido extraño.
+normal|ˈnɔːrməl|normal|adjetivos|Normal behavior.|Comportamiento normal.
+popular|ˈpɒpjʊlər|popular|adjetivos|Popular music.|Música popular.
+traditional|trəˈdɪʃənəl|tradicional|adjetivos|Traditional food.|Comida tradicional.
+cultural|ˈkʌltʃərəl|cultural|adjetivos|Cultural event.|Evento cultural.
+human|ˈhjuːmən|humano|adjetivos|Human being.|Ser humano.
+social|ˈsoʊʃəl|social|adjetivos|Social media.|Redes sociales.
+mental|ˈmentəl|mental|adjetivos|Mental health.|Salud mental.
+actual|ˈæktʃuəl|actual, real|adjetivos|Actual situation.|Situación actual.
+specific|spəˈsɪfɪk|específico|adjetivos|Specific details.|Detalles específicos.
+particular|pərˈtɪkjʊlər|particular|adjetivos|In particular.|En particular.
+major|ˈmeɪdʒər|principal, mayor|adjetivos|Major problem.|Problema principal.
+primary|ˈpraɪməri|primario|adjetivos|Primary school.|Escuela primaria.
+successful|səkˈsesfəl|exitoso|adjetivos|Successful business.|Negocio exitoso.
+competitive|kəmˈpetɪtɪv|competitivo|adjetivos|Competitive market.|Mercado competitivo.
+flexible|ˈfleksəbəl|flexible|adjetivos|Flexible schedule.|Horario flexible.
+secure|sɪˈkjʊər|seguro|adjetivos|Secure connection.|Conexión segura.
+attractive|əˈtræktɪv|atractivo|adjetivos|Attractive design.|Diseño atractivo.
+exciting|ɪkˈsaɪtɪŋ|emocionante|adjetivos|Exciting news.|Noticias emocionantes.
+tough|tʌf|duro, difícil|adjetivos|Tough decision.|Decisión difícil.
+neat|niːt|ordenado|adjetivos|Neat room.|Habitación ordenada.
+tidy|ˈtaɪdi|arreglado|adjetivos|Tidy desk.|Escritorio arreglado.
+messy|ˈmesi|desordenado|adjetivos|Messy room.|Habitación desordenada.
+spicy|ˈspaɪs|picante|adjetivos|Spicy food.|Comida picante.
+mild|maɪld|suave, moderado|adjetivos|Mild flavor.|Sabor suave.
+plain|pleɪn|sencillo|adjetivos|Plain yogurt.|Yogur natural.
+pure|pjʊər|puro|adjetivos|Pure water.|Agua pura.
+fake|feɪk|falso|adjetivos|Fake money.|Dinero falso.
+real|riːl|real|adjetivos|Real life.|Vida real.
+entire|ɪnˈtaɪər|entero|adjetivos|Entire world.|Mundo entero.
+extra|ˈekstrə|extra|adjetivos|Extra cost.|Costo extra.
+total|ˈtoʊtəl|total|adjetivos|Total amount.|Cantidad total.
+equal|ˈiːkwəl|igual|adjetivos|Equal rights.|Derechos iguales.
+separate|ˈsepəreɪt|separado|adjetivos|Separate rooms.|Habitaciones separadas.
+independent|ˌɪndɪˈpendənt|independiente|adjetivos|Independent country.|País independiente.
+responsible|rɪˈspɒnsəbəl|responsable|adjetivos|Responsible person.|Persona responsable.
+necessary|ˈnesəsəri|necesario|adjetivos|Necessary step.|Paso necesario.
+constant|ˈkɒnstənt|constante|adjetivos|Constant change.|Cambio constante.
+appropriate|əˈproʊpriət|apropiado|adjetivos|Appropriate behavior.|Comportamiento apropiado.
+brief|briːf|breve|adjetivos|Brief meeting.|Reunión breve.
+minor|ˈmaɪnər|menor|adjetivos|Minor issue.|Problema menor.
+former|ˈfɔːrmər|anterior|adjetivos|Former president.|Presidente anterior.
+latter|ˈlætər|posterior|adjetivos|The latter option.|La segunda opción.
+opposite|ˈɒpəzɪt|opuesto|adjetivos|Opposite side.|Lado opuesto.
+similar|ˈsɪmɪlər|similar|adjetivos|Similar idea.|Idea similar.
+ordinary|ˈɔːrdɪneri|ordinario|adjetivos|Ordinary day.|Día ordinario.
+original|əˈrɪdʒɪnəl|original|adjetivos|Original idea.|Idea original.
+typical|ˈtɪpɪkəl|típico|adjetivos|Typical example.|Ejemplo típico.
+unique|juːˈniːk|único|adjetivos|Unique experience.|Experiencia única.
+various|ˈveəriəs|varios|adjetivos|Various reasons.|Varias razones.
+visible|ˈvɪzəbəl|visible|adjetivos|Visible results.|Resultados visibles.
+massive|ˈmæsɪv|masivo|adjetivos|Massive building.|Edificio masivo.
+tiny|ˈtaɪni|diminuto|adjetivos|Tiny insect.|Insecto diminuto.
+huge|hjuːdʒ|enorme|adjetivos|Huge building.|Edificio enorme.
+enormous|ɪˈnɔːrməs|enorme|adjetivos|Enormous size.|Tamaño enorme.
+vast|væst|extenso|adjetivos|Vast ocean.|Océano extenso.
+dull|dʌl|apagado, aburrido|adjetivos|Dull color.|Color apagado.
+mere|mɪər|mero, simple|adjetivos|Mere coincidence.|Simple coincidencia.
+slight|slaɪt|ligero|adjetivos|Slight change.|Ligero cambio.
+prime|praɪm|principal|adjetivos|Prime example.|Ejemplo principal.
+chief|tʃiːf|principal|adjetivos|Chief reason.|Razón principal.
+main|meɪn|principal|adjetivos|Main entrance.|Entrada principal.
+top|tɒp|principal, superior|adjetivos|Top priority.|Prioridad principal.
+best|best|mejor|adjetivos|Best friend.|Mejor amigo.
+worst|wɜːrst|peor|adjetivos|Worst case.|Peor caso.
+worse|wɜːrs|peor|adjetivos|Getting worse.|Empeorando.
+superior|suːˈpɪriər|superior|adjetivos|Superior quality.|Calidad superior.
+inferior|ɪnˈfɪriər|inferior|adjetivos|Inferior product.|Producto inferior.
+adequate|ˈædɪkwət|adecuado|adjetivos|Adequate response.|Respuesta adecuada.
+sufficient|səˈfɪʃənt|suficiente|adjetivos|Sufficient evidence.|Evidencia suficiente.
+abundant|əˈbʌndənt|abundante|adjetivos|Abundant resources.|Recursos abundantes.
+scarce|skers|escaso|adjetivos|Scarce resources.|Recursos escasos.
+rare|reər|raro|adjetivos|Rare species.|Especie rara.
+common|ˈkɒmən|común|adjetivos|Common problem.|Problema común.
+usual|ˈjuːʒuəl|usual|adjetivos|Usual routine.|Rutina usual.
+unusual|ʌnˈjuːʒuəl|inusual|adjetivos|Unusual situation.|Situación inusual.
+frequent|ˈfriːkwənt|frecuente|adjetivos|Frequent visitor.|Visitante frecuente.
+occasional|əˈkeɪʒənəl|ocasional|adjetivos|Occasional rain.|Lluvia ocasional.
+regular|ˈreɡjʊlər|regular|adjetivos|Regular exercise.|Ejercicio regular.
+continual|kənˈtɪnjuəl|continuo|adjetivos|Continual improvement.|Mejora continua.
+steady|ˈstedi|constante, estable|adjetivos|Steady growth.|Crecimiento constante.
+rapid|ˈræpɪd|rápido|adjetivos|Rapid change.|Cambio rápido.
+gradual|ˈɡrædʒuəl|gradual|adjetivos|Gradual improvement.|Mejora gradual.
+sudden|ˈsʌdən|repentino|adjetivos|Sudden change.|Cambio repentino.
+immediate|ɪˈmiːdiət|inmediato|adjetivos|Immediate response.|Respuesta inmediata.
+prompt|prɒmt|pronto|adjetivos|Prompt action.|Acción pronta.
+delayed|dɪˈleɪd|retrasado|adjetivos|Delayed flight.|Vuelo retrasado.
+early|ˈɜːrli|temprano|adjetivos|Early morning.|Mañana temprana.
+late|leɪt|tarde|adjetivos|Late night.|Noche tardía.
+current|ˈkʌrənt|actual, presente|adjetivos|Current situation.|Situación actual.
+recent|ˈriːsənt|reciente|adjetivos|Recent events.|Eventos recientes.
+previous|ˈpriːviəs|anterior|adjetivos|Previous experience.|Experiencia anterior.
+final|ˈfaɪnəl|final|adjetivos|Final exam.|Examen final.
+initial|ɪˈnɪʃəl|inicial|adjetivos|Initial stage.|Etapa inicial.
+secondary|ˈsekənderi|secundario|adjetivos|Secondary school.|Escuela secundaria.
+tertiary|ˈterʃəri|terciario|adjetivos|Tertiary education.|Educación terciaria.
+overall|ˌoʊvərˈɔːl|general|adjetivos|Overall impression.|Impresión general.
+domestic|dəˈmestɪk|doméstico|adjetivos|Domestic flight.|Vuelo doméstico.
+foreign|ˈfɔːrən|extranjero|adjetivos|Foreign language.|Idioma extranjero.
+global|ˈɡloʊbəl|global|adjetivos|Global warming.|Calentamiento global.
+local|ˈloʊkəl|local|adjetivos|Local community.|Comunidad local.
+native|ˈneɪtɪv|nativo|adjetivos|Native language.|Idioma nativo.
+official|əˈfɪʃəl|oficial|adjetivos|Official document.|Documento oficial.
+private|ˈpraɪvɪt|privado|adjetivos|Private property.|Propiedad privada.
+public|ˈpʌblɪk|público|adjetivos|Public transport.|Transporte público.
+secret|ˈsiːkrɪt|secreto|adjetivos|Secret plan.|Plan secreto.
+closed|kloʊzd|cerrado|adjetivos|Closed window.|Ventana cerrada.
+alive|əˈlaɪv|vivo|adjetivos|Stay alive.|Mantenerse vivo.
+dead|ded|muerto|adjetivos|Dead end.|Callejón sin salida.
+still|stɪl|quieto, inmóvil|adjetivos|Stay quiet.|Quédate quieto.
+silent|ˈsaɪlənt|silencioso|adjetivos|Silent night.|Noche silenciosa.
+calm|kɑːm|tranquilo|adjetivos|Calm sea.|Mar tranquilo.
+peaceful|ˈpiːsfəl|pacífico|adjetivos|Peaceful place.|Lugar pacífico.
+noisy|ˈnɔɪzi|ruidoso|adjetivos|Noisy street.|Calle ruidosa.
+wild|waɪld|salvaje|adjetivos|Wild animal.|Animal salvaje.
+useful|ˈjuːsfəl|útil|adjetivos|Useful tool.|Herramienta útil.
+useless|ˈjuːsləs|inútil|adjetivos|Useless effort.|Esfuerzo inútil.
+valuable|ˈvæljuəbəl|valioso|adjetivos|Valuable information.|Información valiosa.
+worthless|ˈwɜːrθləs|inútil|adjetivos|Worthless object.|Objeto inútil.
+precious|ˈpreʃəs|precioso|adjetivos|Precious time.|Tiempo precioso.
+tremendous|trɪˈmendəs|enorme|adjetivos|Tremendous effort.|Enorme esfuerzo.
+significant|sɪɡˈnɪfɪkənt|significativo|adjetivos|Significant change.|Cambio significativo.
+considerable|kənˈsɪdərəbəl|considerable|adjetivos|Considerable amount.|Cantidad considerable.
+substantial|səbˈstænʃəl|sustancial|adjetivos|Substantial increase.|Aumento sustancial.
+minute|maɪˈnjuːt|diminuto|adjetivos|Minute detail.|Detalle diminuto.
+sole|soʊl|único|adjetivos|Sole purpose.|Único propósito.
+subtle|ˈsʌtəl|sutil|adjetivos|Subtle change.|Cambio sutil.
+evident|ˈevɪdənt|evidente|adjetivos|Evident fact.|Hecho evidente.
+apparent|əˈpærənt|aparente|adjetivos|Apparent reason.|Razón aparente.
+sure|ʃʊər|seguro|adjetivos|Sure thing.|Seguro que sí.
+confident|ˈkɒnfɪdənt|seguro de sí mismo|adjetivos|Confident person.|Persona segura.
+doubtful|ˈdaʊtfəl|dudoso|adjetivos|Doubtful outcome.|Resultado dudoso.
+uncertain|ʌnˈsɜːrtən|incierto|adjetivos|Uncertain future.|Futuro incierto.
+definite|ˈdefɪnɪt|definido|adjetivos|Definite answer.|Respuesta definida.
+vague|veɪg|vago|adjetivos|Vague idea.|Idea vaga.
+individual|ˌɪndɪˈvɪdʒuəl|individual|adjetivos|Individual effort.|Esfuerzo individual.
+collective|kəˈlektɪv|colectivo|adjetivos|Collective effort.|Esfuerzo colectivo.
+mutual|ˈmjuːtʃuəl|mutuo|adjetivos|Mutual agreement.|Acuerdo mutuo.
+shared|ʃerd|compartido|adjetivos|Shared experience.|Experiencia compartida.
+respective|rɪˈspektɪv|respectivo|adjetivos|Respective roles.|Roles respectivos.
+distinct|dɪˈstɪŋkt|distinto|adjetivos|Distinct characteristics.|Características distintas.
+peculiar|pɪˈkjuːliər|peculiar|adjetivos|Peculiar behavior.|Comportamiento peculiar.
+unfamiliar|ˌʌnfəˈmɪliər|desconocido|adjetivos|Unfamiliar place.|Lugar desconocido.
+alien|ˈeɪliən|ajeno|adjetivos|Alien concept.|Concepto ajeno.
+natural|ˈnætʃərəl|natural|adjetivos|Natural beauty.|Belleza natural.
+artificial|ˌɑːrtɪˈfɪʃəl|artificial|adjetivos|Artificial light.|Luz artificial.
+synthetic|sɪnˈθetɪk|sintético|adjetivos|Synthetic material.|Material sintético.
+genuine|ˈdʒenjuɪn|genuino|adjetivos|Genuine leather.|Cuero genuino.
+authentic|ɔːˈθentɪk|auténtico|adjetivos|Authentic experience.|Experiencia auténtica.
+false|fɔːls|falso|adjetivos|False alarm.|Falsa alarma.
+true|truː|verdadero|adjetivos|True story.|Historia verdadera.
+accurate|ˈækjʊrət|preciso|adjetivos|Accurate information.|Información precisa.
+precise|prɪˈsaɪs|preciso|adjetivos|Precise measurement.|Medida precisa.
+exact|ɪɡˈzækt|exacto|adjetivos|Exact number.|Número exacto.
+approximate|əˈprɒksɪmət|aproximado|adjetivos|Approximate time.|Tiempo aproximado.
+detailed|ˈdiːteɪld|detallado|adjetivos|Detailed plan.|Plan detallado.
+thorough|ˈθɜːroʊ|minucioso|adjetivos|Thorough investigation.|Investigación minuciosa.
+complete|kəmˈpliːt|completo|adjetivos|Complete set.|Conjunto completo.
+incomplete|ˌɪnkəmˈpliːt|incompleto|adjetivos|Incomplete work.|Trabajo incompleto.
+whole|hoʊl|entero|adjetivos|Whole day.|Día entero.
+partial|ˈpɑːrʃəl|parcial|adjetivos|Partial answer.|Respuesta parcial.
+absolute|ˈæbsəluːt|absoluto|adjetivos|Absolute power.|Poder absoluto.
+relative|ˈrelətɪv|relativo|adjetivos|Relative truth.|Verdad relativa.
+objective|əbˈdʒektɪv|objetivo|adjetivos|Objective analysis.|Análisis objetivo.
+subjective|səbˈdʒektɪv|subjetivo|adjetivos|Subjective opinion.|Opinión subjetiva.
+fair|feər|justo|adjetivos|Fair decision.|Decisión justa.
+unfair|ʌnˈfeər|injusto|adjetivos|Unfair treatment.|Trato injusto.
+biased|ˈbaɪəst|parcial|adjetivos|Biased opinion.|Opinión parcial.
+impartial|ɪmˈpɑːrʃəl|imparcial|adjetivos|Impartial judge.|Juez imparcial.
+neutral|ˈnjuːtrəl|neutral|adjetivos|Neutral position.|Posición neutral.
+positive|ˈpɒzətɪv|positivo|adjetivos|Positive attitude.|Actitud positiva.
+negative|ˈneɡətɪv|negativo|adjetivos|Negative result.|Resultado negativo.
+optimistic|ˌɒptɪˈmɪstɪk|optimista|adjetivos|Optimistic view.|Vista optimista.
+pessimistic|ˌpesɪˈmɪstɪk|pesimista|adjetivos|Pessimistic view.|Vista pesimista.
+hopeful|ˈhoʊpfəl|esperanzado|adjetivos|Hopeful outcome.|Resultado esperanzador.
+hopeless|ˈhoʊpləs|desesperanzado|adjetivos|Hopeless situation.|Situación desesperanzadora.
+insecure|ˌɪnsɪˈkjʊər|inseguro|adjetivos|Insecure person.|Persona insegura.
+cowardly|ˈkaʊərdli|cobarde|adjetivos|Cowardly act.|Acto cobarde.
+fearless|ˈfɪərləs|intrépido|adjetivos|Fearless leader.|Líder intrépido.
+cautious|ˈkɔːʃəs|cauteloso|adjetivos|Cautious approach.|Enfoque cauteloso.
+reckless|ˈrekləs|temerario|adjetivos|Reckless driving.|Conducción temeraria.
+careful|ˈkeərfəl|cuidadoso|adjetivos|Careful analysis.|Análisis cuidadoso.
+careless|ˈkeərləs|descuidado|adjetivos|Careless mistake.|Error descuidado.
+thoughtful|ˈθɔːtfəl|considerado|adjetivos|Thoughtful gift.|Regalo considerado.
+selfish|ˈselfɪʃ|egoísta|adjetivos|Selfish person.|Persona egoísta.
+generous|ˈdʒenərəs|generoso|adjetivos|Generous offer.|Oferta generosa.
+greedy|ˈɡriːdi|avariento|adjetivos|Greedy person.|Persona avarienta.
+humble|ˈhʌmbəl|humilde|adjetivos|Humble person.|Persona humilde.
+arrogant|ˈærəɡənt|arrogante|adjetivos|Arrogant attitude.|Actitud arrogante.
+modest|ˈmɒdɪst|modesto|adjetivos|Modest request.|Petición modesta.
+proud|praʊd|orgulloso|adjetivos|Proud parent.|Padre orgulloso.
+shy|ʃaɪ|tímido|adjetivos|Shy person.|Persona tímida.
+bold|boʊld|audaz|adjetivos|Bold move.|Movimiento audaz.
+timid|ˈtɪmɪd|tímido|adjetivos|Timid child.|Niño tímido.
+outgoing|ˌaʊtˈɡoʊɪŋ|extrovertido|adjetivos|Outgoing person.|Persona extrovertida.
+reserved|rɪˈzɜːrvd|reservado|adjetivos|Reserved person.|Persona reservada.
+sociable|ˈsoʊʃəbəl|sociable|adjetivos|Sociable person.|Persona sociable.
+friendly|ˈfrendli|amigable|adjetivos|Friendly person.|Persona amigable.
+hostile|ˈhɒstaɪl|hostil|adjetivos|Hostile environment.|Entorno hostil.
+aggressive|əˈɡresɪv|agresivo|adjetivos|Aggressive behavior.|Comportamiento agresivo.
+violent|ˈvaɪələnt|violento|adjetivos|Violent act.|Acto violento.
+harsh|hɑːrʃ|duro|adjetivos|Harsh reality.|Realidad dura.
+intense|ɪnˈtens|intenso|adjetivos|Intense heat.|Calor intenso.
+moderate|ˈmɒdərət|moderado|adjetivos|Moderate temperature.|Temperatura moderada.
+extreme|ɪkˈstriːm|extremo|adjetivos|Extreme weather.|Clima extremo.
+severe|sɪˈvɪər|severo|adjetivos|Severe storm.|Tormenta severa.
+lenient|ˈliːniənt|indulgente|adjetivos|Lenient teacher.|Profesor indulgente.
+vivid|ˈvɪvɪd|vívido|adjetivos|Vivid memory.|Recuerdo vívido.
+identical|aɪˈdentɪkəl|idéntico|adjetivos|Identical twin.|Gemelo idéntico.
+different|ˈdɪfrənt|distinto|adjetivos|Different approach.|Enfoque distinto.
+alike|əˈlaɪk|parecido|adjetivos|Very similar.|Muy parecido.
+contradictory|ˌkɒntrəˈdɪktəri|contradictorio|adjetivos|Contradictory statements.|Declaraciones contradictorias.
+consistent|kənˈsɪstənt|consistente|adjetivos|Consistent results.|Resultados consistentes.
+contrary|ˈkɒntrəri|contrario|adjetivos|Contrary to belief.|Contrario a la creencia.
+variable|ˈveəriəbəl|variable|adjetivos|Variable weather.|Clima variable.
+fixed|fɪkst|fijo|adjetivos|Fixed price.|Precio fijo.
+rigid|ˈrɪdʒɪd|rígido|adjetivos|Rigid structure.|Estructura rígida.
+stiff|stɪf|tieso|adjetivos|Stiff material.|Material tieso.
+loose|luːs|suelto|adjetivos|Loose clothing.|Ropa suelta.
+tight|taɪt|apretado|adjetivos|Tight squeeze.|Estrecho apretón.
+firm|fɜːrm|firme|adjetivos|Firm handshake.|Apretón de manos firme.
+elastic|ɪˈlæstɪk|elástico|adjetivos|Elastic band.|Banda elástica.
+solid|ˈsɒlɪd|sólido|adjetivos|Solid ground.|Suelo sólido.
+liquid|ˈlɪkwɪd|líquido|adjetivos|Liquid state.|Estado líquido.
+frozen|ˈfroʊzən|congelado|adjetivos|Frozen food.|Comida congelada.
+melted|ˈmeltɪd|derretido|adjetivos|Melted butter.|Mantequilla derretida.
+boiled|bɔɪld|hervido|adjetivos|Boiled egg.|Huevo hervido.
+fried|fraɪd|frito|adjetivos|Fried chicken.|Pollo frito.
+grilled|ɡrɪld|a la parrilla|adjetivos|Grilled fish.|Pescado a la parrilla.
+roasted|ˈroʊstɪd|asado|adjetivos|Roasted meat.|Carne asada.
+baked|beɪkt|horneado|adjetivos|Baked bread.|Pan horneado.
+unripe|ʌnˈraɪp|verde|adjetivos|Unripe fruit.|Fruta verde.
+stale|steɪl|rancio|adjetivos|Stale bread.|Pan rancio.
+crispy|ˈkrɪski|crujiente|adjetivos|Crispy chips.|Papas crujientes.
+crunchy|ˈkrʌntʃi|crujiente|adjetivos|Crunchy vegetables.|Verduras crujientes.
+tender|ˈtendər|tierno|adjetivos|Tender meat.|Carne tierna.
+chewy|ˈtʃuːi|masticable|adjetivos|Chewy candy.|Caramelo masticable.
+fluffy|ˈflʌfi|esponjoso|adjetivos|Fluffy pillow.|Almohada esponjosa.
+furry|ˈfɜːri|peludo|adjetivos|Furry animal.|Animal peludo.
+feathery|ˈfeðəri|plumoso|adjetivos|Feathery wings.|Alas plumosas.
+scaly|ˈskeɪli|escamoso|adjetivos|Scaly skin.|Piel escamosa.
+slimy|ˈslaɪmi|viscoso|adjetivos|Slimy texture.|Textura viscosa.
+sticky|ˈstɪki|pegajoso|adjetivos|Sticky surface.|Superficie pegajosa.
+greasy|ˈɡriːzi|grasiento|adjetivos|Greasy food.|Comida grasienta.
+oily|ˈɔɪli|aceitoso|adjetivos|Oily skin.|Piel aceitosa.
+moist|mɔɪst|húmedo|adjetivos|Moist soil.|Suelo húmedo.
+damp|dæmp|húmedo|adjetivos|Damp cloth.|Tela húmeda.
+soaked|soʊkt|empapado|adjetivos|Soaked clothes.|Ropa empapada.
+soggy|ˈsɒɡi|empapado|adjetivos|Soggy bread.|Pan empapado.
+mushy|ˈmʌʃi|blandito|adjetivos|Mushy food.|Comida blandita.
+squishy|ˈskwɪʃi|blando|adjetivos|Squishy texture.|Textura blanda.
+spongy|ˈspʌndʒi|esponjoso|adjetivos|Spongy material.|Material esponjoso.
+porous|ˈpɔːrəs|poroso|adjetivos|Porous surface.|Superficie porosa.
+dense|dens|denso|adjetivos|Dense forest.|Bosque denso.
+sparse|spers|escaso|adjetivos|Sparse population.|Población escasa.
+coarse|kɔːrs|grueso|adjetivos|Coarse sand.|Arena gruesa.
+fine|faɪn|fino|adjetivos|Fine sand.|Arena fina.
+polished|ˈpɒlɪʃt|pulido|adjetivos|Polished surface.|Superficie pulida.
+matte|mæt|mate|adjetivos|Matte finish.|Acabado mate.
+glossy|ˈɡlɒsi|brillante|adjetivos|Glossy surface.|Superficie brillante.
+shiny|ˈʃaɪni|brillante|adjetivos|Shiny surface.|Superficie brillante.
+dim|dɪm|tenue|adjetivos|Dim light.|Luz tenue.
+muted|ˈmjuːtɪd|apagado|adjetivos|Muted colors.|Colores apagados.
+pale|peɪl|pálido|adjetivos|Pale skin.|Piel pálida.
+rosy|ˈroʊzi|sonrosado|adjetivos|Rosy cheeks.|Mejillas sonrosadas.
+tanned|tænd|bronceado|adjetivos|Tanned skin.|Piel bronceada.
+tan|tæn|bronceado|adjetivos|Tan color.|Color bronceado.
+bronzed|ˈbrɒnzd|bronceado|adjetivos|Bronzed skin.|Piel bronceada.
+freckled|ˈfrekəld|pecoso|adjetivos|Freckled face.|Cara pecosa.
+wrinkled|ˈrɪŋkəld|arrugado|adjetivos|Wrinkled skin.|Piel arrugada.
+scarred|skɑːrd|cicatrizado|adjetivos|Scarred face.|Cara cicatrizada.
+blemished|ˈblemɪʃt|con imperfecciones|adjetivos|Blemished skin.|Piel con imperfecciones.
+flawless|ˈflɔːləs|impecable|adjetivos|Flawless skin.|Piel impecable.
+handsome|ˈhænsəm|guapo|adjetivos|Handsome man.|Hombre guapo.
+pretty|ˈprɪti|bonito|adjetivos|Pretty girl.|Chica bonita.
+gorgeous|ˈɡɔːrdʒəs|precioso|adjetivos|Gorgeous sunset.|Atardecer precioso.
+stunning|ˈstʌnɪŋ|deslumbrante|adjetivos|Stunning view.|Vista deslumbrante.
+elegant|ˈelɪɡənt|elegante|adjetivos|Elegant dress.|Vestido elegante.
+sophisticated|səˈfɪstɪkeɪtɪd|sofisticado|adjetivos|Sophisticated design.|Diseño sofisticado.
+classy|ˈklæsi|elegante|adjetivos|Classy restaurant.|Restaurante elegante.
+fancy|ˈfænsi|elegante|adjetivos|Fancy dress.|Vestido elegante.
+casual|ˈkæʒuəl|casual|adjetivos|Casual dress.|Vestimenta casual.
+formal|ˈfɔːrməl|formal|adjetivos|Formal event.|Evento formal.
+informal|ɪnˈfɔːrməl|informal|adjetivos|Informal meeting.|Reunión informal.
+professional|prəˈfeʃənəl|profesional|adjetivos|Professional attire.|Vestimenta profesional.
+sporty|ˈspɔːrti|deportivo|adjetivos|Sporty style.|Estilo deportivo.
+trendy|ˈtrendi|de moda|adjetivos|Trendy clothing.|Ropa de moda.
+fashionable|ˈfæʃənəbəl|de moda|adjetivos|Fashionable design.|Diseño de moda.
+outdated|ˌaʊtˈdeɪtɪd|obsoleto|adjetivos|Outdated technology.|Tecnología obsoleta.
+contemporary|kənˈtempəreri|contemporáneo|adjetivos|Contemporary art.|Arte contemporáneo.
+classic|ˈklæsɪk|clásico|adjetivos|Classic design.|Diseño clásico.
+timeless|ˈtaɪmləs|atemporal|adjetivos|Timeless design.|Diseño atemporal.
+vintage|ˈvɪntɪdʒ|vintage|adjetivos|Vintage car.|Coche vintage.
+antique|ænˈtiːk|antiguo|adjetivos|Antique furniture.|Mueble antiguo.
+retro|ˈretrou|retro|adjetivos|Retro style.|Estilo retro.
+futuristic|ˌfjuːtʃəˈrɪstɪk|futurista|adjetivos|Futuristic design.|Diseño futurista.
+sleek|sliːk|elegante|adjetivos|Sleek design.|Diseño elegante.
+streamlined|ˈstriːmlaɪnd|aerodinámico|adjetivos|Streamlined design.|Diseño aerodinámico.
+compact|kəmˈpækt|compacto|adjetivos|Compact car.|Coche compacto.
+spacious|ˈspeɪʃəs|espacioso|adjetivos|Spacious room.|Habitación espaciosa.
+cramped|kræmpt|estrecho|adjetivos|Cramped space.|Espacio estrecho.
+broad|brɔːd|amplio|adjetivos|Broad street.|Calle amplia.
+long|lɒŋ|largo|adjetivos|Long road.|Camino largo.
+short|ʃɔːrt|corto|adjetivos|Short road.|Camino corto.
+high|haɪ|alto|adjetivos|High building.|Edificio alto.
+low|loʊ|bajo|adjetivos|Low building.|Edificio bajo.
+tall|tɔːl|alto|adjetivos|Tall tree.|Árbol alto.
+steep|stiːp|empinado|adjetivos|Steep hill.|Colina empinada.
+level|ˈlevəl|nivelado|adjetivos|Level ground.|Suelo nivelado.
+uneven|ʌnˈiːvən|irregular|adjetivos|Uneven surface.|Superficie irregular.
+bumpy|ˈbumpy|irregular|adjetivos|Bumpy road.|Camino irregular.
+curvy|ˈkɜːrvi|curvo|adjetivos|Curvy road.|Camino curvo.
+winding|ˈwaɪndɪŋ|sinuoso|adjetivos|Winding path.|Sendero sinuoso.
+twisting|ˈtwɪstɪŋ|retorcido|adjetivos|Twisting road.|Camino retorcido.
+flowing|ˈfloʊɪŋ|fluido|adjetivos|Flowing water.|Agua fluida.
+running|ˈrʌnɪŋ|corriente|adjetivos|Running water.|Agua corriente.
+gaseous|ˈɡæsiəs|gaseoso|adjetivos|Gaseous state.|Estado gaseoso.
+vapor|ˈveɪpər|vapor|sustantivos|Water vapor.|Vapor de agua.
+steam|stiːm|vapor|sustantivos|Hot steam.|Vapor caliente.
+smoke|smoʊk|humo|sustantivos|Thick smoke.|Humo espeso.
+fog|fɒg|niebla|sustantivos|Dense fog.|Niebla densa.
+mist|mɪst|neblina|sustantivos|Light mist.|Neblina ligera.
+haze|heɪz|calina|sustantivos|Heat haze.|Calina de calor.
+dust|dʌst|polvo|sustantivos|Dust on the shelf.|Polvo en la estantería.
+dirt|dɜːrt|suciedad|sustantivos|Dirt on the floor.|Suciedad en el suelo.
+mud|mʌd|barro|sustantivos|Stuck in the mud.|Atascado en el barro.
+sand|sænd|arena|sustantivos|White sand.|Arena blanca.
+gravel|ˈɡrævəl|grava|sustantivos|Gravel path.|Camino de grava.
+rock|rɒk|roca|sustantivos|Big rock.|Roca grande.
+stone|stoʊn|piedra|sustantivos|Smooth stone.|Piedra lisa.
+pebble|ˈpebəl|guijarro|sustantivos|Small pebble.|Pequeño guijarro.
+boulder|ˈboʊldər|roca grande|sustantivos|Large boulder.|Gran roca.
+clay|kleɪ|arcilla|sustantivos|Clay pot.|Maceta de arcilla.
+soil|sɔɪl|suelo|sustantivos|Rich soil.|Suelo fértil.
+earth|ɜːrθ|tierra|sustantivos|Mother earth.|Madre tierra.
+ground|ɡraʊnd|suelo, tierra|sustantivos|On the ground.|En el suelo.
+surface|ˈsɜːrfɪs|superficie|sustantivos|Smooth surface.|Superficie lisa.
+bottom|ˈbɒtəm|fondo|sustantivos|River bottom.|Fondo del río.
+peak|piːk|cima|sustantivos|Mountain peak.|Cima de la montaña.
+summit|ˈsʌmɪt|cumbre|sustantivos|Reach the summit.|Alcanzar la cumbre.
+ridge|rɪdʒ|cresta|sustantivos|Mountain ridge.|Cresta de la montaña.
+slope|sloʊp|pendiente|sustantivos|Steep slope.|Pendiente empinada.
+cliff|klɪf|acantilado|sustantivos|High cliff.|Acantilado alto.
+canyon|ˈkænjən|cañón|sustantivos|Grand Canyon.|Gran Cañón.
+plateau|plæˈtoʊ|meseta|sustantivos|High plateau.|Alta meseta.
+jungle|ˈdʒʌŋɡəl|selva|sustantivos|Dense jungle.|Selva densa.
+woods|wʊdz|bosque|sustantivos|In the woods.|En el bosque.
+grove|ɡroʊv|arboleda|sustantivos|Olive grove.|Arboleda de olivos.
+meadow|ˈmedoʊ|pradera|sustantivos|Green meadow.|Pradera verde.
+field|fiːld|campo|sustantivos|Wheat field.|Campo de trigo.
+pasture|ˈpæstʃər|pastizal|sustantivos|Green pasture.|Pastizal verde.
+lawn|lɔːn|césped|sustantivos|Cut the lawn.|Corta el césped.
+turf|tɜːrf|césped|sustantivos|Lush turf.|Césped exuberante.
+moss|mɒs|musgo|sustantivos|Green musgo.|Musgo verde.
+fern|fɜːrn|helecho|sustantivos|Green fern.|Helecho verde.
+vine|vaɪn|enredadera|sustantivos|Climbing vine.|Enredadera trepadora.
+ivy|ˈaɪvi|hiedra|sustantivos|Ivy on the wall.|Hiedra en la pared.
+bush|bʊʃ|arbusto|sustantivos|Green bush.|Arbusto verde.
+shrub|ʃrʌb|arbusto|sustantivos|Small shrub.|Pequeño arbusto.
+thorn|θɔːrn|espina|sustantivos|Rose thorn.|Espina de rosa.
+branch|bræntʃ|rama|sustantivos|Tree branch.|Rama del árbol.
+twig|twɪg|ramita|sustantivos|Small twig.|Pequeña ramita.
+root|ruːt|raíz|sustantivos|Deep roots.|Raíces profundas.
+bark|bɑːrk|corteza|sustantivos|Tree bark.|Corteza del árbol.
+trunk|trʌŋk|tronco|sustantivos|Big trunk.|Gran tronco.
+leaf|liːf|hoja|sustantivos|Green leaf.|Hoja verde.
+petal|ˈpetəl|pétalo|sustantivos|Rose petal.|Pétalo de rosa.
+seed|siːd|semilla|sustantivos|Plant a seed.|Planta una semilla.
+nut|nʌt|nuez|sustantivos|Peanut.|Cacahuate.
+acorn|ˈeɪkɔːrn|bellota|sustantivos|Acorn tree.|Árbol de bellotas.
+pinecone|ˈpaɪnkoʊn|piña de pino|sustantivos|Pinecone.|Piña de pino.
+feather|ˈfeðər|pluma|sustantivos|Bird feather.|Pluma de pájaro.
+nest|nest|nido|sustantivos|Bird nest.|Nido de pájaro.
+wing|wɪŋ|ala|sustantivos|Bird wing.|Ala de pájaro.
+beak|biːk|pico|sustantivos|Bird beak.|Pico de pájaro.
+claw|klɔː|garra|sustantivos|Bird claw.|Garra de pájaro.
+fur|fɜːr|pelaje|sustantivos|Animal fur.|Pelaje de animal.
+scale|skeɪl|escama|sustantivos|Fish scale.|Escama de pez.
+fin|fɪn|aleta|sustantivos|Fish fin.|Aleta de pez.
+tail|teɪl|cola|sustantivos|Dog tail.|Cola de perro.
+horn|hɔːrn|cuerno|sustantivos|Cow horn.|Cuerno de vaca.
+hoof|huːf|pezuña|sustantivos|Horse hoof.|Pezuña de caballo.
+paw|pɔː|pata|sustantivos|Dog paw.|Pata de perro.
+whisker|ˈwɪskər|bigote|sustantivos|Cat whisker.|Bigote de gato.
+tusk|tʌs|colmillo|sustantivos|Elephant tusk.|Colmillo de elefante.
+shell|ʃel|caparazón|sustantivos|Turtle shell.|Caparazón de tortuga.
+web|web|telaraña|sustantivos|Spider web.|Telaraña de araña.
+cocoon|kəˈkuːn|capullo|sustantivos|Silk cocoon.|Capullo de seda.
+chrysalis|ˈkrɪsəlɪs|crisálida|sustantivos|Butterfly chrysalis.|Crisálida de mariposa.
+larva|ˈlɑːrvə|larva|sustantivos|Insect larva.|Larva de insecto.
+pupa|ˈpjuːpə|pupa|sustantivos|Insect pupa.|Pupa de insecto.
+hive|haɪv|colmena|sustantivos|Beehive.|Colmena de abejas.
+apartment|əˈpɑːrtmənt|apartamento|casa|Live in an apartment.|Vivir en un apartamento.
+basement|ˈbeɪsmənt|sótano|casa|The basement is cold.|El sótano está frío.
+attic|ˈætɪk|ático|casa|Store boxes in the attic.|Guardar cajas en el ático.
+garage|ɡəˈrɑːʒ|garaje|casa|Park in the garage.|Estacionar en el garaje.
+fence|fens|cerca|casa|Build a fence.|Construir una cerca.
+roof|ruːf|techo|casa|Fix the roof.|Reparar el techo.
+ceiling|ˈsiːlɪŋ|techo|casa|Paint the ceiling.|Pintar el techo.
+basin|ˈbeɪsən|lavabo|casa|Wash your hands at the basin.|Lávate las manos en el lavabo.
+counter|ˈkaʊntər|encimera|casa|Kitchen counter.|Encimera de cocina.
+shelf|ʃelf|estante|casa|Book shelf.|Estante de libros.
+cabinet|ˈkæbɪnət|gabinete|casa|Kitchen cabinet.|Gabinete de cocina.
+drawer|drɔːr|cajón|casa|Open the drawer.|Abrir el cajón.
+mirror|ˈmɪrər|espejo|casa|Look in the mirror.|Mirar en el espejo.
+carpet|ˈkɑːrpɪt|alfombra|casa|Red carpet.|Alfombra roja.
+curtain|ˈkɜːrtən|cortina|casa|Close the curtains.|Cerrar las cortinas.
+blanket|ˈblæŋkɪt|manta|casa|Warm blanket.|Manta cálida.
+pillow|ˈpɪloʊ|almohada|casa|Soft pillow.|Almohada suave.
+towel|ˈtaʊəl|toalla|casa|Dry towel.|Toalla seca.
+soap|soʊp|jabón|casa|Wash with soap.|Lavar con jabón.
+toothbrush|ˈtuːθbrʌʃ|cepillo de dientes|casa|Use a toothbrush.|Usar un cepillo de dientes.
+toothpaste|ˈtuːθpeɪst|pasta de dientes|casa|Mint toothpaste.|Pasta de dientes de menta.
+shampoo|ʃæmˈpuː|champú|casa|Use shampoo.|Usar champú.
+razor|ˈreɪzər|cuchilla|casa|Shave with a razor.|Afeitar con una cuchilla.
+tissue|ˈtɪʃuː|pañuelo|casa|Use a tissue.|Usar un pañuelo.
+bucket|ˈbʌkɪt|cubo|casa|Fill the bucket.|Llenar el cubo.
+mop|mɒp|trapeador|casa|Mop the floor.|Trapear el suelo.
+broom|bruːm|escoba|casa|Sweep with a broom.|Barrer con escoba.
+vacuum|ˈvækjuːm|aspiradora|casa|Vacuum the carpet.|Aspirar la alfombra.
+iron|ˈaɪərn|plancha|casa|Iron the clothes.|Plancha la ropa.
+kettle|ˈketəl|hervidor|casa|Boil water in the kettle.|Hervir agua en el hervidor.
+oven|ˈʌvən|horno|casa|Preheat the oven.|Precalentar el horno.
+stove|stoʊv|estufa|casa|Cook on the stove.|Cocinar en la estufa.
+microwave|ˈmaɪkroʊweɪv|microondas|casa|Heat food in the microwave.|Calentar comida en el microondas.
+refrigerator|rɪˈfrɪdʒəreɪtər|refrigerador|casa|Cold refrigerator.|Refrigerador frío.
+freezer|ˈfriːzər|congelador|casa|Deep freezer.|Congelador profundo.
+dishwasher|ˈdɪʃwɒʃər|lavavajillas|casa|Use the dishwasher.|Usar el lavavajillas.
+blender|ˈblendər|licuadora|casa|Use a blender.|Usar una licuadora.
+toaster|ˈtoʊstər|tostadora|casa|Bread toaster.|Tostadora de pan.
+fan|fæn|ventilador|casa|Electric fan.|Ventilador eléctrico.
+heater|ˈhiːtər|calefactor|casa|Space heater.|Calefactor de espacio.
+ladder|ˈlædər|escalera|casa|Climb the ladder.|Subir la escalera.
+bell|bel|timbre|casa|Door bell.|Timbre de la puerta.
+gate|ɡeɪt|portón|casa|Garden gate.|Portón del jardín.
+path|pɑːθ|sendero|casa|Garden path.|Sendero del jardín.
+driveway|ˈdraɪvweɪ|entrada de coche|casa|Long driveway.|Entrada de coche larga.
+porch|pɔːrtʃ|porche|casa|Front porch.|Porche delantero.
+balcony|ˈbælkəni|balcón|casa|Small balcony.|Pequeño balcón.
+staircase|ˈsterkeɪs|escalera|casa|Grand staircase.|Gran escalera.
+chimney|ˈtʃɪmni|chimenea|casa|Stone chimney.|Chimenea de piedra.
+pipe|paɪp|tubería|casa|Water pipe.|Tubería de agua.
+wire|waɪər|cable|casa|Electrical wire.|Cable eléctrico.
+switch|swɪtʃ|interruptor|casa|Light switch.|Interruptor de luz.
+plug|plʌɡ|enchufe|casa|Power plug.|Enchufe de corriente.
+outlet|ˈaʊtlet|toma de corriente|casa|Wall outlet.|Toma de corriente.
+lamp|læmp|lámpara|casa|Table lamp.|Lámpara de mesa.
+bulb|bʌlb|foco|casa|Light bulb.|Foco de luz.
+unplug|ʌnˈplʌɡ|desenchufar|verbos|Unplug the cable.|Desenchufar el cable.
+spine|spaɪn|columna vertebral|sustantivos|Spinal cord.|Médula espinal.
+pelvis|ˈpelvvis|pelvis|sustantivos|Hip bone.|Hueso de cadera.
+skull|skʌl|cráneo|sustantivos|Human skull.|Cráneo humano.
+nostril|ˈnɒstrɪl|fosa nasal|sustantivos|Left nostril.|Fosa nasal izquierda.
+sinus|ˈsaɪnəs|seno|sustantivos|Sinus infection.|Infección de seno.
+artery|ˈɑːrtəri|arteria|sustantivos|Blocked artery.|Arteria bloqueada.
+vein|veɪn|vena|sustantivos|Blood vein.|Vena sanguínea.
+cell|sel|célula|sustantivos|Blood cell.|Célula sanguínea.
+organ|ˈɔːrɡən|órgano|sustantivos|Vital organ.|Órgano vital.
+virus|ˈvaɪrəs|virus|sustantivos|Computer virus.|Virus de computadora.
+bacteria|bækˈtɪəriə|bacteria|sustantivos|Harmful bacteria.|Bacteria dañina.
+germ|dʒɜːrm|germen|sustantivos|Kill geryms.|Matar gérmenes.
+infection|ɪnˈfekʃən|infección|sustantivos|Skin infection.|Infección de piel.
+allergy|ˈælərdʒi|alergia|sustantivos|Food allergy.|Alergia alimentaria.
+symptom|ˈsɪmptəm|síntoma|sustantivos|Flu symptom.|Síntoma de gripe.
+pill|pɪl|pastilla|comida|Swallow the pill.|Tragar la pastilla.
+syrup|ˈsɪrəp|jarabe|comida|Cough jarabe.|Jarabe para la tos.
+ointment|ˈɔɪntmənt|ungüento|comida|Apply ointment.|Aplicar ungüento.
+thermometer|θərˈmɒmɪtər|termómetro|sustantivos|Check temperature.|Revisar temperatura.
+stethoscope|ˈsteθəskoʊp|estetoscopio|sustantivos|Use a stethoscope.|Usar un estetoscopio.
+ambulance|ˈæmbjʊləns|ambulancia|viajes|Call an ambulance.|Llamar a una ambulancia.
+emergency|ɪˈmɜːrdʒənsi|emergencia|sustantivos|Emergency room.|Sala de emergencias.
+surgery|ˈsɜːrdʒəri|cirugía|trabajo|Heart surgery.|Cirugía cardíaca.
+announce|əˈnaʊns|anunciar|verbos|Announce the news.|Anunciar las noticias.
+apologize|əˈpɒlədʒaɪz|disculparse|verbos|Apologize for mistakes.|Disculparse por errores.
+compare|kəmˈper|comparar|verbos|Compare prices.|Comparar precios.
+contain|kənˈteɪn|contener|verbos|Box contains items.|La caja contiene artículos.
+control|kənˈtroʊl|controlar|verbos|Control your temper.|Controlar tu temperamento.
+depend|dɪˈpend|depender|verbos|It depends on weather.|Depende del clima.
+describe|dɪˈskraɪb|describir|verbos|Describe the scene.|Describir la escena.
+explain|ɪkˈspleɪn|explicar|verbos|Explain the rules.|Explicar las reglas.
+fail|feɪl|fallar|verbos|Fail an exam.|Reprobar un examen.
+feed|fiːd|alimentar|verbos|Feed the cat.|Alimentar al gato.
+forget|fərˈɡet|olvidar|verbos|Don't forget.|No olvides.
+guess|ɡes|adivinar|verbos|Guess the number.|Adivinar el número.
+handle|ˈhændl|manejar|verbos|Handle with care.|Manejar con cuidado.
+hate|heɪt|odiar|verbos|I hate spiders.|Odio las arañas.
+imagine|ɪˈmædʒɪn|imaginar|verbos|Imagine a world.|Imaginar un mundo.
+increase|ɪnˈkriːs|aumentar|verbos|Increase production.|Aumentar la producción.
+insist|ɪnˈsɪst|insistir|verbos|Insist on quality.|Insistir en la calidad.
+introduce|ˌɪntrəˈdjuːs|presentar|verbos|Introduce yourself.|Presentarte.
+invite|ɪnˈvaɪt|invitar|verbos|Invite friends.|Invitar amigos.
+knock|nɒk|golpear|verbos|Knock on the door.|Golpear la puerta.
+mark|mɑːrk|marcar|verbos|Mark the page.|Marcar la página.
+mention|ˈmenʃən|mencionar|verbos|Mention the facts.|Mencionar los hechos.
+miss|mɪs|extrañar|verbos|I miss you.|Te extraño.
+notice|ˈnoʊtɪs|notar|verbos|Notice the details.|Notar los detalles.
+order|ˈɔːrdər|ordenar|verbos|Order food.|Ordenar comida.
+pack|pæk|empacar|verbos|Pack your bags.|Empacar tus maletas.
+perform|pərˈfɔːrm|actuar|verbos|Perform on stage.|Actuar en el escenario.
+pretend|prɪˈtend|fingir|verbos|Don't pretend.|No finjas.
+prove|pruːv|comprobar|verbos|Prove your point.|Comprobar tu punto.
+recommend|ˌrekəˈmend|recomendar|verbos|Recommend a book.|Recomendar un libro.
+reduce|rɪˈdjuːs|reducir|verbos|Reduce waste.|Reducir residuos.
+refuse|rɪˈfjuːz|rechazar|verbos|Refuse the offer.|Rechazar la oferta.
+regret|rɪˈɡret|arrepentir|verbos|Don't regret it.|No te arrepientas.
+remind|rɪˈmaɪnd|recordar|verbos|Remind me later.|Recuérdame después.
+repair|rɪˈper|reparar|verbos|Repair the damage.|Reparar el daño.
+repeat|rɪˈpiːt|repetir|verbos|Repeat after me.|Repite después de mí.
+replace|rɪˈpleɪs|reemplazar|verbos|Replace the bulb.|Reemplazar el foco.
+report|rɪˈpɔːrt|reportar|verbos|Report the incident.|Reportar el incidente.
+request|rɪˈkwest|solicitar|verbos|Request information.|Solicitar información.
+respond|rɪˈspɒnd|responder|verbos|Respond quickly.|Responder rápido.
+shoot|ʃuːt|disparar|verbos|Shoot a photo.|Tomar una foto.
+signal|ˈsɪɡnəl|señalar|verbos|Signal the turn.|Señalar el giro.
+spread|spred|extender|verbos|Spread the butter.|Untar la mantequilla.
+suspect|səˈspekt|sospechar|verbos|Suspect the worst.|Sospechar lo peor.
+translate|trænzˈleɪt|traducir|verbos|Translate the text.|Traducir el texto.
+trust|trʌst|confiar|verbos|Trust your instincts.|Confía en tus instintos.
+amount|əˈmaʊnt|cantidad|sustantivos|Large amount.|Gran cantidad.
+average|ˈævərɪdʒ|promedio|sustantivos|Above average.|Por encima del promedio.
+chance|tʃæns|oportunidad|sustantivos|Good chance.|Buena oportunidad.
+coach|koʊtʃ|entrenador|sustantivos|Football coach.|Entrenador de fútbol.
+condition|kənˈdɪʃən|condición|sustantivos|Good condition.|Buena condición.
+conversation|ˌkɒnvərˈseɪʃən|conversación|sustantivos|Have a conversation.|Tener una conversación.
+couple|ˈkʌpəl|pareja|sustantivos|Young couple.|Pareja joven.
+deal|diːl|trato|sustantivos|Good deal.|Buen trato.
+detail|ˈdiːteɪl|detalle|sustantivos|Pay attention to detail.|Prestar atención al detalle.
+development|dɪˈveləpmənt|desarrollo|sustantivos|City development.|Desarrollo de la ciudad.
+difference|ˈdɪfərəns|diferencia|sustantivos|Big difference.|Gran diferencia.
+direction|dɪˈrekʃən|dirección|sustantivos|Wrong direction.|Dirección equivocada.
+distance|ˈdɪstəns|distancia|sustantivos|Long distance.|Larga distancia.
+document|ˈdɒkjʊmənt|documento|sustantivos|Official document.|Documento oficial.
+education|ˌedʒʊˈkeɪʃən|educación|sustantivos|Higher education.|Educación superior.
+effect|ɪˈfektoʊ|efecto|sustantivos|Side effect.|Efecto secundario.
+employee|ɪmˈplɔɪiː|empleado|trabajo|Hire an employee.|Contratar un empleado.
+entertainment|ˌentərˈteɪnmənt|entretenimiento|sustantivos|Night entertainment.|Entretenimiento nocturno.
+equipment|ɪˈkwɪpmənt|equipo|sustantivos|Gym equipment.|Equipo de gimnasio.
+exchange|ɪksˈtʃeɪndʒ|intercambio|sustantivos|Cultural exchange.|Intercambio cultural.
+experience|ɪkˈspɪəriəns|experiencia|sustantivos|Work experience.|Experiencia laboral.
+expression|ɪkˈspreʃən|expresión|sustantivos|Facial expression.|Expresión facial.
+failure|ˈfeɪljər|fracaso|sustantivos|Accept failure.|Aceptar el fracaso.
+feature|ˈfiːtʃər|característica|sustantivos|Special feature.|Característica especial.
+figure|ˈfɪɡər|figura|sustantivos|Public figure.|Figura pública.
+freedom|ˈfriːdəm|libertad|sustantivos|Freedom of speech.|Libertad de expresión.
+funeral|ˈfjuːnərəl|funeral|sustantivos|Attend a funeral.|Asistir a un funeral.
+government|ˈɡʌvərnmənt|gobierno|sustantivos|Local government.|Gobierno local.
+guarantee|ˌɡærənˈtiː|garantía|sustantivos|Money-back guarantee.|Garantía de devolución.
+habit|ˈhæbɪt|hábito|sustantivos|Break a habit.|Romper un hábito.
+harm|hɑːrm|daño|sustantivos|Do no harm.|No hacer daño.
+honor|ˈɒnər|honor|sustantivos|Family honor.|Honor familiar.
+imagination|ɪˌmædʒɪˈneɪʃən|imaginación|sustantivos|Use your imagination.|Usa tu imaginación.
+impact|ˈɪmpækt|impacto|sustantivos|Environmental impact.|Impacto ambiental.
+influence|ˈɪnfluəns|influencia|sustantivos|Good influence.|Buena influencia.
+injury|ˈɪndʒəri|lesión|sustantivos|Serious injury.|Lesión grave.
+instruction|ɪnˈstrʌkʃən|instrucción|sustantivos|Follow instructions.|Seguir instrucciones.
+intention|ɪnˈtenʃən|intención|sustantivos|Good intentions.|Buenas intenciones.
+interview|ˈɪntərvjuː|entrevista|sustantivos|Job interview.|Entrevista de trabajo.
+invention|ɪnˈvenʃən|invención|sustantivos|Great invention.|Gran invención.
+journey|ˈdʒɜːrni|viaje|sustantivos|Long journey.|Largo viaje.
+landscape|ˈlændskeɪp|paisaje|sustantivos|Beautiful landscape.|Hermoso paisaje.
+limit|ˈlɪmɪt|límite|sustantivos|Speed limit.|Límite de velocidad.
+memory|ˈmeməri|memoria|sustantivos|Good memory.|Buena memoria.
+method|ˈmeθəd|método|sustantivos|New method.|Nuevo método.
+occasion|əˈkeɪʒən|ocasión|sustantivos|Special occasion.|Ocasión especial.
+opponent|əˈpoʊnənt|oponente|sustantivos|Strong opponent.|Oponente fuerte.
+organization|ˌɔːrɡənɪˈzeɪʃən|organización|sustantivos|International organization.|Organización internacional.
+origin|ˈɔːrɪdʒɪn|origen|sustantivos|Country of origin.|País de origen.
+personality|ˌpɜːrsəˈnæləti|personalidad|sustantivos|Strong personality.|Personalidad fuerte.
+possession|pəˈzeʃən|posesión|sustantivos|Personal possession.|Posesión personal.
+possibility|ˌpɒsəˈbɪləti|posibilidad|sustantivos|Real possibility.|Posibilidad real.
+presence|ˈprezəns|presencia|sustantivos|In my presence.|En mi presencia.
+pressure|ˈpreʃər|presión|sustantivos|Under pressure.|Bajo presión.
+principle|ˈprɪnsəpəl|principio|sustantivos|Basic principle.|Principio básico.
+prize|praɪz|premio|sustantivos|Win a prize.|Ganar un premio.
+process|ˈprɒses|proceso|sustantivos|Selection process.|Proceso de selección.
+production|prəˈdʌkʃən|producción|sustantivos|Mass production.|Producción en masa.
+progress|ˈprɒɡres|progreso|sustantivos|Make progress.|Hacer progreso.
+project|ˈprɒdʒekt|proyecto|sustantivos|School project.|Proyecto escolar.
+quality|ˈkwɒləti|calidad|sustantivos|High quality.|Alta calidad.
+quantity|ˈkwɒntəti|cantidad|sustantivos|Large quantity.|Gran cantidad.
+reaction|riˈækʃən|reacción|sustantivos|Immediate reaction.|Reacción inmediata.
+reality|riˈæləti|realidad|sustantivos|Face reality.|Enfrentar la realidad.
+reputation|ˌrepjʊˈteɪʃən|reputación|sustantivos|Good reputation.|Buena reputación.
+responsibility|rɪˌspɒnsəˈbɪləti|responsabilidad|sustantivos|Take responsibility.|Tomar responsabilidad.
+reward|rɪˈwɔːrd|recompensa|sustantivos|Big reward.|Gran recompensa.
+routine|ruːˈtiːn|rutina|sustantivos|Daily routine.|Rutina diaria.
+safety|ˈseɪfti|seguridad|sustantivos|Road safety.|Seguridad vial.
+situation|ˌsɪtʃʊˈeɪʃən|situación|sustantivos|Difficult situation.|Situación difícil.
+skill|skɪl|habilidad|sustantivos|Special skill.|Habilidad especial.
+statement|ˈsteɪtmənt|declaración|sustantivos|Official statement.|Declaración oficial.
+structure|ˈstrʌktʃər|estructura|sustantivos|Building structure.|Estructura del edificio.
+style|staɪl|estilo|sustantivos|Personal style.|Estilo personal.
+talent|ˈtælənt|talento|sustantivos|Natural talent.|Talento natural.
+target|ˈtɑːrɡɪt|objetivo|sustantivos|Set a target.|Establecer un objetivo.
+task|tæsk|tarea|sustantivos|Difficult task.|Tarea difícil.
+teamwork|ˈtiːmwɜːrk|trabajo en equipo|trabajo|Good teamwork.|Buen trabajo en equipo.
+tendency|ˈtendənsi|tendencia|sustantivos|Growing tendency.|Tendencia creciente.
+tradition|trəˈdɪʃən|tradición|sustantivos|Family tradition.|Tradición familiar.
+transport|ˈtrænspɔːrt|transporte|sustantivos|Public transport.|Transporte público.
+union|ˈjuːnjən|unión|sustantivos|Trade union.|Sindicato.
+vehicle|ˈviːɪkəl|vehículo|sustantivos|Motor vehicle.|Vehículo de motor.
+victory|ˈvɪktəri|victoria|sustantivos|Great victory.|Gran victoria.
+violence|ˈvaɪələns|violencia|sustantivos|Domestic violence.|Violencia doméstica.
+volume|ˈvɒljuːm|volumen|sustantivos|Turn up the volume.|Subir el volumen.
+warning|ˈwɔːrnɪŋ|advertencia|sustantivos|Safety warning.|Advertencia de seguridad.
+wealth|welθ|riqueza|sustantivos|Great wealth.|Gran riqueza.
+weapon|ˈwepən|arma|sustantivos|Dangerous weapon.|Arma peligrosa.
+wisdom|ˈwɪzdəm|sabiduría|sustantivos|Words of wisdom.|Palabras de sabiduría.
+absent|ˈæbsənt|ausente|adjetivos|Absent from class.|Ausente de clase.
+admirable|ˈædmərəbəl|admirable|adjetivos|Admirable effort.|Esfuerzo admirable.
+annual|ˈænjuəl|anual|adjetivos|Annual event.|Evento anual.
+anxious|ˈæŋkʃəs|ansioso|adjetivos|Feel anxious.|Sentirse ansioso.
+bare|ber|desnudo|adjetivos|Bare feet.|Pies descalzos.
+blind|blaɪnd|ciego|adjetivos|Blind person.|Persona ciega.
+brilliant|ˈbrɪliənt|brillante|adjetivos|Brilliant idea.|Idea brillante.
+charming|ˈtʃɑːrmɪŋ|encantador|adjetivos|Charming person.|Persona encantadora.
+conscious|ˈkɒnʃəs|consciente|adjetivos|Be conscious of risks.|Ser consciente de los riesgos.
+convenient|kənˈviːniənt|conveniente|adjetivos|Convenient location.|Ubicación conveniente.
+curious|ˈkjʊəriəs|curioso|adjetivos|Curious child.|Niño curioso.
+deaf|def|sordo|adjetivos|Deaf person.|Persona sorda.
+decent|ˈdiːsənt|decente|adjetivos|Decent salary.|Salario decente.
+desperate|ˈdespərət|desesperado|adjetivos|Desperate situation.|Situación desesperada.
+eager|ˈiːɡər|ansioso|adjetivos|Eager to learn.|Ansioso por aprender.
+eastern|ˈiːstərn|del este|adjetivos|Eastern culture.|Cultura del este.
+efficient|ɪˈfɪʃənt|eficiente|adjetivos|Efficient system.|Sistema eficiente.
+elderly|ˈeldərli|mayor|adjetivos|Elderly person.|Persona mayor.
+essential|ɪˈsenʃəl|esencial|adjetivos|Essential service.|Servicio esencial.
+ethnic|ˈeθnɪk|étnico|adjetivos|Ethnic food.|Comida étnica.
+eventual|ɪˈventʃʊəl|eventual|adjetivos|Eventual outcome.|Resultado eventual.
+exclusive|ɪkˈskluːsɪv|exclusivo|adjetivos|Exclusive club.|Club exclusivo.
+fat|fæt|gordo|adjetivos|Fat cat.|Gato gordo.
+fortunate|ˈfɔːrtʃənət|afortunado|adjetivos|Fortunate person.|Persona afortunada.
+glad|ɡlæd|contento|adjetivos|Glad to help.|Contento de ayudar.
+grateful|ˈɡreɪtfəl|agradecido|adjetivos|Feel grateful.|Sentirse agradecido.
+guilty|ˈɡɪlti|culpable|adjetivos|Feel guilty.|Sentirse culpable.
+handful|ˈhændfʊl|puñado|adjetivos|Handful of nuts.|Puñado de nueces.
+impressive|ɪmˈpresɪv|impresionante|adjetivos|Impressive performance.|Actuación impresionante.
+incredible|ɪnˈkredəbəl|increíble|adjetivos|Incredible view.|Vista increíble.
+inner|ˈɪnər|interno|adjetivos|Inner peace.|Paz interior.
+instant|ˈɪnstənt|instantáneo|adjetivos|Instant coffee.|Café instantáneo.
+intelligent|ɪnˈtelɪdʒənt|inteligente|adjetivos|Intelligent student.|Estudiante inteligente.
+interested|ˈɪntrəstəd|interesado|adjetivos|Interested in sports.|Interesado en deportes.
+internal|ɪnˈtɜːrnəl|interno|adjetivos|Internal matter.|Asunto interno.
+legal|ˈliːɡəl|legal|adjetivos|Legal document.|Documento legal.
+logical|ˈlɒdʒɪkəl|lógico|adjetivos|Logical thinking.|Pensamiento lógico.
+lovely|ˈlʌvli|hermoso|adjetivos|Lovely garden.|Jardín hermoso.
+mad|mæd|loco|adjetivos|Drive me crazy.|Me vuelve loco.
+mature|məˈtʃʊər|maduro|adjetivos|Mature person.|Persona madura.
+mean|miːn|malo|adjetivos|Don't be mean.|No seas malo.
+nasty|ˈnæsti|desagradable|adjetivos|Nasty weather.|Clima desagradable.
+nervous|ˈnɜːrvəs|nervioso|adjetivos|Feel nervous.|Sentirse nervioso.
+northern|ˈnɔːrðərn|del norte|adjetivos|Northern country.|País del norte.
+odd|ɒd|raro|adjetivos|Odd behavior.|Comportamiento raro.
+outer|ˈaʊtər|externo|adjetivos|Outer space.|Espacio exterior.
+painful|ˈpeɪnfəl|doloroso|adjetivos|Painful experience.|Experiencia dolorosa.
+patient|ˈpeɪʃənt|paciente|adjetivos|Be patient.|Sé paciente.
+plenty|ˈplenti|abundante|adjetivos|Plenty of time.|Mucho tiempo.
+potential|pəˈtenʃəl|potencial|adjetivos|Potential danger.|Peligro potencial.
+proper|ˈprɒpər|apropiado|adjetivos|Proper behavior.|Conducta apropiada.
+reasonable|ˈriːzənəbəl|razonable|adjetivos|Reasonable price.|Precio razonable.
+remote|rɪˈmoʊt|remoto|adjetivos|Remote area.|Área remota.
+rural|ˈrʊrəl|rural|adjetivos|Rural area.|Área rural.
+sacred|ˈseɪkrɪd|sagrado|adjetivos|Sacred place.|Lugar sagrado.
+satisfied|ˈsætɪsfaɪd|satisfecho|adjetivos|Feel satisfied.|Sentirse satisfecho.
+slim|slɪm|delgado|adjetivos|Slim body.|Cuerpo delgado.
+solar|ˈsoʊlər|solar|adjetivos|Solar energy.|Energía solar.
+sore|sɔːr|adolorido|adjetivos|Sore throat.|Garganta adolorida.
+southern|ˈsʌðərn|del sur|adjetivos|Southern country.|País del sur.
+spiritual|ˈspɪrɪtʃʊəl|espiritual|adjetivos|Spiritual leader.|Líder espiritual.
+standard|ˈstændərd|estándar|adjetivos|Standard quality.|Calidad estándar.
+suitable|ˈsuːtəbəl|apropiado|adjetivos|Suitable place.|Lugar apropiado.
+unable|ʌnˈeɪbəl|incapaz|adjetivos|Unable to attend.|Incapaz de asistir.
+unexpected|ˌʌnɪkˈspektɪd|inesperado|adjetivos|Unexpected event.|Evento inesperado.
+unlikely|ʌnˈlaɪkli|improbable|adjetivos|Unlikely event.|Evento improbable.
+unpleasant|ʌnˈplezənt|desagradable|adjetivos|Unpleasant smell.|Olor desagradable.
+upper|ˈʌpər|superior|adjetivos|Upper floor.|Piso superior.
+urban|ˈɜːrbən|urbano|adjetivos|Urban life.|Vida urbana.
+visual|ˈvɪʒʊəl|visual|adjetivos|Visual arts.|Artes visuales.
+western|ˈwestərn|del oeste|adjetivos|Western culture.|Cultura del oeste.
+worthy|ˈwɜːrði|digno|adjetivos|Worthy cause.|Causa digna.
+youthful|ˈjuːθfəl|juvenil|adjetivos|Youthful energy.|Energía juvenil.
+appetizer|ˈæpɪtaɪzər|aperitivo|comida|Start with an appetizer.|Empezar con un aperitivo.
+flavor|ˈfleɪvər|sabor|comida|Rich flavor.|Sabor intenso.
+spice|spaɪs|especias|comida|Hot spice.|Especia picante.
+sauce|sɒs|salsa|comida|Tomato sauce.|Salsa de tomate.
+vinegar|ˈvɪnɪɡər|vinagre|comida|Balsamic vinegar.|Vinagre balsámico.
+olive|ˈɒlɪv|aceituna|comida|Green olives.|Aceitunas verdes.
+cinnamon|ˈsɪnəmən|canela|comida|Cinnamon roll.|Rollo de canela.
+garlic|ˈɡɑːrlɪk|ajo|comida|Crushed garlic.|Ajo machacado.
+onion|ˈʌnjən|cebolla|comida|Red onion.|Cebolla roja.
+mushroom|ˈmʌʃruːm|champiñón|comida|Fresh mushrooms.|Champiñones frescos.
+cucumber|ˈkjuːkʌmbər|pepino|comida|Fresh cucumber.|Pepino fresco.
+celery|ˈseləri|apio|comida|Crunchy celery.|Apio crujiente.
+pumpkin|ˈpʌmpkɪn|calabaza|comida|Pumpkin soup.|Sopa de calabaza.
+pea|piː|guisante|comida|Green peas.|Guisantes verdes.
+bean|biːn|frijol|comida|Kidney beans.|Frijoles rojos.
+lentil|ˈlentɪl|lenteja|comida|Lentil soup.|Sopa de lentejas.
+yogurt|ˈjoʊɡərt|yogur|comida|Greek yogurt.|Yogur griego.
+cream|kriːm|crema|comida|Whipped cream.|Crema batida.
+jam|dʒæm|mermelada|comida|Strawberry jam.|Mermelada de fresa.
+honey|ˈhʌni|miel|comida|Pure honey.|Miel pura.
+biscuit|ˈbɪskɪt|galleta|comida|Chocolate biscuit.|Galleta de chocolate.
+pancake|ˈpænkeɪk|panqueque|comida|Maple pancake.|Panqueque de jarabe.
+muffin|ˈmʌfɪn|magdalena|comida|Blueberry muffin.|Magdalena de arándano.
+popcorn|ˈpɒpkɔːrn|palomitas|comida|Butter popcorn.|Palomitas con mantequilla.
+pretzel|ˈpretsəl|bretzel|comida|Salty pretzel.|Bretzel salado.
+sushi|ˈsuːʃi|sushi|comida|Salmon sushi.|Sushi de salmón.
+taco|ˈtækoʊ|taco|comida|Beef taco.|Taco de res.
+burrito|bʊˈriːtoʊ|burrito|comida|Chicken burrito.|Burrito de pollo.
+pizza|ˈpiːtsə|pizza|comida|Cheese pizza.|Pizza de queso.
+burger|ˈbɜːrɡər|hamburguesa|comida|Veggie burger.|Hamburguesa vegetariana.
+fries|fraɪz|papas fritas|comida|French fries.|Papas fritas.
+steak|steɪk|bistec|comida|Grilled steak.|Bistec a la parrilla.
+pork|pɔːrk|cerdo|comida|Roasted pork.|Cerdo asado.
+lamb|læm|cordero|comida|Lamb chops.|Chuletas de cordero.
+turkey|ˈtɜːrki|pavo|comida|Roasted turkey.|Pavo asado.
+shrimp|ʃrɪmp|camarón|comida|Grilled shrimp.|Camarones a la parrilla.
+lobster|ˈlɒbstər|langosta|comida|Lobster tail.|Cola de langosta.
+crab|kræb|cangrejo|comida|Crab legs.|Patas de cangrejo.
+tuna|ˈtuːnə|atún|comida|Fresh tuna.|Atún fresco.
+salmon|ˈsæmən|salmón|comida|Smoked salmon.|Salmón ahumado.
+beer|bɪər|cerveza|comida|Cold beer.|Cerveza fría.
+wine|waɪn|vino|comida|Red wine.|Vino tinto.
+whiskey|ˈwɪski|whisky|comida|Scotch whisky.|Whisky escocés.
+backpack|ˈbækpæk|mochila|viajes|Travel backpack.|Mochila de viaje.
+boarding|ˈbɔːrdɪŋ|embarque|viajes|Boarding pass.|Tarjeta de embarque.
+cabin|ˈkæbɪn|cabaña|viajes|Mountain cabin.|Cabaña de montaña.
+departure|dɪˈpɑːrtʃər|salida|viajes|Flight departure.|Salida del vuelo.
+destination|ˌdestɪˈneɪʃən|destino|viajes|Travel destination.|Destino de viaje.
+expedition|ˌekspəˈdɪʃən|expedición|viajes|Mountain expedition.|Expedición de montaña.
+explorer|ɪkˈsplɔːrər|explorador|viajes|Great explorer.|Gran explorador.
+frontier|frʌnˈtɪər|frontera|viajes|Cross the frontier.|Cruzar la frontera.
+harbor|ˈhɑːrbər|puerto|viajes|Fishing harbor.|Puerto pesquero.
+hostel|ˈhɒstəl|albergue|viajes|Budget hostel.|Albergue económico.
+itinerary|aɪˈtɪnərəri|itinerario|viajes|Travel itinerary.|Itinerario de viaje.
+landing|ˈlændɪŋ|aterrizaje|viajes|Smooth landing.|Aterrizaje suave.
+luggage|ˈlʌɡɪdʒ|equipaje|viajes|Check luggage.|Facturar equipaje.
+monument|ˈmɒnjʊmənt|monumento|viajes|Historic monument.|Monumento histórico.
+passport|ˈpɑːspɔːrt|pasaporte|viajes|Valid passport.|Pasaporte válido.
+souvenir|ˌsuːvəˈnɪr|recuerdo|viajes|Buy souvenirs.|Comprar recuerdos.
+temple|ˈtempəl|templo|viajes|Ancient temple.|Templo antiguo.
+tourism|ˈtʊrɪzəm|turismo|viajes|Tourism industry.|Industria del turismo.
+tourist|ˈtʊrɪst|turista|viajes|Foreign tourist.|Turista extranjero.
+vacation|veɪˈkeɪʃən|vacaciones|viajes|Summer vacation.|Vacaciones de verano.
+voyage|ˈvɔɪɪdʒ|viaje|viajes|Ocean voyage.|Viaje oceánico.
+achievement|əˈtʃiːvmənt|logro|trabajo|Great achievement.|Gran logro.
+bonus|ˈboʊnəs|bono|trabajo|Annual bonus.|Bono anual.
+colleague|ˈkɒliːɡ|colega|trabajo|Work colleague.|Colega de trabajo.
+contract|ˈkɒntrækt|contrato|trabajo|Work contract.|Contrato de trabajo.
+deadline|ˈdedlaɪn|fecha límite|trabajo|Meet the deadline.|Cumplir la fecha límite.
+promotion|prəˈmoʊʃən|promoción|trabajo|Get a promotion.|Obtener una promoción.
+schedule|ˈʃedjuːl|horario|trabajo|Work schedule.|Horario de trabajo.
+century|ˈsentʃʊri|siglo|tiempo|21st century.|Siglo XXI.
+decade|ˈdekeɪd|década|tiempo|Past decade.|Década pasada.
+era|ˈɪrə|era|tiempo|Modern era.|Era moderna.
+midnight|ˈmɪdnaɪt|medianoche|tiempo|At midnight.|A medianoche.
+noon|nuːn|mediodía|tiempo|At noon.|Al mediodía.
+sunrise|ˈsʌnraɪz|amanecer|tiempo|Watch sunrise.|Ver amanecer.
+sunset|ˈsunset|atardecer|tiempo|Beautiful sunset.|Hermoso atardecer.
+breeze|briːz|brisa|sustantivos|Cool breeze.|Fresca brisa.
+dawn|dɔːn|amanecer|sustantivos|Break of dawn.|Amancer.
+dew|djuː|rocío|sustantivos|Morning dew.|Rocío de la mañana.
+horizon|həˈraɪzən|horizonte|sustantivos|Sea horizon.|Horizonte marino.
+lagoon|ləˈɡuːn|laguna|sustantivos|Blue laguna.|Laguna azul.
+oasis|oʊˈeɪsɪs|oasis|sustantivos|Desert oasis.|Oasis del desierto.
+pond|pɒnd|estanque|sustantivos|Fish pond.|Estanque de peces.
+reef|riːf|arrecife|sustantivos|Coral reef.|Arrecife de coral.
+shore|ʃɔːr|costa|sustantivos|Sandy shore.|Costa arenosa.
+stream|striːm|arroyo|sustantivos|Mountain stream.|Arroyo de montaña.
+tide|taɪd|marea|sustantivos|High tide.|Marea alta.
+trail|treɪl|sendero|sustantivos|Hiking trail.|Sendero de senderismo.
+volcano|vɒlˈkeɪnoʊ|volcán|sustantivos|Active volcano.|Volcán activo.
+waterfall|ˈwɔːtərfɔːl|cascada|sustantivos|Beautiful waterfall.|Hermosa cascada.
+wildlife|ˈwaɪldlaɪf|vida salvaje|sustantivos|Wildlife park.|Parque de vida salvaje.
+ant|ænt|hormiga|sustantivos|Red ant.|Hormiga roja.
+bat|bæt|murciélago|sustantivos|Flying bat.|Murciélago volador.
+bear|ber|oso|sustantivos|Brown bear.|Oso pardo.
+bee|biː|abeja|sustantivos|Honey bee.|Abeja melífera.
+bull|bʊl|toro|sustantivos|Angry bull.|Toro enojado.
+cat|kæt|gato|sustantivos|Wild cat.|Gato salvaje.
+cow|kaʊ|vaca|sustantivos|Dairy cow.|Vaca lechera.
+deer|dɪr|ciervo|sustantivos|Red deer.|Ciervo rojo.
+dolphin|ˈdɒlfɪn|delfín|sustantivos|Smart dolphin.|Delfín inteligente.
+duck|dʌk|pato|sustantivos|Wild duck.|Pato salvaje.
+eagle|ˈiːɡel|águila|sustantivos|Golden eagle.|Águila real.
+elephant|ˈelɪfənt|elefante|sustantivos|Baby elephant.|Bebé elefante.
+fox|fɒks|zorro|sustantivos|Red fox.|Zorro rojo.
+frog|frɒɡ|rana|sustantivos|Green frog.|Rana verde.
+goat|ɡoʊt|cabra|sustantivos|Mountain goat.|Cabra montesa.
+horse|hɔːrs|caballo|sustantivos|Race horse.|Caballo de carrera.
+insect|ˈɪnsekt|insecto|sustantivos|Flying insect.|Insecto volador.
+lion|ˈlaɪən|león|sustantivos|Male león.|León macho.
+monkey|ˈmʌŋki|mono|sustantivos|Clever monkey.|Mono astuto.
+mouse|maʊs|ratón|sustantivos|Small mouse.|Pequeño ratón.
+pig|pɪɡ|cerdo|sustantivos|Baby cerdo.|Cerdo bebé.
+rabbit|ˈræbɪt|conejo|sustantivos|Wild rabbit.|Conejo salvaje.
+snake|sneɪk|serpiente|sustantivos|Venomous snake.|Serpiente venenosa.
+tiger|ˈtaɪɡər|tigre|sustantivos|Bengal tiger.|Tigre de Bengala.
+whale|weɪl|ballena|sustantivos|Blue whale.|Ballena azul.
+wolf|wʊf|lobo|sustantivos|Gray wolf.|Lobo gris.
+battery|ˈbætəri|batería|sustantivos|Low battery.|Batería baja.
+browser|ˈbraʊzər|navegador|sustantivos|Web browser.|Navegador web.
+cable|ˈkeɪbəl|cable|sustantivos|USB cable.|Cable USB.
+chat|tʃæt|charla|sustantivos|Online chat.|Charla en línea.
+click|klɪk|clic|sustantivos|Mouse click.|Clic del ratón.
+code|koʊd|código|sustantivos|Source code.|Código fuente.
+data|ˈdeɪtə|datos|sustantivos|Personal data.|Datos personales.
+device|dɪˈvaɪs|dispositivo|sustantivos|Electronic device.|Dispositivo electrónico.
+digital|ˈdɪdʒɪtəl|digital|adjetivos|Digital world.|Mundo digital.
+download|ˈdaʊnloʊd|descarga|sustantivos|File download.|Descarga de archivo.
+file|faɪl|archivo|sustantivos|PDF file.|Archivo PDF.
+folder|ˈfoʊldər|carpeta|sustantivos|Desktop folder.|Carpeta del escritorio.
+keyboard|ˈkiːbɔːrd|teclado|sustantivos|Wireless keyboard.|Teclado inalámbrico.
+laptop|ˈlæptɒp|computadora portátil|sustantivos|Work laptop.|Computadora portátil de trabajo.
+login|ˈlɒɡɪn|inicio de sesión|sustantivos|Login password.|Contraseña de inicio de sesión.
+logout|ˈlɒɡaʊt|cierre de sesión|sustantivos|Click logout.|Hacer clic en cerrar sesión.
+mobile|ˈmoʊbaɪl|móvil|adjetivos|Mobile phone.|Teléfono móvil.
+notification|ˌnoʊtɪfɪˈkeɪʃən|notificación|sustantivos|Push notification.|Notificación push.
+online|ˌɒnˈlaɪn|en línea|adjetivos|Online shopping.|Compras en línea.
+printer|ˈprɪntər|impresora|sustantivos|3D printer.|Impresora 3D.
+program|ˈproʊɡræm|programa|sustantivos|Computer program.|Programa de computadora.
+server|ˈsɜːrvər|servidor|sustantivos|Cloud server.|Servidor en la nube.
+software|ˈsɒftwer|software|sustantivos|Free software.|Software gratuito.
+spam|spæm|correo no deseado|sustantivos|Email spam.|Correo no deseado.
+update|ʌpˈdeɪt|actualización|sustantivos|System update.|Actualización del sistema.
+upload|ˈʌploʊd|carga|sustantivos|File upload.|Carga de archivo.
+wifi|ˈwaɪfaɪ|wifi|sustantivos|Free wifi.|Wifi gratis.
+absorb|əbˈzɔːrb|absorber|verbos|Absorb water.|Absorber agua.
+accompany|əˈkʌmpəni|acompañar|verbos|Accompany me.|Acompáñame.
+accumulate|əˈkjuːmjʊleɪt|acumular|verbos|Accumulate wealth.|Acumular riqueza.
+admit|ədˈmɪt|admitir|verbos|Admit mistakes.|Admitir errores.
+adopt|əˈdɒpt|adoptar|verbos|Adopt a pet.|Adoptar una mascota.
+analyze|ˈænəlaɪz|analizar|verbos|Analyze data.|Analizar datos.
+appreciate|əˈpriːʃieɪt|apreciar|verbos|Appreciate beauty.|Apreciar la belleza.
+approve|əˈpruːv|aprobar|verbos|Approve the plan.|Aprobar el plan.
+arrange|əˈreɪndʒ|organizar|verbos|Arrange a meeting.|Organizar una reunión.
+assist|əˈsɪst|asistir|verbos|Assist the customer.|Asistir al cliente.
+attempt|əˈtempt|intentar|verbos|Attempt to escape.|Intentar escapar.
+balance|ˈbæləns|equilibrar|verbos|Balance your life.|Equilibrar tu vida.
+bite|baɪt|morder|verbos|Don't bite.|No muerdas.
+blame|bleɪm|culpar|verbos|Don't blame others.|No culpes a otros.
+blend|blend|mezclar|verbos|Blend ingredients.|Mezclar ingredientes.
+bounce|baʊns|rebotar|verbos|Ball bounces.|La pelota rebota.
+bury|ˈberi|enterrar|verbos|Bury the treasure.|Enterrar el tesoro.
+calculate|ˈkælkjʊleɪt|calcular|verbos|Calculate the cost.|Calcular el costo.
+challenge|ˈtʃælɪndʒ|desafiar|verbos|Challenge the result.|Impugnar el resultado.
+clap|klæp|aplaudir|verbos|Clap your hands.|Aplaudir.
+collect|kəˈlekt|coleccionar|verbos|Collect stamps.|Coleccionar estampillas.
+combine|kəmˈbaɪn|combinar|verbos|Combine ingredients.|Combinar ingredientes.
+count|kaʊnt|contar|verbos|Count the money.|Contar el dinero.
+crash|kræs|chocar|verbos|Car crashed.|El coche chocó.
+damage|ˈdæmɪdʒ|dañar|verbos|Damage the car.|Dañar el coche.
+deliver|dɪˈlɪvər|entregar|verbos|Deliver the package.|Entregar el paquete.
+demand|dɪˈmænd|exigir|verbos|Demand better service.|Exigir mejor servicio.
+dig|dɪɡ|cavar|verbos|Dig a hole.|Cavar un hoyo.
+drag|dræɡ|arrastrar|verbos|Drag the box.|Arrastrar la caja.
+embrace|ɪmˈbreɪs|abrazar|verbos|Embrace change.|Abrazar el cambio.
+enable|ɪˈneɪbəl|permitir|verbos|Enable notifications.|Permitir notificaciones.
+enforce|ɪnˈfɔːrs|hacer cumplir|verbos|Enforce the rules.|Hacer cumplir las reglas.
+ensure|ɪnˈʃʊər|asegurar|verbos|Ensure safety.|Asegurar la seguridad.
+estimate|ˈestɪmeɪt|estimar|verbos|Estimate the cost.|Estimar el costo.
+expand|ɪkˈspænd|expandir|verbos|Expand the business.|Expandir el negocio.
+extend|ɪkˈstend|extender|verbos|Extend the deadline.|Extender la fecha límite.
+focus|ˈfoʊkəs|enfocar|verbos|Focus on work.|Enfocarse en el trabajo.
+grab|ɡræb|agarrar|verbos|Grab the handle.|Agarrar el mango.
+hang|hæŋ|colgar|verbos|Hang the picture.|Colgar el cuadro.
+heat|hiːt|calentar|verbos|Heat the water.|Calentar el agua.
+ignore|ɪɡˈnɔːr|ignorar|verbos|Ignore the noise.|Ignorar el ruido.
+import|ɪmˈpɔːrt|importar|verbos|Import goods.|Importar bienes.
+impose|ɪmˈpoʊz|imponer|verbos|Impose a tax.|Imponer un impuesto.
+inherit|ɪnˈherɪt|heredar|verbos|Inherit property.|Heredar propiedad.
+install|ɪnˈstɔːl|instalar|verbos|Install software.|Instalar software.
+interrupt|ˌɪntəˈrʌpt|interrumpir|verbos|Don't interrupt.|No interrumpas.
+isolate|ˈaɪsəleɪt|aislar|verbos|Isolate the patient.|Aislar al paciente.
+judge|dʒʌdʒ|juzgar|verbos|Don't judge others.|No juzgues a otros.
+lack|læk|faltar|verbos|Lack of time.|Falta de tiempo.
+lend|lend|prestar|verbos|Lend me money.|Préstame dinero.
+obtain|əbˈteɪn|obtener|verbos|Obtain permission.|Obtener permiso.
+occupy|ˈɒkjʊpaɪ|ocupar|verbos|Occupy the seat.|Ocupar el asiento.
+operate|ˈɒpəreɪt|operar|verbos|Operate the machine.|Operar la máquina.
+permit|pərˈmɪt|permitir|verbos|Permit entry.|Permitir entrada.
+pour|pɔːr|verter|verbos|Pour the water.|Verter el agua.
+preserve|prɪˈzɜːrv|preservar|verbos|Preserve food.|Preservar comida.
+prevent|prɪˈvent|prevenir|verbos|Prevent accidents.|Prevenir accidentes.
+publish|ˈpʌblɪʃ|publicar|verbos|Publish a book.|Publicar un libro.
+purchase|ˈpɜːrtʃɪs|comprar|verbos|Purchase a gift.|Comprar un regalo.
+reflect|rɪˈflekt|reflejar|verbos|Reflect on the past.|Reflexionar sobre el pasado.
+reject|rɪˈdʒekt|rechazar|verbos|Reject the proposal.|Rechazar la propuesta.
+relate|rɪˈleɪt|relacionar|verbos|Relate to the story.|Relacionarse con la historia.
+release|rɪˈliːs|liberar|verbos|Release the prisoner.|Liberar al prisionero.
+resolve|rɪˈzɒlv|resolver|verbos|Resolve the conflict.|Resolver el conflicto.
+restore|rɪˈstɔːr|restaurar|verbos|Restore the building.|Restaurar el edificio.
+restrict|rɪˈstrɪkt|restringir|verbos|Restrict access.|Restringir el acceso.
+retire|rɪˈtaɪər|jubilarse|verbos|Retire from work.|Jubilarse del trabajo.
+review|rɪˈvjuː|revisar|verbos|Review the document.|Revisar el documento.
+sacrifice|ˈsækrɪfaɪs|sacrificar|verbos|Sacrifice for family.|Sacrificar por la familia.
+scratch|skrætʃ|rascar|verbos|Scratch the surface.|Rascar la superficie.
+select|sɪˈlekt|seleccionar|verbos|Select an option.|Seleccionar una opción.
+shave|ʃeɪv|afeitar|verbos|Shave your face.|Afeitar tu cara.
+solve|sɒlv|resolver|verbos|Solve the puzzle.|Resolver el rompecabezas.
+stretch|stretʃ|estirar|verbos|Stretch your body.|Estirar tu cuerpo.
+succeed|səkˈsiːd|tener éxito|verbos|Succeed in life.|Tener éxito en la vida.
+suppose|səˈpoʊz|suponer|verbos|I suppose so.|Supongo que sí.
+surround|səˈraʊnd|rodear|verbos|Trees surround the house.|Los árboles rodean la casa.
+suspend|səˈspend|suspender|verbos|Suspend the license.|Suspender la licencia.
+tend|tend|tender|verbos|I tend to forget.|Tiendo a olvidar.
+toss|tɒs|lanzar|verbos|Toss the coin.|Lanzar la moneda.
+trigger|ˈtrɪɡər|activar|verbos|Trigger a reaction.|Activar una reacción.
+value|ˈvæljuː|valorar|verbos|Value your health.|Valorar tu salud.
+vote|voʊt|votar|verbos|Vote in elections.|Votar en elecciones.
+weigh|weɪ|pesar|verbos|Weigh the luggage.|Pesar el equipaje.
+whisper|ˈwɪspər|susurrar|verbos|Whisper in ear.|Susurrar al oído.
+wipe|waɪp|limpiar|verbos|Wipe the table.|Limpiar la mesa.
+witness|ˈwɪtnəs|presenciar|verbos|Witness an accident.|Presenciar un accidente.
+wrap|ræp|envolver|verbos|Wrap the gift.|Envolver el regalo.
+adept|əˈdept|diestro|adjetivos|Adept at cooking.|Diestro en la cocina.
+adhere|ədˈhɪr|adherirse|verbos|Adhere to rules.|Adherirse a las reglas.
+aesthetic|iːsˈθetɪk|estético|adjetivos|Aesthetic appeal.|Atractivo estético.
+alleviate|əˈliːvieɪt|aliviar|verbos|Alleviate pain.|Aliviar el dolor.
+amend|əˈmend|enmendar|verbos|Amend the law.|Enmendar la ley.
+ample|ˈæmpəl|abundante|adjetivos|Ample time.|Tiempo abundante.
+anonymous|əˈnɒnɪməs|anónimo|adjetivos|Anonymous donor.|Donador anónimo.
+anecdote|ˈænɪkdoʊt|anécdota|sustantivos|Funny anécdota.|Anécdota divertida.
+arduous|ˈɑːrdʒʊəs|arduoso|adjetivos|Arduous task.|Tarea ardua.
+articulate|ɑːrˈtɪkjʊleɪt|articular|verbos|Articulate your thoughts.|Articular tus pensamientos.
+ascertain|ˌæsərˈteɪn|determinar|verbos|Ascertain the facts.|Determinar los hechos.
+assert|əˈsɜːrt|afirmar|verbos|Assert your rights.|Afirmar tus derechos.
+assimilate|əˈsɪmɪleɪt|asimilar|verbos|Assimilate into culture.|Asimilar en la cultura.
+astute|əˈstjuːt|astuto|adjetivos|Astute observer.|Observador astuto.
+audit|ˈɔːdɪt|auditoría|sustantivos|Financial audit.|Auditoría financiera.
+avert|əˈvɜːrt|evitar|verbos|Avert disaster.|Evitar un desastre.
+bizarre|bɪˈzɑːr|extraño|adjetivos|Bizarre behavior.|Comportamiento extraño.
+boycott|ˈbɔɪkɒt|boicot|sustantivos|Organize boycott.|Organizar boicot.
+bureaucracy|bjʊˈrɒkrəsi|burocracia|sustantivos|Government bureaucracy.|Burocracia gubernamental.
+caliber|ˈkælɪbər|calibre|sustantivos|High caliber.|Alto calibre.
+census|ˈsensəs|censo|sustantivos|National census.|Censo nacional.
+chronic|ˈkrɒnɪk|crónico|adjetivos|Chronic illness.|Enfermedad crónica.
+coalition|ˌkoʊəˈlɪʃən|coalición|sustantivos|Political coalition.|Coalición política.
+coincide|ˌkoʊɪnˈsaɪd|coincidir|verbos|Dates coincide.|Las fechas coinciden.
+collaborate|kəˈlæbəreɪt|colaborar|verbos|Collaborate on project.|Colaborar en el proyecto.
+coherent|koʊˈhɪrənt|coherente|adjetivos|Coherent argument.|Argumento coherente.
+commemorate|kəˈmeməreɪt|conmemorar|verbos|Commemorate the event.|Conmemorar el evento.
+commence|kəˈmens|comenzar|verbos|Commence operations.|Comenzar operaciones.
+compatible|kəmˈpætəbəl|compatible|adjetivos|Compatible devices.|Dispositivos compatibles.
+compel|kəmˈpel|obligar|verbos|Compel someone.|Obligar a alguien.
+compensate|ˈkɒmpənseɪt|compensar|verbos|Compensate for loss.|Compensar la pérdida.
+comply|kəmˈplaɪ|cumplir|verbos|Comply with regulations.|Cumplir con las regulaciones.
+comprehend|ˌkɒmprɪˈhend|comprender|verbos|Comprehend the text.|Comprender el texto.
+condemn|kənˈdem|condenar|verbos|Condemn violence.|Condenar la violencia.
+confine|kənˈfaɪn|limitar|verbos|Confine to room.|Limitar a la habitación.
+conform|kənˈfɔːrm|conformarse|verbos|Conform to standards.|Conformarse a estándares.
+conscience|ˈkɒnʃəns|conciencia|sustantivos|Clear conscience.|Conciencia tranquila.
+consensus|kənˈsensəs|consenso|sustantivos|Reach consensus.|Llegar a un consenso.
+consolidate|kənˈsɒlɪdeɪt|consolidar|verbos|Consolidate power.|Consolidar el poder.
+conspicuous|kənˈspɪkjʊəs|conspicuo|adjetivos|Conspicuous absence.|Ausencia conspicua.
+constrain|kənˈstreɪn|restringir|verbos|Constrain spending.|Restringir gastos.
+contemplate|ˈkɒntəmpleɪt|contemplar|verbos|Contemplate the view.|Contemplar la vista.
+contempt|kənˈtemnt|desprecio|sustantivos|Show contempt.|Mostrar desprecio.
+contradict|ˌkɒntrəˈdɪkt|contradecir|verbos|Contradict the statement.|Contradecir la declaración.
+contrast|ˈkɒntræst|contraste|sustantivos|Sharp contrast.|Contraste agudo.
+correspond|ˌkɒrəˈspɒnd|corresponder|verbos|Correspond with data.|Corresponder con los datos.
+corrupt|kəˈrʌpt|corrupto|adjetivos|Corrupt official.|Oficial corrupto.
+counsel|ˈkaʊnsəl|consejo|sustantivos|Legal counsel.|Consejo legal.
+cultivate|ˈkʌltɪveɪt|cultivar|verbos|Cultivate crops.|Cultivar cultivos.
+cynical|ˈsɪnɪkəl|cínico|adjetivos|Cynical view.|Visión cínica.
+debris|dəˈbriː|escombros|sustantivos|Cleared debris.|Escombros despejados.
+decisive|dɪˈsaɪsɪv|decisivo|adjetivos|Decisive moment.|Momento decisivo.
+decline|dɪˈklaɪn|declive|sustantivos|Economic decline.|Declive económico.
+dedicate|ˈdedɪkeɪt|dedicar|verbos|Dedicate time.|Dedicar tiempo.
+deplete|dɪˈpliːt|agotar|verbos|Deplete resources.|Agotar recursos.
+deprive|dɪˈpraɪv|privar|verbos|Deprive of rights.|Privar de derechos.
+detach|dɪˈtætʃ|desprender|verbos|Detach from reality.|Desprenderse de la realidad.
+deteriorate|dɪˈtɪəriəreɪt|deteriorar|verbos|Health deteriorates.|La salud se deteriora.
+devise|dɪˈvaɪz|idear|verbos|Devise a plan.|Idear un plan.
+devote|dɪˈvoʊt|dedicar|verbos|Devote time.|Dedicar tiempo.
+dilemma|dɪˈlemə|dilema|sustantivos|Moral dilemma.|Dilema moral.
+diligent|ˈdɪlɪdʒənt|diligente|adjetivos|Diligent worker.|Trabajador diligente.
+diminish|dɪˈmɪnɪʃ|disminuir|verbos|Diminish importance.|Disminuir importancia.
+disclose|dɪsˈkloʊz|divulgar|verbos|Disclose information.|Divulgar información.
+discrepancy|dɪˈskrepənsi|discrepancia|sustantivos|Significant discrepancy.|Discrepancia significativa.
+disrupt|dɪsˈrʌpt|disrumpir|verbos|Disrupt the process.|Disrumpir el proceso.
+disseminate|dɪˈsemɪneɪt|difundir|verbos|Disseminate knowledge.|Difundir conocimiento.
+diverge|daɪˈvɜːrdʒ|divergir|verbos|Paths diverge.|Los caminos divergen.
+doctrine|ˈdɒktrɪn|doctrina|sustantivos|Political doctrine.|Doctrina política.
+domain|doʊˈmeɪn|dominio|sustantivos|Public domain.|Dominio público.
+dominate|ˈdɒmɪneɪt|dominar|verbos|Dominate the market.|Dominar el mercado.
+drain|dreɪn|drenar|verbos|Drain the water.|Drenar el agua.
+drastic|ˈdræstɪk|drástico|adjetivos|Drastic measures.|Medidas drásticas.
+dubious|ˈdjuːbiəs|dudoso|adjetivos|Dubious claim.|Reclamación dudosa.
+dwindle|ˈdwɪndəl|disminuir|verbos|Population dwindles.|La población disminuye.
+elaborate|ɪˈlæbəreɪt|elaborado|adjetivos|Elaborate plan.|Plan elaborado.
+elapse|ɪˈlæps|transcurrir|verbos|Time elapsed.|El tiempo transcurrió.
+elicit|ɪˈlɪsɪt|provocar|verbos|Elicit a response.|Provocar una respuesta.
+eligible|ˈelɪdʒəbəl|elegible|adjetivos|Eligible candidate.|Candidato elegible.
+eloquent|ˈeləkwənt|elocuente|adjetivos|Eloquent speaker.|Orador elocuente.
+embed|ɪmˈbed|incrustar|verbos|Embed in memory.|Incrustar en la memoria.
+emerge|ɪˈmɜːrdʒ|emerger|verbos|New trends emerge.|Emergen nuevas tendencias.
+emission|ɪˈmɪʃən|emisión|sustantivos|Carbon emission.|Emisión de carbono.
+empower|ɪmˈpaʊər|empoderar|verbos|Empower women.|Empoderar a las mujeres.
+enigma|ɪˈnɪɡmə|enigma|sustantivos|Mysterious enigma.|Enigma misterioso.
+entrepreneur|ˌɒntrəprəˈnɜːr|emprendedor|trabajo|Successful entrepreneur.|Emprendedor exitoso.
+erratic|ɪˈrætɪk|errático|adjetivos|Erratic behavior.|Comportamiento errático.
+escalate|ˈeskəleɪt|escalar|verbos|Conflict escalates.|El conflicto escala.
+esteem|ɪˈstiːm|estima|sustantivos|Self-esteem.|Autoestima.
+evacuate|ɪˈvækjʊeɪt|evacuar|verbos|Evacuate the building.|Evacuar el edificio.
+evoke|ɪˈvoʊk|evocar|verbos|Evoke memories.|Evocar recuerdos.
+exacerbate|ɪɡˈzæsərbeɪt|empeorar|verbos|Exacerbate the problem.|Empeorar el problema.
+excerpt|ˈeksɜːrpt|extracto|sustantivos|Book excerpt.|Extracto del libro.
+exile|ˈeksaɪl|exilio|sustantivos|Political exile.|Exilio político.
+explicit|ɪkˈsplɪsɪt|explícito|adjetivos|Explicit instructions.|Instrucciones explícitas.
+exploit|ɪkˈsplɔɪt|explotar|verbos|Exploit resources.|Explotar recursos.
+facilitate|fəˈsɪlɪteɪt|facilitar|verbos|Facilitate communication.|Facilitar la comunicación.
+flaw|flɔː|defecto|sustantivos|Fatal flaw.|Defecto fatal.
+flourish|ˈflɜːrɪʃ|florecer|verbos|Business flourishes.|El negocio florece.
+forge|fɔːrdʒ|forjar|verbos|Forge an alliance.|Forjar una alianza.
+forthcoming|ˌfɔːrθˈkʌmɪŋ|próximo|adjetivos|Forthcoming events.|Próximos eventos.
+frugal|ˈfruːɡəl|frugal|adjetivos|Frugal lifestyle.|Estilo de vida frugal.
+galvanize|ˈɡælvənaɪz|galvanizar|verbos|Galvanize support.|Galvanizar apoyo.
+glimpse|ɡlɪmps|vistazo|sustantivos|Quick glimpse.|Vistazo rápido.
+grievance|ˈɡriːvəns|queja|sustantivos|File a grievance.|Presentar una queja.
+groundbreaking|ˈɡraʊndbreɪkɪŋ|revolucionario|adjetivos|Groundbreaking discovery.|Descubrimiento revolucionario.
+hazardous|ˈhæzərdəs|peligroso|adjetivos|Hazardous material.|Material peligroso.
+humanitarian|hjuːˌmænɪˈteriən|humanitario|adjetivos|Humanitarian aid.|Ayuda humanitaria.
+ideology|ˌaɪdiˈɒlədʒi|ideología|sustantivos|Political ideology.|Ideología política.
+impede|ɪmˈpiːd|obstruir|verbos|Impede progress.|Obstruir el progreso.
+imperative|ɪmˈperətɪv|imperativo|adjetivos|Imperative need.|Necesidad imperativa.
+implicit|ɪmˈplɪsɪt|implícito|adjetivos|Implicit agreement.|Acuerdo implícito.
+impunity|ɪmˈpjuːnəti|impunidad|sustantivos|Act with impunity.|Actuar con impunidad.
+inception|ɪnˈsepʃən|inicio|sustantivos|Company inception.|Inicio de la empresa.
+incentive|ɪnˈsentɪv|incentivo|sustantivos|Financial incentive.|Incentivo financiero.
+indigenous|ɪnˈdɪdʒənəs|indígena|adjetivos|Indigenous people.|Pueblo indígena.
+inevitable|ɪnˈevɪtəbəl|inevitable|adjetivos|Inevitable outcome.|Resultado inevitable.
+ingenious|ɪnˈdʒiːniəs|ingenioso|adjetivos|Ingenious solution.|Solución ingeniosa.
+inherent|ɪnˈhɪrənt|inherente|adjetivos|Inherent risk.|Riesgo inherente.
+intact|ɪnˈtækt|intacto|adjetivos|Intact structure.|Estructura intacta.
+integrate|ˈɪntɪɡreɪt|integrar|verbos|Integrate communities.|Integrar comunidades.
+intercept|ˌɪntərˈsept|interceptar|verbos|Intercept a message.|Interceptar un mensaje.
+interfere|ˌɪntərˈfɪr|interferir|verbos|Don't interfere.|No interfieras.
+intimate|ˈɪntɪmət|íntimo|adjetivos|Intimate relationship.|Relación íntima.
+invoke|ɪnˈvoʊk|invocar|verbos|Invoke rights.|Invocar derechos.
+keen|kiːn|entusiasta|adjetivos|Keen interest.|Interés entusiasta.
+legacy|ˈleɡəsi|legado|sustantivos|Cultural legacy.|Legado cultural.
+liberate|ˈlɪbəreɪt|liberar|verbos|Liberate captives.|Liberar cautivos.
+manifest|ˈmænɪfest|manifestar|verbos|Manifest symptoms.|Manifestar síntomas.
+manipulate|məˈnɪpjʊleɪt|manipular|verbos|Manipulate data.|Manipular datos.
+mediate|ˈmiːdieɪt|mediar|verbos|Mediate a conflict.|Mediar en un conflicto.
+mitigate|ˈmɪtɪɡeɪt|mitigar|verbos|Mitigate risks.|Mitigar riesgos.
+morale|məˈræl|moral|sustantivos|High morale.|Alta moral.
+mundane|mʌnˈdeɪn|mundano|adjetivos|Mundane task.|Tarea mundana.
+nascent|ˈnæsənt|naciente|adjetivos|Nascent industry.|Industria naciente.
+negligible|ˈneɡlɪdʒəbəl|insignificante|adjetivos|Negligible impact.|Impacto insignificante.
+nomadic|noʊˈmædɪk|nómada|adjetivos|Nomadic lifestyle.|Estilo de vida nómada.
+nostalgia|nɒˈstældʒi|nostalgia|sustantivos|Feel nostalgia.|Sentir nostalgia.
+notorious|noʊˈtɔːriəs|notorio|adjetivos|Notorious criminal.|Criminal notorio.
+nurture|ˈnɜːrtʃər|nutrir|verbos|Nurture talent.|Nutrir talento.
+oblivious|əˈblɪviəs|ajeno|adjetivos|Oblivious to danger.|Ajeno al peligro.
+ominous|ˈɒmɪnəs|ominoso|adjetivos|Ominous sign.|Señal ominosa.
+opulent|ˈɒpjʊlənt|opulento|adjetivos|Opulent lifestyle.|Estilo de vida opulento.
+overt|oʊˈvɜːrt|abierto|adjetivos|Overt hostility.|Hostilidad abierta.
+overwhelm|ˌoʊvərˈwelm|abrumar|verbos|Overwhelmed with work.|Abridrumado de trabajo.
+palpable|ˈpælpəbəl|palpable|adjetivos|Palpable tension.|Tensión palpable.
+paradox|ˈpærədɒks|paradoja|sustantivos|Ironic paradox.|Paradoja irónica.
+partition|pɑːrˈtɪʃən|partición|sustantivos|Room partition.|Partición de habitación.
+penetrate|ˈpenɪtreɪt|penetrar|verbos|Penetrate the market.|Penetrar el mercado.
+perpetuate|pərˈpetʃʊeɪt|perpetuar|verbos|Perpetuate stereotypes.|Perpetuar estereotipos.
+persevere|ˌpɜːrsɪˈvɪr|persistir|verbos|Persevere through hardship.|Persistir en la adversidad.
+pertinent|ˈpɜːrtɪnənt|pertinente|adjetivos|Pertinent question.|Pregunta pertinente.
+pivotal|ˈpɪvətəl|crucial|adjetivos|Pivotal moment.|Momento crucial.
+plausible|ˈplɔːzəbəl|plausible|adjetivos|Plausible explanation.|Explicación plausible.
+plight|plaɪt|aprieto|sustantivos|Difficult plight.|Aprieto difícil.
+pragmatic|præɡˈmætɪk|pragmático|adjetivos|Pragmatic approach.|Enfoque pragmático.
+precarious|prɪˈkeriəs|precario|adjetivos|Precarious situation.|Situación precaria.
+precede|prɪˈsiːd|preceder|verbos|Events preceded crisis.|Eventos precedieron la crisis.
+predominant|prɪˈdɒmɪnənt|predominante|adjetivos|Predominant feature.|Característica predominante.
+preliminary|prɪˈlɪmɪnəri|preliminar|adjetivos|Preliminary results.|Resultados preliminares.
+preservation|ˌprezərˈveɪʃən|preservación|sustantivos|Cultural preservation.|Preservación cultural.
+prevail|prɪˈveɪl|prevalecer|verbos|Common sense prevails.|El sentido común prevalece.
+primal|ˈpraɪməl|primitivo|adjetivos|Primal instinct.|Instinto primitivo.
+profound|prəˈfaʊnd|profundo|adjetivos|Profound impact.|Impacto profundo.
+prolific|prəˈlɪfɪk|prolífico|adjetivos|Prolific writer.|Escritor prolífico.
+propel|prəˈpel|impulsar|verbos|Propel forward.|Impulsar hacia adelante.
+propensity|prəˈpensəti|tendencia|sustantivos|Natural propensity.|Tendencia natural.
+proximity|prɒkˈsɪməti|proximidad|sustantivos|Close proximity.|Gran proximidad.
+prudent|ˈpruːdənt|prudente|adjetivos|Prudent decision.|Decisión prudente.
+rampant|ˈræmpənt|descontrolado|adjetivos|Rampant corruption.|Corrupción descontrolada.
+rational|ˈræʃənəl|racional|adjetivos|Rational thinking.|Pensamiento racional.
+realm|relm|reino|sustantivos|Political realm.|Reino político.
+reconcile|ˈrekənsaɪl|reconciliar|verbos|Reconcile differences.|Reconciliar diferencias.
+rectify|ˈrektɪfaɪ|corregir|verbos|Rectify the mistake.|Corregir el error.
+redundant|rɪˈdʌndənt|redundante|adjetivos|Redundant information.|Información redundante.
+relinquish|rɪˈlɪŋkwɪʃ|renunciar|verbos|Relinquish power.|Renunciar al poder.
+reminiscent|ˌremɪˈnɪsənt|evocador|adjetivos|Reminiscent of past.|Evocador del pasado.
+replicate|ˈreplɪkeɪt|replicar|verbos|Replicate results.|Replicar resultados.
+repress|rɪˈpres|reprimir|verbos|Repress emotions.|Reprimir emociones.
+requisite|ˈrekwɪzɪt|necesario|adjetivos|Requisite skills.|Habilidades necesarias.
+residual|rɪˈzɪdʒʊəl|residual|adjetivos|Residual effects.|Efectos residuales.
+resilient|rɪˈzɪliənt|resiliente|adjetivos|Resilient community.|Comunidad resiliente.
+resolute|ˈrezəluːt|resuelto|adjetivos|Resolute leader.|Líder resuelto.
+retaliate|rɪˈtælieɪt|represaliar|verbos|Retaliate with force.|Represaliar con fuerza.
+revamp|riːˈvæmp|renovar|verbos|Revamp the design.|Renovar el diseño.
+revere|rɪˈvɪər|reverenciar|verbos|Revere the elders.|Reverenciar a los ancianos.
+robust|roʊˈbʌst|robusto|adjetivos|Robust economy.|Economía robusta.
+rudimentary|ˌruːdɪˈmentəri|rudimentario|adjetivos|Rudimentary skills.|Habilidades rudimentarias.
+scrutiny|ˈskruːtɪni|escrutinio|sustantivos|Public scrutiny.|Escrutinio público.
+sediment|ˈsedɪmənt|sedimento|sustantivos|River sediment.|Sedimento del río.
+skeptical|ˈskeptɪkəl|escéptico|adjetivos|Skeptical attitude.|Actitud escéptica.
+solidarity|ˌsɒlɪˈdærəti|solidaridad|sustantivos|Show solidarity.|Mostrar solidaridad.
+sovereignty|ˈsɒvrənti|soberanía|sustantivos|National sovereignty.|Soberanía nacional.
+spontaneous|spɒnˈteɪniəs|espontáneo|adjetivos|Spontaneous decision.|Decisión espontánea.
+stagnant|ˈstæɡnənt|estancado|adjetivos|Stagnant water.|Agua estancada.
+strenuous|ˈstrenjʊəs|exigente|adjetivos|Strenuous exercise.|Ejercicio exigente.
+subsequent|ˈsʌbsɪkwənt|subsiguiente|adjetivos|Subsequent events.|Eventos subsiguientes.
+succumb|səˈkʌm|rendirse|verbos|Succumb to pressure.|Rendirse a la presión.
+superficial|ˌsuːpərˈfɪʃəl|superficial|adjetivos|Superficial analysis.|Análisis superficial.
+suppress|səˈpres|suprimir|verbos|Suppress emotions.|Suprimir emociones.
+suspicious|səˈspɪʃəs|sospechoso|adjetivos|Suspicious behavior.|Comportamiento sospechoso.
+tedious|ˈtiːdiəs|tedioso|adjetivos|Tedious task.|Tarea tediosa.
+tenacious|tɪˈneɪʃəs|tenaz|adjetivos|Tenacious fighter.|Luchador tenaz.
+tentative|ˈtentətɪv|tentativo|adjetivos|Tentative plan.|Plan tentativo.
+territorial|ˌterɪˈtɔːriəl|territorial|adjetivos|Territorial dispute.|Disputa territorial.
+transient|ˈtrænziənt|transitorio|adjetivos|Transient population.|Población transitoria.
+transparent|trænsˈpærənt|transparente|adjetivos|Transparent process.|Proceso transparente.
+unanimous|juːˈnænɪməs|unánime|adjetivos|Unanimous decision.|Decisión unánime.
+underlying|ˌʌndərˈlaɪɪŋ|subyacente|adjetivos|Underlying cause.|Causa subyacente.
+versatile|ˈvɜːrsətaɪl|versátil|adjetivos|Versatile skills.|Habilidades versátiles.
+vindicate|ˈvɪndɪkeɪt|justificar|verbos|Vindicate the accused.|Justificar al acusado.
+volatile|ˈvɒlətaɪl|volátil|adjetivos|Volatile market.|Mercado volátil.
+zealous|ˈzeləs|entusiasta|adjetivos|Zealous supporter.|Partidario entusiasta.
+abolish|əˈbɒlɪʃ|abolir|verbos|Abolish slavery.|Abolir la esclavitud.
+abstain|əbˈsteɪn|abstenerse|verbos|Abstain from voting.|Abstenerse de votar.
+anomaly|əˈnɒməli|anomalía|sustantivos|Statistical anomaly.|Anomalía estadística.
+apathy|ˈæpəθi|apatía|sustantivos|Political apathy.|Apatía política.
+arbitrary|ˈɑːrbɪtrəri|arbitrario|adjetivos|Arbitrary decision.|Decisión arbitraria.
+audacity|ɔːˈdæsəti|audacia|sustantivos|Impudent audacity.|Audacia impudente.
+baffle|ˈbæfəl|confundir|verbos|Baffle experts.|Confundir a los expertos.
+bargain|ˈbɑːrɡɪn|ganga|sustantivos|Great bargain.|Gran ganga.
+benign|bɪˈnaɪn|benigno|adjetivos|Benign tumor.|Tumor benigno.
+bliss|blɪs|dicha|sustantivos|Pure bliss.|Dicha pura.
+blunder|ˈblʌndər|error|sustantivos|Big blunder.|Gran error.
+bonanza|bəˈnænzə|bonanza|sustantivos|Mining bonanza.|Bonanza minera.
+bore|bɔːr|aburrir|verbos|Don't bore me.|No me aburras.
+brisk|brɪsk|animado|adjetivos|Brisk walk.|Caminata animada.
+brochure|broʊˈʃʊr|folleto|sustantivos|Information brochure.|Folleto informativo.
+candor|ˈkændər|franqueza|sustantivos|Speak with candor.|Hablar con franqueza.
+cascade|kæsˈkeɪd|cascada|sustantivos|Water cascade.|Cascada de agua.
+catastrophe|kəˈtæstrəfi|catástrofe|sustantivos|Natural catastrophe.|Catástrofe natural.
+circulate|ˈsɜːrkjʊleɪt|circular|verbos|Circulate a rumor.|Circular un rumor.
+civic|ˈsɪvɪk|cívico|adjetivos|Civic duty.|Deber cívico.
+clarify|ˈklerɪfaɪ|aclarar|verbos|Clarify the issue.|Aclarar el asunto.
+concede|kənˈsiːd|conceder|verbos|Concede defeat.|Conceder la derrota.
+emergence|ɪˈmɜːrdʒəns|aparición|sustantivos|Sudden appearance.|Aparición repentina.
+insidious|ɪnˈsɪdiəs|insidioso|adjetivos|Insidious threat.|Amenaza insidiosa.
+instigate|ˈɪnstɪɡeɪt|instigar|verbos|Instigate violence.|Instigar la violencia.
+irreversible|ˌɪrɪˈvɜːrsəbəl|irreversible|adjetivos|Irreversible damage.|Daño irreversible.
+languish|ˈlæŋɡwɪʃ|decaer|verbos|Languish in prison.|Decaer en prisión.
+latent|ˈleɪtənt|latente|adjetivos|Latent talent.|Talento latente.
+loathe|loʊð|detestar|verbos|Loathe violence.|Detestar la violencia.
+lucid|ˈluːsɪd|lúcido|adjetivos|Lucid dream.|Sueño lúcido.
+magnify|ˈmæɡnɪfaɪ|amplificar|verbos|Magnify the issue.|Amplificar el problema.
+meager|ˈmiːɡər|escaso|adjetivos|Meager resources.|Recursos escasos.
+meticulous|məˈtɪkjʊləs|meticuloso|adjetivos|Meticulous work.|Trabajo meticuloso.
+punitive|ˈpjuːnɪtɪv|punitivo|adjetivos|Punitive measures.|Medidas punitivas.
+asylum|əˈsaɪləm|asilo|sustantivos|Political asylum.|Asilo político.
+buffet|ˈbʌfɪt|buffet|comida|Self-service buffet.|Buffet de autoservicio.
+chancellor|ˈtʃænsələr|canciller|sustantivos|German chancellor.|Canciller alemán.
+charter|ˈtʃɑːrtər|carta|sustantivos|UN charter.|Carta de la ONU.
+clergy|ˈklɜːrdʒi|clero|sustantivos|Catholic clergy.|Clero católico.
+clemency|ˈklemənsi|clemencia|sustantivos|Show clemency.|Mostrar clemencia.
+conglomerate|kənˈɡlɒmərət|conglomerado|sustantivos|Business conglomerate.|Conglomerado empresarial.
+consortium|kənˈsɔːrtiəm|consorcio|sustantivos|Banking consortium.|Consorcio bancario.
+contingency|kənˈtɪndʒənsi|contingencia|sustantivos|Emergency contingency.|Contingencia de emergencia.
+corpus|ˈkɔːrpəs|cuerpo|sustantivos|Corpus of laws.|Cuerpo de leyes.
+curator|kjʊˈreɪtər|curador|trabajo|Museum curator.|Curador de museo.
+dean|diːn|decano|trabajo|University dean.|Decano de la universidad.
+decree|dɪˈkriː|decreto|sustantivos|Presidential decree.|Decreto presidencial.
+deficit|ˈdefɪsɪt|déficit|sustantivos|Budget deficit.|Déficit presupuestario.
+dossier|ˈdɒsieɪ|expediente|sustantivos|Confidential dossier.|Expediente confidencial.
+emissary|ˈemɪseri|emisario|sustantivos|Special emissary.|Emisario especial.
+enclave|ˈenkleɪv|enclave|sustantivos|Ethnic enclave.|Enclave étnico.
+encyclopedia|ɪnˌsaɪkləˈpiːdiə|enciclopedia|sustantivos|Online encyclopedia.|Enciclopedia en línea.
+equity|ˈekwɪti|capital|sustantivos|Home equity.|Capital inmobiliario.
+espionage|ˈespiənɑːʒ|espionaje|sustantivos|Industrial espionage.|Espionaje industrial.
+fiduciary|fɪˈdjuːʃiəri|fiduciario|adjetivos|Fiduciary duty.|Deber fiduciario.
+fiscal|ˈfɪskəl|fiscal|adjetivos|Fiscal year.|Año fiscal.
+franchise|ˈfræntʃaɪz|franquicia|sustantivos|Fast food franchise.|Franquicia de comida rápida.
+fraternity|frəˈtɜːrnəti|hermandad|sustantivos|College fraternity.|Hermandad universitaria.
+genome|ˈdʒiːnoʊ|genoma|sustantivos|Human genome.|Genoma humano.
+governor|ˈɡʌvərnər|gobernador|sustantivos|State governor.|Gobernador del estado.
+herald|ˈherəld|heraldo|sustantivos|Royal herald.|Heraldo real.
+incarceration|ɪnˌkɑːrsəˈreɪʃən|encarcelamiento|sustantivos|Mass incarceration.|Encarcelamiento masivo.
+incidence|ˈɪnsɪdəns|incidencia|sustantivos|Crime incidence.|Incidencia criminal.
+jurisprudence|ˌdʒʊərɪsˈpruːdəns|jurisprudencia|sustantivos|Legal jurisprudence.|Jurisprudencia legal.
+labor|ˈleɪbər|trabajo|sustantivos|Skilled labor.|Trabajo especializado.
+latitude|ˈlætɪtjuːd|latitud|sustantivos|Northern latitude.|Latitud norte.
+longitude|ˈlɒndʒɪtjuːd|longitud|sustantivos|Eastern longitude.|Longitud este.
+magistrate|ˈmædʒɪstreɪt|magistrado|sustantivos|Chief magistrate.|Magistrado principal.
+manuscript|ˈmænjʊskrɪpt|manuscrito|sustantivos|Ancient manuscript.|Manuscrito antiguo.
+memoir|ˈmemwɑːr|memorias|sustantivos|Personal memoir.|Memorias personales.
+meritocracy|ˌmerɪˈtɒkrəsi|meritocracia|sustantivos|True meritocracy.|Verdadera meritocracia.
+ministry|ˈmɪnɪstri|ministerio|sustantivos|Defense ministry.|Ministerio de defensa.
+mortgage|ˈmɔːrɡɪdʒ|hipoteca|sustantivos|Pay mortgage.|Pagar hipoteca.
+nationalism|ˈnæʃənəlɪzəm|nacionalismo|sustantivos|Cultural nationalism.|Nacionalismo cultural.
+patronage|ˈpætrənɪdʒ|patrocinio|sustantivos|Government patronage.|Patrocinio gubernamental.
+pedagogy|ˈpedəɡɒdʒi|pedagogía|sustantivos|Modern pedagogy.|Pedagogía moderna.
+penal|ˈpiːnəl|penal|adjetivos|Penal code.|Código penal.
+plenary|ˈpliːnəri|plenario|adjetivos|Plenary session.|Sesión plenaria.
+plebiscite|ˈplebɪsaɪt|plebiscito|sustantivos|National plebiscite.|Plebiscito nacional.
+predecessor|ˈpriːdɪsesər|predecesor|sustantivos|Immediate predecessor.|Predecesor inmediato.
+professor|prəˈfesər|profesor|trabajo|University professor.|Profesor universitario.
+referendum|ˌrefəˈrendəm|referéndum|sustantivos|National referendum.|Referéndum nacional.
+reparation|ˌrepəˈreɪʃən|reparación|sustantivos|Pay reparations.|Pagar reparaciones.
+residency|ˈrezɪdənsi|residencia|sustantivos|Medical residency.|Residencia médica.
+retainer|rɪˈteɪnər|honorarios|sustantivos|Monthly retainer.|Honorarios mensuales.
+senator|ˈsenətər|senador|sustantivos|US senator.|Senador de EE.UU.
+subsidiary|səbˈsɪdiəri|subsidiaria|sustantivos|Foreign subsidiary.|Subsidiaria extranjera.
+testament|ˈtestəmənt|testamento|sustantivos|Last will and testament.|Última voluntad y testamento.
+veto|ˈviːtoʊ|veto|sustantivos|Presidential veto.|Veto presidencial.
+warrant|ˈwɒrənt|orden|sustantivos|Arrest warrant.|Orden de arresto.
+allegiance|əˈliːdʒəns|lealtad|sustantivos|Pledge allegiance.|Prometer lealtad.
+anniversary|ˌænɪˈvɜːrsəri|aniversario|sustantivos|Wedding anniversary.|Aniversario de boda.
+autonomy|ɔːˈtɒnəmi|autonomía|sustantivos|Regional autonomy.|Autonomía regional.
+canon|ˈkænən|cánon|sustantivos|Literary canon.|Cánon literario.
+cartel|kɑːrˈtel|cártel|sustantivos|Drug cartel.|Cártel de drogas.
+censorship|ˈsensərʃɪp|censura|sustantivos|Government censorship.|Censura gubernamental.
+charisma|kəˈrɪzmə|carisma|sustantivos|Natural charisma.|Carisma natural.
+consolidation|kənˌsɒlɪˈdeɪʃən|consolidación|sustantivos|Bank consolidation.|Consolidación bancaria.
+creditor|ˈkredɪtər|acreedor|sustantivos|Major creditor.|Acreedor principal.
+delegation|ˌdelɪˈɡeɪʃən|delegación|sustantivos|Foreign delegation.|Delegación extranjera.
+denomination|dɪˌnɒmɪˈneɪʃən|denominación|sustantivos|Religious denomination.|Denominación religiosa.
+depreciation|dɪˌpriːʃiˈeɪʃən|depreciación|sustantivos|Currency depreciation.|Depreciación de la moneda.
+diplomacy|dɪˈploʊməsi|diplomacia|sustantivos|International diplomacy.|Diplomacia internacional.
+discrimination|dɪˌskrɪmɪˈneɪʃən|discriminación|sustantivos|Racial discrimination.|Discriminación racial.
+dissent|dɪˈsent|disidencia|sustantivos|Political dissent.|Disidencia política.
+extradition|ˌekstrəˈdɪʃən|extradición|sustantivos|Extradition treaty.|Tratado de extradición.
+hierarchy|ˈhaɪərɑːrki|jerarquía|sustantivos|Corporate jerarquía.|Jerarquía corporativa.
+impeach|ɪmˈpiːtʃ|destituir|verbos|Impeach the president.|Destituir al presidente.
+impeachment|ɪmˈpiːtʃmənt|destitución|sustantivos|Presidential impeachment.|Destitución presidencial.
+jurisdiction|ˌdʒʊərɪsˈdɪkʃən|jurisdicción|sustantivos|Federal jurisdiction.|Jurisdicción federal.
+pluralism|ˈplʊərəlɪzəm|pluralismo|sustantivos|Cultural pluralism.|Pluralismo cultural.
+precedent|ˈpresɪdənt|precedente|sustantivos|Set a precedent.|Establecer un precedente.
+prestige|preˈstiːʒ|prestigio|sustantivos|International prestige.|Prestigio internacional.
+prosecution|ˌprɒsɪˈkjuːʃən|prosecución|sustantivos|Criminal prosecution.|Prosecución criminal.
+republic|rɪˈpʌblɪk|república|sustantivos|Federal republic.|República federal.
+sanction|ˈsæŋkʃən|sanción|sustantivos|Economic sanction.|Sanción económica.
+statute|ˈstætʃuːt|estatuto|sustantivos|Federal statute.|Estatuto federal.
+testimony|ˈtestɪmoʊni|testimonio|sustantivos|Witness testimony.|Testimonio del testigo.
+treaty|ˈtriːti|tratado|sustantivos|Peace treaty.|Tratado de paz.
+verdict|ˈvɜːrdɪkt|veredicto|sustantivos|Jury verdict.|Veredicto del jurado.
+abolition|ˌæbəˈlɪʃən|abolición|sustantivos|Abolition of slavery.|Abolición de la esclavitud.
+acquittal|əˈkwɪtəl|absolución|sustantivos|Jury acquittal.|Absolución del jurado.
+adjournment|əˈdʒɜːrnmənt|aplazamiento|sustantivos|Court adjournment.|Aplazamiento del tribunal.
+advocate|ˈædvəkeɪt|defensor|sustantivos|Human rights advocate.|Defensor de derechos humanos.
+affidavit|ˌæfɪˈdeɪvɪt|declaración jurada|sustantivos|Signed affidavit.|Declaración jurada firmada.
+allegory|ˈæləɡɔːri|alegoría|sustantivos|Political allegory.|Alegoría política.
+amnesty|ˈæmnəsti|amnistía|sustantivos|Political amnesty.|Amnistía política.
+annexation|ˌænekˈseɪʃən|anexión|sustantivos|Territorial annexation.|Anexión territorial.
+arbitration|ˌɑːrbɪˈtreɪʃən|arbitraje|sustantivos|International arbitration.|Arbitraje internacional.
+aspiration|ˌæspəˈreɪʃən|aspiración|sustantivos|Career aspiration.|Aspiración profesional.
+bilateral|baɪˈlætərəl|bilateral|adjetivos|Bilateral agreement.|Acuerdo bilateral.
+ceasefire|ˈsiːsfaɪər|alto el fuego|sustantivos|Declare ceasefire.|Declarar alto el fuego.
+colonialism|kəˈloʊniəlɪzəm|colonialismo|sustantivos|End of colonialismo.|Fin del colonialismo.
+consul|ˈkɒnsəl|cónsul|sustantivos|Honorary cónsul.|Cónsul honorario.
+consulate|ˈkɒnsjʊlət|consulado|sustantivos|Foreign consulado.|Consulado extranjero.
+denounce|dɪˈnaʊns|denunciar|verbos|Denounce violence.|Denunciar la violencia.
+deportation|ˌdiːpɔːrˈteɪʃən|deportación|sustantivos|Mass deportación.|Deportación masiva.
+diplomat|ˈdɪpləmæt|diplomático|sustantivos|Senior diplomático.|Diplomático senior.
+diplomatic|ˌdɪpləˈmætɪk|diplomático|adjetivos|Diplomatic relations.|Relaciones diplomáticas.
+disarmament|dɪsˈɑːrməmənt|desarme|sustantivos|Nuclear desarme.|Desarme nuclear.
+emancipation|ɪˌmænsɪˈpeɪʃən|emancipación|sustantivos|Slave emancipación.|Emancipación de esclavos.
+embargo|ɪmˈbɑːrɡoʊ|embargo|sustantivos|Trade embargo.|Embargo comercial.
+empathy|ˈempəθi|empatía|sustantivos|Show empatía.|Mostrar empatía.
+empire|ˈempaɪər|imperio|sustantivos|Roman imperio.|Imperio romano.
+endorsement|ɪnˈdɔːrsmənt|aprobación|sustantivos|Official aprobación.|Aprobación oficial.
+enrollment|ɪnˈroʊlmənt|matrícula|sustantivos|Student matrícula.|Matrícula estudiantil.
+genocide|ˈdʒenəsaɪd|genocidio|sustantivos|Commit genocidio.|Cometer genocidio.
+geopolitics|ˌdʒioʊˈpɒlətɪks|geopolítica|sustantivos|Modern geopolítica.|Geopolítica moderna.
+governance|ˈɡʌvərnəns|gobernanza|sustantivos|Corporate gobernanza.|Gobernanza corporativa.
+homage|ˈhɒmɪdʒ|homenaje|sustantivos|Pay homenaje.|Pagar homenaje.
+imperialism|ɪmˈpɪəriəlɪzəm|imperialismo|sustantivos|Cultural imperialismo.|Imperialismo cultural.
+indictment|ɪnˈdaɪtmənt|acusación|sustantivos|Grand jury acusación.|Acusación del gran jurado.
+inequality|ˌɪnɪˈkwɒləti|desigualdad|sustantivos|Social desigualdad.|Desigualdad social.
+insurgency|ɪnˈsɜːrdʒənsi|insurgencia|sustantivos|Armed insurgencia.|Insurgencia armada.
+intervention|ˌɪntərˈvenʃən|intervención|sustantivos|Military intervención.|Intervención militar.
